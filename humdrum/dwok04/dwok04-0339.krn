@@ -3,104 +3,121 @@
 !!!source: DWOK04
 !!!id: K0339
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M3/8
-=1
-{16a
-16b-
-8cc
-8ff
-=2
-16ee
-16ee
-8ff
-8dd
-=3
-16g
-16a
-8b-
-8dd
-=4
-16b
-16cc
-8dd
-8cc}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M3/8	*
+=1	=1
+{16a\	W_szczęśli-
+16b-	.
+8cc	-wo-
+8ff	-ści
+=2	=2
+16ee	so-
+8ddq	.
+16ee	-bie
+8ff	żyłem,
+8dd	.
+=3	=3
+16g	po-
+16a	-ki
+8b-	cie-
+8ddM	-bie
+=4	=4
+16b	nie
+16cc	lu-
+8dd	-bi-
+8cc}	-łem,
 !!LO:LB:g=esac
-=5
-{16a
-16b-
-8cc
-8ff
-=6
-16dd
-16ee
-8ff
-8dd
-=7
-16g
-16a
-16b-
-16g
-16e
-16g
-=8
-16b-
-16a
-8f
-8f}
+=5	=5
+{16a\	teraz
+16b-	.
+8cc	oczki
+8ff	.
+=6	=6
+16dd	ciągle
+16ee	.
+8ff	płaczą,
+8dd	.
+=7	=7
+16g	póki
+16a	.
+16b-/L	cie-
+16gJ	.
+16eL	-bie
+16gJ	.
+=8	=8
+16b-/	nie
+16a	zo-
+8f	-ba-
+8eq	.
+8f}	-czą.
 !!LO:LB:g=esac
-=9
-{16cc
-16cc
-8a
-8b-
-=10
-16cc
-16cc
-8dd
-8cc
-=11
-16g
-16a
-16b-
-16a
-16b-
-16dd
-=12
-16b
-16cc
-8dd
-8cc}
+=9	=9
+{16cc	A
+16cc	ja
+8a\	z_two-
+8b-	-jej
+=10	=10
+16cc	bia-
+16cc	-łej
+8dd	rę-
+8cc	-ki
+=11	=11
+16g	czérpam
+16a	.
+16b/L-	sło-
+16aJ	.
+16b-/L	-dy-
+16dd/J	.
+=12	=12
+16b	-cze
+16cc	lu-
+8dd	-beń-
+8cc}	-kie,
 !!LO:LB:g=esac
-=13
-{16cc
-16cc
-8a
-8b-
-=14
-16cc
-16ff
-8dd
-8b-
-=15
-16g
-16a
-16b-
-16g
-16e
-16g
-=16
-16b-
-16a
-8f
-8f}
-==
-*-
+=13	=13
+{16cc	a-
+16cc	-leś
+8a\	ty
+8b-	jest
+=14	=14
+16cc	dla
+16ff	mnie
+8dd	zdradna,
+8b-	.
+=15	=15
+16g	boć
+16a	tak
+16b/L-	każ-
+16gJ	.
+16eL	-da
+16gJ	.
+=16	=16
+16b-	któ-
+16a	-ra
+8f	ładna.
+8f}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!W szczęśliwości sobie żyłem,
+!!poki ciebie nie lubiłem,
+!!teraz oczki ciągle płaczą,
+!!póki ciebie nie zobaczą.
+!!A ja z twojej białej ręki
+!!czérpam słodycze lubeńkie,
+!!aleś ty jest dla mnie zdradna,
+!!boć tak każda która ładna.
+!!@@END: VERSES
+!!!role-singer:  Enamoured
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=198 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 184} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 184}
 !!!page: 184
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-27

@@ -3,65 +3,74 @@
 !!!source: DWOK04
 !!!id: K0361a
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8b
-16b
-16a
-16cc
-16ee
-=2
-16dd
-32cc
-32b
-8a
-8dd
-=3
-8b
-16b
-16a
-16cc
-16ee
-=4
-16dd
-32cc
-32b
-8a
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8b	Gdzie
+16b/L	się
+16aJ	.
+16cc	działy
+16ee	.
+=2	=2
+16dd	o-
+32ccL/	-ne
+32b/J	.
+8a\	la-
+8dd	-ta,
+=3	=3
+8b	kie-
+16b/L	-dy
+16aJ	.
+16cc	człowiek
+16ee	.
+=4	=4
+16dd	u-
+32ccL/	-żył
+32b/J	.
+8a	świa-
+8g}	-ta.
 !!LO:LB:g=esac
-=5
-{8b
-16b
-16a
-16cc
-16a
-=6
-8b
-16b
-16a
-16cc
-16a
-=7
-8b
-16b
-16a
-16cc
-16ee
-=8
-16dd
-32cc
-32b
-8a
-8g}
-==
-*-
+=5	=5
+{8b	Ja-
+16b/L	-dał,
+16aJ	.
+16cc	pi-
+16a	-jał,
+=6	=6
+8b	i
+16b/L	wy-
+16aJ	.
+16cc	-wi-
+16a	-jał,
+=7	=7
+8b	co
+16b/L	Nie-
+16aJ	.
+16cc	-dzie-
+16ee	-la
+=8	=8
+16dd	w_karczmie
+32cc/L	.
+32b/J	.
+8a	by-
+8g}	-wał.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Gdzie się działy one lata,
+!!kiedy człowiek użył świata.
+!!Jadał, pijał, i wywijał,
+!!co Niedziela w karczmie bywał.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Wariant alternatywny
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=209 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 195-196} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 195-196}
 !!!page: 195-196
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

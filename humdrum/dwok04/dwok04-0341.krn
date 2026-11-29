@@ -3,84 +3,94 @@
 !!!source: DWOK04
 !!!id: K0341
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*e:
-*M3/8
-=1
-{16b
-16b
-8ee
-8b
-=2
-16cc
-16cc
-8b
-8a
-=3
-16g
-16g
-8f#
-8b
-=4
-4e}
-8r
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*e:	*
+*M3/8	*
+=1	=1
+{16b	Sia-
+16b	-łem
+8ee	proso
+8b	.
+=2	=2
+16cc	na
+16cc	za-
+8b	-go-
+8a	-nie
+=3	=3
+16g	nie
+16g	mogłem
+8f#	.
+8b	go
+=4	=4
+4e}	żąć;
+8r	.
 !!LO:LB:g=esac
-=5
-{16b
-16b
-8ee
-8b
-=6
-16cc
-16cc
-8b
-8a
-=7
-16g
-16g
-8f#
-8b
-=8
-4e}
-8r
+=5	=5
+{16b	po-
+16b	-kochałem
+8ee	.
+8b	.
+=6	=6
+16cc	lu-
+16cc	-be
+8b	dziewcze,
+8a	.
+=7	=7
+16g	nie
+16g	mogłem
+8f#	.
+8b	go
+=8	=8
+4e}	wziąść,
+8r	.
 !!LO:LB:g=esac
-=9
-{8f#
-8f#
-8f#
-=10
-8e
-4b
-=11
-8f#
-8f#
-8f#
-=12
-8e
-4b}
+=9	=9
+{8f#	Tak
+8f#	siać
+8f#	a
+=10	=10
+8e\	nie
+4b	żąć
+=11	=11
+8f#	po-
+8f#	-ko-
+8f#	-chać
+=12	=12
+8e\	nie
+4b}	wziąść,
 !!LO:LB:g=esac
-=13
-{16b
-16b
-8gg
-8ff#
-=14
-4ee
-8b
-=15
-16cc
-16cc
-8b
-8d#
-=16
-4e}
-8r
-==
-*-
+=13	=13
+{16b	jak
+16b	ja
+8gg	wspomnę
+8ff#	.
+=14	=14
+4ee	lu-
+8b	-bą,
+=15	=15
+16cc	nie
+16cc	mogę
+8b	.
+8d#	ją
+=16	=16
+4e}	kląć.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Siałem proso na zagonie nie mogłem go żąć;
+!!pokochałem lube dziewcze, nie mogłem go wziąść,
+!!Tak siać a nie żąć pokochać nie wziąść,
+!!jak ja wspomnę lubą, nie mogę ją kląć.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=199 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 185} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 185}
 !!!page: 185
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

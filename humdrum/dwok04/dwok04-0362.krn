@@ -3,73 +3,83 @@
 !!!source: DWOK04
 !!!id: K0362
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M2/4
-=1
-{8f
-8g
-8a
-8b-
-=2
-8cc
-8cc
-8dd
-8cc
-=3
-8cc
-8cc
-8dd
-8cc
-=4
-8cc
-8cc
-8dd
-8cc}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Krakowiak.	!
+{8f	Chociaż
+8g	.
+8a	ci
+8b-	ja
+=2	=2
+8cc	jezdem
+8cc	.
+8dd	chłopek,
+8cc	.
+=3	=3
+8cc	czy
+8cc	też
+8dd	ta-
+8cc	-ki,
+=4	=4
+8cc	czy
+8cc	o-
+8dd	-wa-
+8cc}	-ki,
 !!LO:LB:g=esac
-=5
-{8cc
-8a
-8b-
-8b-
-=6
-8a
-4a
-8f
-=7
-8g
-8a
-8b-
-8dd
-=8
-8dd
-4cc}
-8r
+=5	=5
+{8cc	jednak
+8a	.
+8b-	tylko
+8b-	.
+=6	=6
+8a	so-
+4a	-bie
+8f	.
+=7	=7
+8g	z_panów
+8a	.
+8b-	nic
+8dd	nie
+=8	=8
+8dd	ro-
+4cc}	-bię,
+8r	.
 !!LO:LB:g=esac
-=9
-{8cc
-8a
-8b-
-8b-
-=10
-8a
-4a
-8f
-=11
-8dd
-8dd
-8e
-8e
-=12
-8g
-4f}
-8r
-==
-*-
+=9	=9
+{8cc	jednak
+8a	.
+8b-	tylko
+8b-	.
+=10	=10
+8a	so-
+4a	-bie
+8f	.
+=11	=11
+8dd	z_panów
+8dd	.
+8e	nic
+8e	nie
+=12	=12
+8g	ro-
+4f}	-bię.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Chociaż ci ja jezdem chłopek, czy też taki, czy owaki,
+!!jednak tylko sobie z panów nic nie robię,
+!!jednak tylko sobie z panów nic nie robię.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=210 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 196} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 196}
 !!!page: 196
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

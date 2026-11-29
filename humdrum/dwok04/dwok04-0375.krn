@@ -3,94 +3,108 @@
 !!!source: DWOK04
 !!!id: K0375
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{4dd
-8dd
-16cc
-16b
-=2
-8g
-8b
-4a
-=3
-4dd
-8cc
-16b
-16a
-=4
-8g
-8f#
-4d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+{4dd	Mo-
+8dd	-ja
+16ccL	gos-
+16bJ	.
+=2	=2
+8g	-po-
+8b/	-dy-
+4a	-ni
+=3	=3
+4dd	dobrze
+8cc	.
+16bL	my
+16a\J	.
+=4	=4
+8g	się
+8f#	rzą-
+4d}	-dzi,
 !!LO:LB:g=esac
-=5
-{8g
-8g
-8a
-8cc
-=6
-8b
-8b
-4a
-=7
-8g
-8b
-8a
-8cc
-=8
-8b
-16g
-16f#
-4d}
+=5	=5
+{8g	do
+8g	Kościo-
+8a	.
+8cc	-ła
+=6	=6
+8b	dro-
+8b	-gi
+4a\	niewie,
+=7	=7
+8g	do
+8b	karczmy
+8a	.
+8cc	nie
+=8	=8
+8b	za-
+16gL	-błą-
+16f#J	.
+4d}	-dzi.
 !!LO:LB:g=esac
-=9
-{4dd
-8dd
-16cc
-16b
-=10
-8g
-8b
-4a
-=11
-4dd
-8cc
-16b
-16a
-=12
-8g
-8f#
-4d}
+=9	=9
+{4dd	Mo-
+8dd	-ja
+16ccL	gos-
+16bJ	.
+=10	=10
+8g	-po-
+8b/	-dy-
+4a	-ni
+=11	=11
+4dd	dobrze
+8cc	.
+16bL	my
+16a\J	.
+=12	=12
+8g	się
+8f#	rzą-
+4d}	-dzi,
 !!LO:LB:g=esac
-=13
-{8g
-8g
-8a
-8cc
-=14
-8b
-8b
-8a
-16a
-16f#
-=15
-8g
-8b
-8a
-8cc
-=16
-8b
-16g
-16f#
-4d}
-==
-*-
+=13	=13
+{8g	do
+8g	Kościo-
+8a	.
+8cc	-ła
+=14	=14
+8b	dro-
+8b	-gi
+8aL	nie
+16a	wie,
+16fJ#	.
+=15	=15
+8g	do
+8b	karczmy
+8a	.
+8cc	nie
+=16	=16
+8b	za-
+16gL	-błą-
+16f#J	.
+4d}	-dzi.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Moja gospodyni
+!!dobrze my się rządzi,
+!!do Kościoła drogi nie wie,
+!!do karczmy nie zabłądzi.
+!!@VERSE:
+!!2. Moja gospodyni
+!!dobrze my się rządzi,
+!!do Kościoła drogi nie wie,
+!!do karczmy nie zabłądzi.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=233 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 219} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 219}
 !!!page: 219
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

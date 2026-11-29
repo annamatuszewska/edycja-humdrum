@@ -3,78 +3,88 @@
 !!!source: DWOK04
 !!!id: K0359
 !!!signature: 04035900002
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8.g
-16d
-16g
-16b
-=2
-16dd
-16dd
-8cc#
-8a
-=3
-16a
-16a
-8a
-8ee
-=4
-16dd
-16cc#
-8.dd
-16cc}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8.g	We-
+16d	-so-
+16g	-ły
+16b	ja
+=2	=2
+16dd	pa-
+16dd	-ro-
+8cc#	-be-
+8a	-cek
+=3	=3
+16a\	za-
+16a\	-le-
+8a\	-cam
+8ee	się
+=4	=4
+16dd	do
+16cc#	dzie-
+8.dd	-we-
+16cc}	-czek.
 !!LO:LB:g=esac
-=5
-{8.b
-16a
-16b
-16cc
-=6
-16b
-16g
-8f#
-8d
-=7
-16e
-16e
-8e
-8a
-=8
-16d
-16f#
-8g
-8d}
+=5	=5
+{8.b	do-
+16a	-dzieweczek
+16b/	.
+16cc/	.
+=6	=6
+16b/	się
+16g	za-
+8f#	-le-
+8d	-cam
+=7	=7
+16e	każdyj
+16e	.
+8e	ta-
+8a	-niec
+=8	=8
+16d	przyo-
+16f#	.
+8g	-bie-
+8d}	-cam.
 !!LO:LB:g=esac
-=9
-{8.b
-16a
-16b
-16cc
-=10
-16b
-16g
-8f#
-8d
-=11
-16e
-16e
-8e
-8a
-=12
-16d
-16f#
-8g
-8d}
-==
-*-
+=9	=9
+{8.b	do-
+16a	-dzieweczek
+16b/	.
+16cc/	.
+=10	=10
+16b/	się
+16g	za-
+8f#	-le-
+8d	-cam
+=11	=11
+16e	każdyj
+16e	.
+8e	ta-
+8a	-niec
+=12	=12
+16d	przyo-
+16f#	.
+8g	-bie-
+8d}	-cam.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Wesoły ja parobecek
+!!zalecam się do dzieweczek.
+!!dodzieweczek się zalecam
+!!każdyj taniec przyobiecam.
+!!@@END: VERSES
+!!!role-singer: Lover
+!!!singer-sex: Male
 !!!ONB: Adnotacja: ob. mel. No 170. U Kolberga w t. 4 błędny zapis rytmu: 54#5__.4
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=208 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 194-195} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 194-195}
 !!!page: 194-195
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

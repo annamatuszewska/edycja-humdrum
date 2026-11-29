@@ -3,167 +3,186 @@
 !!!source: DWOK04
 !!!id: K0350
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M4/4
-{8f
-8g
-=1
-4.a
-8a
-4a
-8dd
-8cc
-=2
-4cc
-4b-
-4r
-8b-
-8a
-=3
-4g
-4dd
-4cc
-8b-
-8e
-=4
-4g
-4f
-4r
-8g
-8g}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M4/4	*
+*met(c)	*
+{8f	Zawsze
+8g	.
+=1	=1
+4.a	ja
+8a	miałem
+(4a	.
+8dd)	.
+8cc	przy-
+=2	=2
+4cc	-ja-
+4b-	-ciół,
+4r	.
+8b-	gdym
+8a	był
+=3	=3
+4g	w_szczęściu
+4dd	.
+(4cc	i
+8b-)	.
+8e	na-
+=4	=4
+4g	-dzie-
+4f	-i,
+4r	.
+8g	sko-
+8g}	-ro
 !!LO:LB:g=esac
-=5
-{4.g
-8g
-4g
-8cc
-8b-
-=6
-4b-
-4a
-4r
-8a
-8a
-=7
-4g
-8b
-8dd
-4.ff
-8b
-=8
-4dd
-4cc
-4r
-8cc
-8cc}
+=5	=5
+{4.g	mnie
+8g	los
+(4g	z_mań-
+8cc)	.
+8b-	-ki
+=6	=6
+4b-	za-
+4a	-ciął,
+4r	.
+8a	wszystkich
+8a	.
+=7	=7
+4g\	razem
+8b/L	.
+8dd/J	.
+4.ff	dia-
+8b	-bli
+=8	=8
+4dd	wzięli;
+4cc	.
+4r	.
+8cc	Niech
+8cc}	so-
 !!LO:LB:g=esac
-=9
-{4.a
-8a
-4.a
-8b-
-=10
-4dd
-4cc
-4r
-8cc
-8cc
-=11
-4.a
-8a
-4a
-8b-
-8e
-=12
-4g
-4f
-4r
-8f
-8g}
+=9	=9
+{4.a	-bie
+8a	jak
+4.a	chce
+8b-	kto
+=10	=10
+4dd	plecie,
+4cc	.
+4r	.
+8cc	przyja-
+8cc	.
+=11	=11
+4.a	-źni
+8a	niema
+(4a	.
+8b-/)	.
+8e	na
+=12	=12
+4g\	świecie.
+4f	.
+4r	.
+8f	Zawsze
+8g}	.
 !!LO:LB:g=esac
-=13
-{4.a
-8a
-4a
-8dd
-8cc
-=14
-8cc
-8b-
-4b-
-4r
-8b-
-8a
-=15
-4g
-4dd
-4cc
-8b-
-8e
-=16
-4g
-4f
-4r
-8g
-8g}
+=13	=13
+{4.a	ja
+8a	miałem
+(4a	.
+8dd)	.
+8cc	przy-
+=14	=14
+8cc/L	-ja-
+8b-/J	.
+4b-	-ciół,
+4r	.
+8b-	gdym
+8a	był
+=15	=15
+4g	w_szczęściu
+4dd	.
+(4cc	i
+8b-)	.
+8e	na-
+=16	=16
+4g	-dzie-
+4f	-i,
+4r	.
+8g	sko-
+8g}	-ro
 !!LO:LB:g=esac
-=17
-{4.g
-8g
-4g
-8cc
-8b-
-=18
-8b-
-8a
-4a
-4r
-8a
-8a
-=19
-8a
-8g
-4b
-4.ff
-8b
-=20
-8dd
-8cc
-4cc
-4r
-8cc
-8cc}
+=17	=17
+{4.g	mnie
+8g	los
+(4g	z_mań-
+8cc)	.
+8b-	-ki
+=18	=18
+8b-/L	za-
+8aJ	.
+4a	-ciął,
+4r	.
+8a	wszystkich
+8a	.
+=19	=19
+8aL	.
+8gJ	razem
+4b	.
+4.ff	dia-
+8b	-bli
+=20	=20
+8dd/L	wzięli;
+8cc/J	.
+4cc	.
+4r	.
+8cc	Niech
+8cc}	so-
 !!LO:LB:g=esac
-=21
-{4.a
-8a
-4.a
-8b-
-=22
-8dd
-4cc
-8cc
-4r
-8cc
-8cc
-=23
-4.a
-8a
-4a
-8b-
-8e
-=24
-8g
-8f
-4f}
-4r
-==
-*-
+=21	=21
+{4.a	-bie
+8a	jak
+4.a	chce
+8b-	kto
+=22	=22
+8dd/	plecie,
+4cc	.
+8cc	.
+4r	.
+8cc	przyja-
+8cc	.
+=23	=23
+4.a	-źni
+8a	niema
+(4a	.
+8b-/)	.
+8e	na
+=24	=24
+8gL	świecie.
+8fJ	.
+4f}	.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Zawsze ja miałem przyjaciół,
+!!gdym był w szczęściu i nadziei,
+!!skoro mnie los z mańki zaciął,
+!!wszystkich razem diabli wzięli;
+!!Niech sobie jak chce kto plecie,
+!!przyjaźni niema na świecie.
+!!@VERSE:
+!!2. Zawsze ja miałem przyjaciół,
+!!gdym był w szczęściu i nadziei,
+!!skoro mnie los z mańki zaciął,
+!!wszystkich razem diabli wzięli;
+!!Niech sobie jak chce kto plecie,
+!!przyjaźni niema na świecie.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=204 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 190} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 190}
 !!!page: 190
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

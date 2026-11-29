@@ -3,83 +3,93 @@
 !!!source: DWOK04
 !!!id: K0340
 !!!signature: 0434000000
-**kern
-*clefG2
-*k[f#c#g#]
-*A:
-*M3/8
-=1
-{8e
-8a
-8cc#
-=2
-4ee
-8cc#
-=3
-16b
-16ee
-8ee
-16b
-16cc#
-=4
-4a
-8a}
+**kern	**text
+*clefG2	*
+*k[f#c#g#]	*
+*A:	*
+*M3/8	*
+=1	=1
+{8e	Gdy
+8a	w_czystem
+8cc#	.
+=2	=2
+4ee	po-
+8cc#	-lu
+=3	=3
+16bL	sło-
+16eeJ	.
+8ee	-necz-
+16bL	-ko
+16ccJ#	.
+=4	=4
+4a	świe-
+8a}	-ci,
 !!LO:LB:g=esac
-=5
-{8e
-8a
-8cc#
-=6
-4ee
-8cc#
-=7
-16b
-16ee
-8ee
-16b
-16cc#
-=8
-4a
-8a}
+=5	=5
+{8e	dzionek
+8a	.
+8cc#	przy
+=6	=6
+4ee	pracy
+8cc#	.
+=7	=7
+16bL	prę-
+16eeJ	.
+8ee	-dzej
+16bL	u-
+16ccJ#	.
+=8	=8
+4a	-le-
+8a}	-ci.
 !!LO:LB:g=esac
-=9
-{16b
-16dd
-8ee
-16b
-16cc#
-=10
-16a
-16cc#
-8cc#
-8ee}
+=9	=9
+{16b	I
+16dd	mnie
+8ee	.
+16bL	chwile
+16ccJ#	.
+=10	=10
+16a\	słodziej
+16cc#	.
+8cc#	płyną,
+8ee}	.
 !!LO:LB:g=esac
-=11
-{16b
-16dd
-8ee
-16b
-16cc#
-=12
-16a
-16cc#
-8cc#
-8ee}
+=11	=11
+{16b	z_moją
+16dd	.
+8ee	Kasień-
+16bL	.
+16ccJ#	.
+=12	=12
+16a\	-ką
+16cc#	je-
+8cc#	-dyną
+8ee}	.
 !!LO:LB:g=esac
-=13
-{16b
-16dd
-8ee
-16b
-16cc#
-=14
-4a}
-8r
-==
-*-
+=13	=13
+{16b	z_moją
+16dd	.
+8ee	.
+16bL	kaliną.
+16ccJ#	.
+=14	=14
+4a}	.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Gdy w czystem polu słoneczko świeci,
+!!dzionek przy pracy prędzej uleci.
+!!I mnie chwile słodziej płyną,
+!!z moją Kasieńką jedyną z moją kaliną.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!singer-sex: Male
 !!!ONB: U Kolberga w t. 9 błędny zapis rytmu: 24523
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=199 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 185} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 185}
 !!!page: 185
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

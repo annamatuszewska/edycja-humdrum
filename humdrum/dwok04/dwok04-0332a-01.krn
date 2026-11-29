@@ -3,97 +3,112 @@
 !!!source: DWOK04
 !!!id: K0332a
 !!!signature: 0433200001
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{16a
-16b
-8cc
-16b
-16a
-=2
-16g#
-16b
-8.ee
-16dd
-=3
-16cc
-16b
-8a
-16g#
-16a
-=4
-8cc
-4b}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+{16a\L	Już
+16bJ	.
+8cc	ty
+16b	śpiewasz
+16a\	.
+=2	=2
+16g#	skowroneczku
+16b	.
+8.ee	.
+16dd	.
+=3	=3
+16cc	już-
+16b	-ci
+8a	i
+16g#L	ja
+16aJ	.
+=4	=4
+8cc	orzę,
+4b}	.
 !!LO:LB:g=esac
-=5
-{16a
-16b
-8cc
-16b
-16a
-=6
-16g#
-16b
-8.ee
-16dd
-=7
-16cc
-16b
-8.ee
-16g#
-=8
-8b
-8a}
-8r
+=5	=5
+{16a\L	o-
+16bJ	.
+8cc	-bu
+16b	nas
+16a\	.
+=6	=6
+16g#	przy
+16b	ro-
+8.ee	-bo-
+16dd	-cie
+=7	=7
+16cc	jedno
+16b	.
+8.ee	wi-
+16g#	-dzi
+=8	=8
+8b/	zo-
+8a}	-rze.
+8r	.
 !!LO:LB:g=esac
-=9
-{8ee
-8.ff
-16ee
-=10
-16dd
-16b
-8.ee
-16dd
-=11
-16cc
-16b
-8a
-16g#
-16a
-=12
-8cc
-8b}
-8r
+=9	=9
+{8ee	Bóg
+8.ff	wspomóż
+16ee	.
+=10	=10
+16dd	sko-
+16b	-wroneczku,
+8.ee	.
+16dd	.
+=11	=11
+16cLc	i
+16bJ	.
+8a\	do-
+16g#	-daj
+16a	na-
+=12	=12
+8cc	-dzieje,
+8b}	.
+8r	.
 !!LO:LB:g=esac
-=13
-{16a
-16b
-8cc
-16b
-16a
-=14
-16g#
-16b
-8.ee
-16dd
-=15
-16cc
-16b
-8.ee
-16g#
-=16
-8b
-8a}
-8r
-==
-*-
+=13	=13
+{16\La	wszakże
+16bJ	.
+8cc	.
+16b	ja
+16a\	.
+=14	=14
+16g#	i
+16b	dla
+8.ee	ciebie
+16dd	.
+=15	=15
+16cc	i
+16b	dla
+8.ee	siebie
+16g#	.
+=16	=16
+8b/	sie-
+8a}	-ję
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Już ty śpiewasz skowroneczku
+!!jużci i ja orzę,
+!!obu nas przy robocie
+!!jedno widzi zorze.
+!!Bóg wspomóż skowroneczku,
+!!i dodaj nadzieje,
+!!wszakże ja i dla ciebie
+!!i dla siebie sieję
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=195 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 181} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 181}
 !!!page: 181
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-27

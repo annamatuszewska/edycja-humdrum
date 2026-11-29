@@ -3,94 +3,113 @@
 !!!source: DWOK04
 !!!id: K0363
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M2/4
-=1
-{8f
-8e
-8f
-8g
-=2
-8a
-8a
-8g
-16a
-16b-
-=3
-8cc
-8cc
-8dd
-16cc
-16b-
-=4
-8b-
-4a
-8r
-=5
-8cc
-8cc
-8.cc
-16b-
-=6
-8b-
-4a}
-8r
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Krakowiak.	!
+{8f	Sze-
+8e	-ro-
+8f	-kie
+8g	jest
+=2	=2
+8a\	Ra
+8a\	dzieje-
+8g	.
+16a\L	-wo
+16b-\J	.
+=3	=3
+8cc	jeszcze
+8cc	.
+8ccq	.
+8dd	szersze
+16ccL	.
+16b-J	.
+=4	=4
+8b-	Gniezno,
+4a	.
+8r	.
+=5	=5
+8cc	jeszcze
+8cc	.
+8.cc^	szersze
+16b-	.
+=6	=6
+8b-	Gniezno,
+4a}	.
+8r	.
 !!LO:LB:g=esac
-=7
-{8a
-16a
-16g
-4a
-=8
-8b-
-4b-
-8a
-=9
-16g
-16f
-16e
-16f
-8g
-8a
-=10
-8f
-4cc}
-8r
+=7	=7
+{8a	Powiedz
+16aL	.
+16gJ	.
+4a\	ko-
+=8	=8
+8b-	-chaneczko
+4b-	.
+8a	.
+=9	=9
+16gL	bez
+16fJ	.
+16eL	ko-
+16fJ	.
+8g	-go
+8a	cię
+=10	=10
+8f	tęskno,
+4cc}	.
+8r	.
+16b-qL	.
+16gqJ	.
 !!LO:LB:g=esac
-=11
-{8a
-16a
-16g
-4a
-=12
-8b-
-4b-
-8a
-=13
-8g
-8f
-8e
-8f
-=14
-8g
-4f
-8a
-=15
-8g
-8f
-8e
-8f
-=16
-8g
-4f}
-8r
-==
-*-
+=11	=11
+{8a	Po-
+16aL	-wiedz
+16gJ	.
+4a\	ko
+=12	=12
+8b-	cha-
+4b-	-necz-
+8a	-ko
+=13	=13
+8g	bez
+8f	ko-
+8e	-go
+8f\	cię
+=14	=14
+8g\	tęskno,
+(4f	.
+8a)	.
+=15	=15
+8g	bez
+8f	kogo
+8e	.
+8f\	cię
+=16	=16
+8g	tęskno.
+4f}	.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Szerokie jest Ra dziejewo
+!!jeszcze szersze Gniezno,
+!!jeszcze szersze Gniezno,
+!!Powiedz kochaneczko
+!!bez kogo cię tęskno,
+!!Powiedz ko chaneczko
+!!bez kogo cię tęskno,
+!!bez kogo cię tęskno.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!role-listener: Single Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=210 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 196} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 196}
 !!!page: 196
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

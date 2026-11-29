@@ -3,226 +3,250 @@
 !!!source: DWOK04
 !!!id: K0357
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8.g
-16d
-16g
-16b
-=2
-16dd
-16dd
-8b
-8g
-=3
-16a
-16b
-8cc
-8ee
-=4
-16dd
-16dd
-8dd
-8d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8.g	Raź-
+16d	-no
+16g	chłopcy,
+16b/	.
+=2	=2
+16dd	hej
+16dd	pa-
+8b	-rob-
+8g	-cy,
+=3	=3
+16a\	hej
+16b	dziewczęta
+8cc	.
+8ee	.
+=4	=4
+16dd	zwi-
+16dd	-jaj-
+8dd	-ta
+8d}	się,
 !!LO:LB:g=esac
-=5
-{8.g
-16d
-16g
-16b
-=6
-16dd
-16dd
-8b
-8g
-=7
-16a
-16b
-8cc
-8ee
-=8
-16dd
-16dd
-8dd
-8cc}
+=5	=5
+{8.g	Fe-
+16d	-lek
+16g	Ba-
+16b	-się,
+=6	=6
+16dd	Wojtek
+16dd	.
+8b	Ka-
+8g	-się,
+=7	=7
+16a\	każdy
+16b	.
+8cc	swoją,
+8ee	.
+=8	=8
+16dd	zwijaj-
+16dd	.
+8dd	-ta
+8cc}	się.
 !!LO:LB:g=esac
-=9
-{8.b
-16a
-16cc
-16b
-=10
-16a
-16g
-8f#
-8e
-=11
-16d
-16d
-8d
-8a
-=12
-16d
-16f#
-8g
-8a}
+=9	=9
+{8.b	Go-
+16a\	-spo-
+16cc	-dy-
+16b	-ni,
+=10	=10
+16a	do
+16g	bądź
+8f#	skrzyni
+8e	.
+=11	=11
+16d	półkwartowe
+16d	.
+8d	.
+8a	.
+=12	=12
+16d	na
+16f#	stół
+8g	szklanki,
+8a}	.
 !!LO:LB:g=esac
-=13
-{8b
-16b
-16a
-16cc
-16b
-=14
-16a
-16g
-8f#
-8e
-=15
-16d
-16d
-8d
-8a
-=16
-16d
-16f#
-8g
-8g}
+=13	=13
+{8b	ty
+16bL	twej
+16a\J	.
+16cc	Hanki
+16b	.
+=14	=14
+16a	ja
+16g	mej
+8f#	Franki,
+8e	.
+=15	=15
+16d	każdy
+16d	.
+8d	zdrowie
+8a	.
+=16	=16
+16d	swej
+16f#	ko-
+8g	-chanki.
+8g}	.
 !!LO:LB:g=esac
-=17
-{8.g
-16d
-16g
-16b
-=18
-16dd
-16dd
-8b
-8g
-=19
-16a
-16b
-8cc
-8ee
-=20
-16dd
-16dd
-8dd
-8d}
+=17	=17
+{8.g	Raź-
+16d	-no
+16g	chłopcy,
+16b/	.
+=18	=18
+16dd	hej
+16dd	pa-
+8b	-rob-
+8g	-cy,
+=19	=19
+16a\	hej
+16b	dziewczęta
+8cc	.
+8ee	.
+=20	=20
+16dd	zwi-
+16dd	-jaj-
+8dd	-ta
+8d}	się,
 !!LO:LB:g=esac
-=21
-{8.g
-16d
-16g
-16b
-=22
-16dd
-16dd
-8b
-8g
-=23
-16a
-16b
-8cc
-8ee
-=24
-16dd
-16dd
-8dd
-8cc}
+=21	=21
+{8.g	Fe-
+16d	-lek
+16g	Ba-
+16b	-się,
+=22	=22
+16dd	Wojtek
+16dd	.
+8b	Ka-
+8g	-się,
+=23	=23
+16a\	każdy
+16b	.
+8cc	swoją,
+8ee	.
+=24	=24
+16dd	zwijaj-
+16dd	.
+8dd	-ta
+8cc}	się.
 !!LO:LB:g=esac
-=25
-{8.b
-16a
-16cc
-16b
-=26
-16a
-16g
-8f#
-8e
-=27
-16d
-16d
-8d
-8a
-=28
-16d
-16f#
-8g
-8a}
+=25	=25
+{8.b	Go-
+16a\	-spo-
+16cc	-dy-
+16b	-ni,
+=26	=26
+16a	do
+16g	bądź
+8f#	skrzyni
+8e	.
+=27	=27
+16d	półkwartowe
+16d	.
+8d	.
+8a\	.
+=28	=28
+16d	na
+16f#	stół
+8g	szklanki,
+8a}	.
 !!LO:LB:g=esac
-=29
-{8b
-16b
-16a
-16cc
-16b
-=30
-16a
-16g
-8f#
-8e
-=31
-16d
-16d
-8d
-8a
-=32
-16d
-16f#
-8g
-8d}
+=29	=29
+{8b	ty
+16bL	twej
+16a\J	.
+16cc	Hanki
+16b	.
+=30	=30
+16a	ja
+16g	mej
+8f#	Franki,
+8e	.
+=31	=31
+16d	każdy
+16d	.
+8d	zdrowie
+8a	.
+=32	=32
+16d	swej
+16f#	ko-
+8g\L	-chanki.
+8d}\J	.
 !!LO:LB:g=esac
-=33
-{16g
-16d
-8.c
-16e
-=34
-16d
-16f#
-8g
-8b
-=35
-8.b
-16a
-16cc
-16b
-=36
-16d
-16f#
-8g
-8g}
+=33	=33
+{16gL	.
+16dJ	.
+8.cL	.
+16eJ	.
+=34	=34
+16dL	.
+16f#J	.
+8gL	.
+8b/J	.
+=35	=35
+8.b^/L	.
+16aJ	.
+16ccL	.
+16bJ	.
+=36	=36
+16dL	.
+16f#J	.
+8gL	.
+8g}J	.
 !!LO:LB:g=esac
-=37
-{16g
-16d
-8.c
-16e
-=38
-16d
-16f#
-8g
-8b
-=39
-8.b
-16a
-16cc
-16b
-=40
-16d
-16f#
-8g
-8g}
-==
-*-
+=37	=37
+{16gL	.
+16dJ	.
+8.cL	.
+16eJ	.
+=38	=38
+16dL	.
+16f#J	.
+8gL	.
+8b/J	.
+=39	=39
+8.b/^L	.
+16aJ	.
+16ccL	.
+16bJ	.
+=40	=40
+16dL	.
+16f#J	.
+8gL	.
+8g}J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Raźno chłopcy, hej parobcy,
+!!hej dziewczęta zwijajta się,
+!!Felek Basię, Wojtek Kasię,
+!!każdy swoją, zwijajta się.
+!!Gospodyni, do bądź skrzyni
+!!półkwartowe na stół szklanki,
+!!ty twej Hanki ja mej Franki,
+!!każdy zdrowie swej kochanki.
+!!@VERSE:
+!!2. Raźno chłopcy, hej parobcy,
+!!hej dziewczęta zwijajta się,
+!!Felek Basię, Wojtek Kasię,
+!!każdy swoją, zwijajta się.
+!!Gospodyni, do bądź skrzyni
+!!półkwartowe na stół szklanki,
+!!ty twej Hanki ja mej Franki,
+!!każdy zdrowie swej kochanki.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Group
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=207 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 193-194} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 193-194}
 !!!page: 193-194
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

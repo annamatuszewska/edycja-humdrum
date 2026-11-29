@@ -3,83 +3,95 @@
 !!!source: DWOK04
 !!!id: K0334
 !!!signature: 0433400000
-**kern
-*clefG2
-*k[b-e-a-d-]
-*f:
-*M3/8
-=1
-{16f
-16a-
-8.cc
-16b
-=2
-16cc
-16b
-8cc
-8ff
-=3
-16cc
-16dd-
-8.cc
-16b-
-=4
-16a-
-16g
-8a-
-8f}
+**kern	**text
+*clefG2	*
+*k[b-e-a-d-]	*
+*f:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Mazurek. (Słowa Brodzińskiego).	!
+{16f	Sprawiedli-
+16a-	.
+8.cc	.
+16b	-wość
+=2	=2
+16cc	Zo-
+16b	-siu
+8cc	śmiała,
+8ff	.
+=3	=3
+16cc	serceś
+16dd-	.
+8.cc	mi
+16b-	jak
+=4	=4
+16a-	nic
+16g	za-
+8a-	-bra-
+8f}	-ła.
 !!LO:LB:g=esac
-=5
-{16a-
-16cc
-8.ee-
-16cc
-=6
-16b-
-16a
-16b-
-16cc
-8dd-
-=7
-16cc
-16dd-
-8cc
-8a-
-=8
-16g
-16f#
-16g
-16a-
-16b-
-16g}
+=5	=5
+{16a-\	Po-
+16cc	-de-
+8.ee-	-drzwiami
+16cc	.
+=6	=6
+16b-	niech
+16a\	nie
+16b-L	sto-
+16ccJ	.
+8dd-	-je,
+=7	=7
+16cc	za
+16dd-	skradzio-
+8cc	.
+8a-	-ne
+=8	=8
+16g	ser-
+16f#	-ce
+16gL	mo-
+16a-J	.
+16b-/L	-je.
+16g}J	.
 !!LO:LB:g=esac
-=9
-{16a-
-16cc
-8.ee-
-16cc
-=10
-16b-
-16a
-16b-
-16cc
-16dd-
-16b-
-=11
-16cc
-16dd-
-8cc
-8a-
-=12
-16g
-16a-
-8g
-8f}
-==
-*-
+=9	=9
+{16a-\	Po-
+16cc	-de-
+8.ee-	-drzwiami
+16cc	.
+=10	=10
+16b-\	niech
+16a\	nie
+16b-L	sto-
+16ccJ	.
+16dd-/L	-je,
+16b-/J	.
+=11	=11
+16cc	za
+16dd-	skradzio-
+8cc	.
+8a-	-ne
+=12	=12
+16g	ser-
+16a-	-ce
+8g	mo-
+8f}	-je.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Sprawiedliwość Zosiu śmiała,
+!!serceś mi jak nic zabrała.
+!!Podedrzwiami niech nie stoje,
+!!za skradzione serce moje.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!ONB: U Kolberga w t. 7 i 11 błędny zapis rytmu: 56b53b
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=196 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 182} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 182}
 !!!page: 182
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-27

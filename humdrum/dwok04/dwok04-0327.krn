@@ -3,96 +3,113 @@
 !!!source: DWOK04
 !!!id: K0327
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16b
-16cc
-8dd
-8b
-=2
-8dd
-8ee
-16ee
-16dd
-=3
-16dd
-16cc
-4a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16b	Da
+16cc	na
+8dd	Brześciu
+8b	.
+=2	=2
+8dd	rzną
+8ee	da
+16eeL	i
+16ddJ	.
+=3	=3
+(16ddL	rzną,
+16ccJ	.
+4a)}	.
 !!LO:LB:g=esac
-=4
-{16cc
-16ee
-8ff#
-8ee
-=5
-8dd
-16b
-16a
-16g
-16f#
-=6
-4d}
-8r
+=4	=4
+{16cc	na
+16ee	Zazamczu
+8ff#	.
+8ee	.
+=5	=5
+8eeq	.
+8dd	żytko
+16b/L	.
+16aJ	.
+16gL	sie-
+16f#J	.
+=6	=6
+4d};	-ją.
+8r	.
 !!LO:LB:g=esac
-=
-{16b
-16a
-8b
-24b
-24a
-24g
-=7
-16a
-16b
-8cc
-16cc
-16a
-=8
-16g
-16a
-8cc
-16ee
-16dd
-=9
-16b
-16a
-8f#
-8d}
+=7	=7
+{16b/	Przysyła-
+16a	.
+8b/	.
+*Xtuplet	*
+24b/L	-ła
+24a	.
+24gJ	.
+=8	=8
+16a\	ta
+16b	dziewu-
+8cc	.
+16ccL	-cha
+16a\J	.
+=9	=9
+16g	czybym
+16a	.
+8cc	ij
+16eeL	nie
+16ddJ	.
+=10	=10
+16b/	wziąn
+16a	da
+8f#	nie
+8d}	wziąn
 !!LO:LB:g=esac
-=
-{16b
-16a
-8b
-24b
-24a
-24g
-=
-24g
-24a
-24b
-8cc
-24cc
-24dd
-24ee
-=10
-16g
-16a
-8cc
-16ee
-16dd
-=11
-16b
-16a
-8f#
-8d}
-==
-*-
+=11	=11
+{16b/	Przysyła-
+16a	.
+8b/	.
+24b/L	-ła
+24a	.
+24gJ	.
+=12	=12
+24gL	ta
+24a	.
+24b/J	dziewu-
+8cc	.
+24cc/L	-cha
+24dd/	.
+24ee/J	.
+=13	=13
+16g	czybym
+16a	.
+8cc	ij
+16eeL	nie
+16ddJ	.
+=14	=14
+16b/	wziąn
+16a	da
+8f#	nie
+8d}	wziąn
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Da na Brześciu rzną da i rzną,
+!!na Zazamczu (1) żytko sie ją.
+!!Przysyłała ta dziewucha
+!!czybym ij nie wziąn da nie wziąn
+!!Przysyłała ta dziewucha
+!!czybym ij nie wziąn da nie wziąn
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
+!!@@BEGIN:
+!!@COMMENTARY: (1) przedmiejskie pola Włocławka
+!!@@END:
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=176 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 162} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 162}
 !!!page: 162
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-27

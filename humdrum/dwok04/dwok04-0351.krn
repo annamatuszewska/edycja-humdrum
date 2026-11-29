@@ -3,65 +3,76 @@
 !!!source: DWOK04
 !!!id: K0351
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M4/4
-=1
-{4cc
-8a
-8b-
-4cc
-4cc
-=2
-4ff
-8ee
-8dd
-4cc
-4a
-=3
-4a
-8a
-8b-
-4cc
-8dd
-8b-
-=4
-4a
-4g
-4f}
-4r
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M4/4	*
+*met(c)	*
+=1	=1
+!LO:TX:a:t=Piosenka skazanego wojskowego.	!
+{4cc	Od
+8a\	u-
+8b-	-ro
+4cc	dze-
+4cc	-nia
+=2	=2
+4ff	ży-
+8ee	-łem
+8dd	swo-
+4cc	-bo-
+4a	-dnie,
+=3	=3
+4a\	do-
+8a\	-rosłem
+8b-	.
+(4cc	do-
+8dd)	.
+8b-	-syć
+=4	=4
+4a	szczęśliwie,
+4g	.
+4f}	.
+4r	.
 !!LO:LB:g=esac
-=5
-{4f
-8dd
-8b-
-4ff
-8ee
-8dd
-=6
-4cc
-8dd
-8b-
-4a
-4g
-=7
-4a
-8a
-8b-
-4cc
-8dd
-8b-
-=8
-4a
-4g
-4f}
-4r
-==
-*-
+=5	=5
+{4f	ja
+8dd	w_cywilno-
+8b-	.
+(4ff	.
+8ee)	.
+8dd	-ści
+=6	=6
+4cc	miałem
+8dd	.
+8b-	wy-
+4a	-go-
+4g	-dy,
+=7	=7
+4a	lecz
+8a	to
+8b-/	nie
+(4cc	by-
+8dd)	.
+8b-	-ło
+=8	=8
+4a	ży-
+4g	-czli-
+4f}	-wie.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Od urodzenia żyłem swobodnie,
+!!dorosłem dosyć szczęśliwie,
+!!ja w cywilności miałem wygody,
+!!lecz to nie było życzliwie.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=204 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 190-191} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 190-191}
 !!!page: 190-191
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29
