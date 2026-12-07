@@ -3,89 +3,103 @@
 !!!source: DWOK04
 !!!id: K0401
 !!!signature: 0440100012
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{4dd
-8ee
-=2
-16ee
-16f#
-8g
-8b
-=3
-4dd
-8ee
-=4
-16ee
-16f#
-8a
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{4dd	.
+8ee	.
+=2	=2
+!LO:TX:t=P:problem=mixed beam	!
+16eeL	.
+16f#J	.
+8gL	.
+8b/J	.
+=3	=3
+4dd	.
+8ee	.
+=4	=4
+!LO:TX:t=P:problem=mixed beam	!
+16eeL	.
+16f#J	.
+8aL	.
+8g}J	.
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8ee
-=6
-16ee
-16f#
-8g
-16b
-16cc#
-=7
-16dd
-16dd
-4ee
-=8
-16ee
-16f#
-8a
-8g}
+=5	=5
+{8dd	Na
+8dd	moście
+8ee	.
+=6	=6
+16ee	trawka
+16f#	.
+8g	ro-
+16b/L	-śnie,
+16cc/J#	.
+=7	=7
+16dd/L	pod
+16dd/J	.
+4ee/	mostem
+=8	=8
+16ee	bez
+16f#	da
+8a	i
+8g}	bez;
 !!LO:LB:g=esac
-=9
-{16d
-16g
-16b
-16a
-8cc
-=10
-16b
-16f#
-8g
-8d
-=11
-16d
-16g
-16b
-16a
-8cc
-=12
-16b
-16f#
-16g
-16f#
-16g
-16b}
+=9	=9
+{16d	takem
+16g	.
+16b/L	ci
+16aJ	.
+8cc	się
+=10	=10
+16b/	spodoba-
+16f#	.
+8g\L	.
+8d\J	-ła
+=11	=11
+16d	to
+16g	mnie
+16b/L	Ja
+16aJ	.
+8cc	siu
+=12	=12
+16b/	bierz
+16f#	.
+16gL	da
+16f#	i
+16g	bierz,
+16b}/J	.
 !!LO:LB:g=esac
-=13
-{16d
-16g
-16b
-16a
-16dd
-16cc
-=14
-16b
-16f#
-8a
-8g}
-==
-*-
+=13	=13
+{16d	to
+16g	mnie
+16b/L	Ja
+16aJ	.
+16ddL	siu
+16ccJ	.
+=14	=14
+16b/	bierz
+16f#	da
+8a	i
+8g}	bierz.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Na moście trawka rośnie,
+!!pod mostem bez da i bez;
+!!takem ci się spodobała
+!!to mnie Ja siu bierz da i bierz,
+!!to mnie Ja siu bierz da i bierz.
+!!@@END: VERSES
+!!!role-singer: Mistress
+!!!role-listener: Boy
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=247 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 233} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 233}
 !!!page: 233
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-04

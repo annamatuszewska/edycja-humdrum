@@ -3,164 +3,174 @@
 !!!source: DWOK04
 !!!id: K0391b
 !!!signature: 0439100002
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8g
-8g
-4cc
-=2
-8cc
-4b
-8g
-=3
-16g
-16b
-8dd
-4ff
-=4
-8gg
-4ee
-8cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Krakowiak	!
+{8g	Z_tamtej
+8g	.
+4cc	stro-
+=2	=2
+8cc	-ny
+4b	Wisły,
+8g	.
+=3	=3
+16g\L	trzy
+16bJ	.
+8dd	pa-
+4ff	-nien-
+=4	=4
+8gg	-ki
+4ee	wyszły
+8cc}	.
 !!LO:LB:g=esac
-=5
-{8g
-8g
-4cc
-=6
-8cc
-4b
-8g
-=7
-8b
-8dd
-4ff
-=8
-8ff
-4ee
-8cc}
+=5	=5
+{8g	Je-
+8g	-dnej
+4cc	by-
+=6	=6
+8cc	-ło
+4b	Han-
+8g	-ka,
+=7	=7
+8b	a
+8dd	dru-
+4ff	-giej
+=8	=8
+8ff	Ma-
+4ee	-rynka.
+8cc}	.
 !!LO:LB:g=esac
-=9
-{8g
-8g
-4cc
-=10
-8cc
-4b
-8g
-=11
-16g
-16b
-8dd
-4ff
-=12
-16ff
-16gg
-4ee
-8cc}
+=9	=9
+{8g	Z_tamtej
+8g	.
+4cc	stro-
+=10	=10
+8cc	-ny
+4b	Wisły,
+8g	.
+=11	=11
+16g\L	trzy
+16bJ	.
+8dd	pa-
+4ff	-nien-
+=12	=12
+16ff/L	-ki
+16gg/J	.
+4ee	wyszły
+8cc}	.
 !!LO:LB:g=esac
-=13
-{8g
-8g
-4cc
-=14
-16cc
-16b
-4b
-8g
-=15
-8b
-8dd
-4ff
-=16
-8ff
-4ee
-8cc}
+=13	=13
+{8g	Je-
+8g	-dnej
+4cc	by-
+=14	=14
+16ccL/	-ło
+16b/J	.
+4b/	Han-
+8g	-ka,
+=15	=15
+8b	a
+8dd	dru-
+4ff	-giej
+=16	=16
+8ff	Ma-
+4ee	-rynka.
+8cc}	.
 !!LO:LB:g=esac
-=17
-{8g
-8g
-8cc
-8dd
-=18
-8b
-8b
-8b
-8g
-=19
-8g
-8g
-4ff
-=20
-16ff
-16ee
-4ee
-8cc}
+=17	=17
+{8gL	.
+8gJ	.
+8ccL	.
+8ddJ	.
+=18	=18
+8b/L	.
+8b/J	.
+8b/L	.
+8gJ	.
+=19	=19
+8gL	.
+8gJ	.
+4ff	.
+=20	=20
+16f/fL	.
+16ee/J	.
+4ee	.
+8cc}	.
 !!LO:LB:g=esac
-=21
-{8gg
-8gg
-8cc
-8cc
-=22
-16cc
-16b
-4b
-8g
-=23
-8g
-8b
-4dd
-=24
-16dd
-16ee
-4cc
-8g}
+=21	=21
+{8ggL/	A
+8gg/J	trze-
+8cc/L	-ciej
+8cc/J	.
+=22	=22
+16ccL/	nie-
+16b/J	.
+4b/	-powiem
+8g	.
+=23	=23
+8gL	bo
+8b/J	mo-
+4dd	-ja
+=24	=24
+16ddL	ko-
+16eeJ	.
+4cc	-chanka
+8g}\	.
 !!LO:LB:g=esac
-=25
-{8cc
-8g
-4g
-=26
-8e
-4d
-8f
-=27
-8a
-8cc
-4b
-=28
-8g
-4cc
-8dd}
+=25	=25
+{8cc/L	.
+8gJ	.
+4g	.
+=26	=26
+8e	.
+4d	.
+8f	.
+=27	=27
+8a\L	.
+8ccJ	.
+4b	.
+=28	=28
+8g	.
+4cc	.
+8dd}	.
 !!LO:LB:g=esac
-=29
-{16ee
-16ff
-8gg
-4cc
-=30
-8cc
-4b
-16g
-16g
-=31
-8g
-8b
-4dd
-=32
-16dd
-16ee
-4cc}
-8r
-==
-*-
+=29	=29
+{16e/Le	.
+16ff/J	.
+8gg	.
+4cc	.
+=30	=30
+8cc	.
+4b	.
+16gL	.
+16gJ	.
+=31	=31
+8gL	.
+8b/J	.
+4dd	.
+=32	=32
+16ddL	.
+16eeJ	.
+4cc}	.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Z tamtej strony Wisły, trzy panienki wyszły
+!!Jednej było Hanka, a drugiej Marynka.
+!!A trzeciej niepowiem bo moja kochanka
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
 !!!ONB: Wariant alternatywny
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=239 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 225-226} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 225-226}
 !!!page: 225-226
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-03

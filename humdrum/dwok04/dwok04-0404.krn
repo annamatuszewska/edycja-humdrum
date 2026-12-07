@@ -3,186 +3,197 @@
 !!!source: DWOK04
 !!!id: K0404
 !!!signature: 0440400000
-**kern
-*clefG2
-*k[f#c#]
-*D:
-*M3/8
-=1
-{16dd
-16dd
-8cc#
-8cc#
-=2
-16dd
-16b
-8.a
-16cc#
-=3
-16dd
-16dd
-8cc#
-8cc#
-=4
-16dd
-16b
-8.a
-16f#}
+**kern	**text
+*clefG2	*
+*k[f#c#]	*
+*D:	*
+*M3/8	*
+=1	=1
+{16dd	Karcz
+16dd	mareczko
+8cc#	.
+8cc#	.
+=2	=2
+16dd	lij
+16b	piwecz-
+8.a	.
+16cc#	-ko
+=3	=3
+16dd	i
+16dd	pisz
+8cc#	na
+8cc#	ścia-
+=4	=4
+16dd	-nę
+16b	na
+8.a	ścia-
+16f#}	-nę,
 !!LO:LB:g=esac
-=5
-{16g
-16g
-8f#
-8f#
-=6
-16g
-16e
-8.d
-16f#
-=7
-16g
-16g
-8f#
-8f#
-=8
-16g
-16e
-8.d
-16d}
+=5	=5
+{16g	zapłaci
+16g	.
+8f#	.
+8f#	ci
+=6	=6
+16g	Marysień-
+16e	.
+8.d	.
+16f#	-ka
+=7	=7
+16g	jak
+16g	ją
+8f#	dosta-
+8f#	.
+=8	=8
+16g	-nę
+16e	dosta-
+8.d	.
+16d}	-nę.
 !!LO:LB:g=esac
-=9
-{16e
-16e
-8d
-16e
-16f#
-=10
-16g
-16g
-8f#
-8a
-=11
-16e
-16e
-8d
-16e
-16f#
-=12
-16g
-16g
-8f#
-8d}
+=9	=9
+{16eL	.
+16eJ	.
+8dL	.
+16e	.
+16fJ#	.
+=10	=10
+16gL	.
+16gJ	.
+8f#L	.
+8aJ	.
+=11	=11
+16eL	.
+16eJ	.
+8dL	.
+16e	.
+16fJ#	.
+=12	=12
+16gL	.
+16gJ	.
+8f#L	.
+8d}J	.
 !!LO:LB:g=esac
-=13
-{16e
-16e
-8d
-16e
-16f#
-=14
-16g
-16g
-8f#
-8a
-=15
-16e
-16e
-8d
-16e
-16f#
-=16
-16g
-16g
-8f#
-8d}
+=13	=13
+{16eL	.
+16eJ	.
+8dL	.
+16e	.
+16fJ#	.
+=14	=14
+16gL	.
+16gJ	.
+8f#L	.
+8aJ	.
+=15	=15
+16eL	.
+16eJ	.
+8dL	.
+16e	.
+16fJ#	.
+=16	=16
+16gL	.
+16gJ	.
+8f#L	.
+8d}J	.
 !!LO:LB:g=esac
-=17
-{8a
-4gg
-=18
-16gg
-16gg
-8ff#
-8aa
-=19
-16ee
-16ee
-8dd
-16ee
-16ff#
-=20
-16gg
-16gg
-8ff#
-8dd}
+=17	=17
+{8a	.
+4gg	.
+=18	=18
+16ggL	.
+16ggJ	.
+8ff#L	.
+8aaJ	.
+=19	=19
+16eeL	.
+16eeJ	.
+8ddL	.
+16ee	.
+16ffJ#	.
+=20	=20
+16ggL	.
+16ggJ	.
+8ff#L	.
+8dd}J	.
 !!LO:LB:g=esac
-=21
-{8a
-4gg
-=22
-16gg
-16gg
-8ff#
-8aa
-=23
-16ee
-16ee
-8dd
-16ee
-16ff#
-=24
-16gg
-16gg
-8ff#
-8dd}
+=21	=21
+{8a	.
+4gg	.
+=22	=22
+16ggL	.
+16ggJ	.
+8ff#L	.
+8aaJ	.
+=23	=23
+16eeL	.
+16eeJ	.
+8ddL	.
+16ee	.
+16ffJ#	.
+=24	=24
+16ggL	.
+16ggJ	.
+8ff#L	.
+8dd}J	.
 !!LO:LB:g=esac
-=25
-{16ee
-16gg
-8.bb
-16ee
-=26
-16gg
-16gg
-8ff#
-8aa
-=27
-16ee
-16ee
-8dd
-16ee
-16ff#
-=28
-16gg
-16gg
-8ff#
-8dd}
+=25	=25
+{16eeL	.
+16ggJ	.
+8.bbL	.
+16eeJ	.
+=26	=26
+16ggL	.
+16ggJ	.
+8ff#L	.
+8aaJ	.
+=27	=27
+16eeL	.
+16eeJ	.
+8ddL	.
+16ee	.
+16ffJ#	.
+=28	=28
+16ggL	.
+16ggJ	.
+8ff#L	.
+8dd}J	.
 !!LO:LB:g=esac
-=29
-{16ee
-16gg
-8.bb
-16ee
-=30
-16gg
-16gg
-8ff#
-8aa
-=31
-16ee
-16ee
-8dd
-16ee
-16ff#
-=32
-16gg
-16gg
-8ff#
-8dd}
-==
-*-
+=29	=29
+{16eeL	.
+16ggJ	.
+8.bbL	.
+16eeJ	.
+=30	=30
+16ggL	.
+16ggJ	.
+8ff#L	.
+8aaJ	.
+=31	=31
+16eeL	.
+16eeJ	.
+8ddL	.
+16ee	.
+16ffJ#	.
+=32	=32
+16ggL	.
+16ggJ	.
+8ff#L	.
+8dd}J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Karczmareczko lij piweczko
+!!i pisz na ścianę na ścianę,
+!!zapłaci ci Marysieńka
+!!jak ją dostanę dostanę.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Woman
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=248 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 234-235} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 234-235}
 !!!page: 234-235
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-04

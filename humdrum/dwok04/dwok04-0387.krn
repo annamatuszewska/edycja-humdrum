@@ -3,67 +3,78 @@
 !!!source: DWOK04
 !!!id: K0387
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{16a
-16b
-8cc
-8dd
-8dd
-=2
-8ff#
-16ee
-16a
-8dd
-16b
-16g
-=3
-16a
-16b
-8cc
-8dd
-8dd
-=4
-8ff#
-16ee
-16a
-8dd
-16b
-16g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+{16a\	Da
+16b	i
+8cc	cho-
+8dd	-dzi-
+8dd	-łam
+=2	=2
+8ff#	ko-
+16eeL	-le
+16a\J	.
+8dd	rzéc-
+16b/L	-ki
+16gJ	.
+=3	=3
+16a\	da
+16b	i
+8cc	zgu-
+8dd	-bi-
+8dd	-łam
+=4	=4
+8ff#	ko-
+16eeL	-ra-
+16a\J	.
+8dd	-licki.
+16b/L	.
+16g}J	.
 !!LO:LB:g=esac
-=5
-{16a
-16a
-8b
-8b
-16b
-16g
-=6
-8a
-8cc
-8ee
-16dd
-16b
-=7
-16a
-16a
-8b
-8b
-16b
-16g
-=8
-8a
-8cc
-8ee
-8g}
-==
-*-
+=5	=5
+{16a\	Da
+16a\	że-
+8b	-byś
+8b	mi
+16b/L	je
+16gJ	.
+=6	=6
+8a\	Ja-
+8cc	-siu
+8ee	na-
+16dLd	-laz,
+16bJ	.
+=7	=7
+16a\	da
+16a\	da-
+8b	-łabym
+8b	.
+16b/L	ci
+16gJ	.
+=8	=8
+8a\	buzi
+8cc	.
+8ee	za-
+8g}\	-raz.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Da i chodziłam kole rzécki
+!!da i zgubiłam koralicki.
+!!Da żebyś mi je Jasiu nalaz,
+!!da dałabym ci buzi zaraz.
+!!@@END: VERSES
+!!!role-singer: Young Girl
+!!!role-listener: Young Boy
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=238 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 224} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 224}
 !!!page: 224
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-03

@@ -3,186 +3,201 @@
 !!!source: DWOK04
 !!!id: K0425
 !!!signature:
-**kern
-*clefG2
-*k[b-e-]
-*B-:
-*M3/8
-=1
-{16cc
-16dd
-8b-
-8f
-=2
-16ee-
-16gg
-8ff
-8ee-
-=3
-16cc
-16dd
-8b-
-8f
-=4
-16ee-
-16cc
-8a
-8b-}
+**kern	**text
+*clefG2	*
+*k[b-e-]	*
+*B-:	*
+*M3/8	*
+=1	=1
+{16cc	Świnia
+16dd	.
+8b-	my
+8f	się
+=2	=2
+16ee-	oproszczy-
+16gg	.
+8ff	.
+8ee-	-ła
+=3	=3
+16cc	w_sieni
+16dd	.
+8b-	na
+8f	grzę-
+=4	=4
+16ee-	-dzie,
+16cc	na
+8a	grzędzie.
+8b-}/	.
 !!LO:LB:g=esac
-=5
-{16cc
-16dd
-16b-
-16a
-8f
-=6
-16ee-
-16gg
-16aa
-16ff
-8dd
-=7
-16cc
-16dd
-8b-
-8f
-=8
-16ee-
-16cc
-8a
-8b-}
+=5	=5
+{16cc	Je-
+16dd	-dno
+16b-L	pro-
+16a\J	.
+8f	-się
+=6	=6
+16ee-	ta-
+16gg	-kie
+16aaL	mą-
+16ffJ	.
+8dd	-dre,
+=7	=7
+16cc	sołtysem
+16dd	.
+8b-	.
+8f	bę-
+=8	=8
+16ee-	-dzie,
+16cc	da
+8a	będzie.
+8b-}/	.
 !!LO:LB:g=esac
-=9
-{16dd
-16ff
-8aa
-8gg
-=10
-8cc
-8gg
-8ff
-=11
-16dd
-16ff
-8aa
-8gg
-=12
-16ee-
-16cc
-8a
-8b-}
+=9	=9
+{16ddL	.
+16ffJ	.
+8aaL	.
+8ggJ	.
+=10	=10
+8cc	.
+8ggL	.
+8ffJ	.
+=11	=11
+16ddL	.
+16ffJ	.
+8aaL	.
+8ggJ	.
+=12	=12
+16eeL-	.
+16ccJ	.
+8aL	.
+8b-/J}	.
 !!LO:LB:g=esac
-=13
-{16cc
-16dd
-16b-
-16a
-8f
-=14
-16ee-
-16ee-
-8ff
-8dd
-=15
-16r
-16cc
-8dd
-8b-
-=16
-16ee-
-16cc
-8a
-8b-}
+=13	=13
+{16ccL	.
+16ddJ	.
+16b-/L	.
+16a	.
+8fJ	.
+=14	=14
+16eLe-	.
+16eeJ-	.
+8ffL	.
+8ddJ	.
+=15	=15
+16r	.
+16cc	.
+8ddL	.
+8b-J	.
+=16	=16
+16ee-L	.
+16ccJ	.
+8aL	.
+8b-}J/	.
 !!LO:LB:g=esac
-=17
-{16cc
-16ee
-8ff
-16ff
-16ee
-=18
-8cc
-8ff
-16cc
-16a
-=19
-16cc
-16ee
-8ff
-16ff
-16ee
-=20
-8cc
-8a
-8b-}
+=17	=17
+{16ccL	.
+16ee	.
+8ffJ	.
+(8ggq	.
+16ff)L	.
+16eeJ	.
+=18	=18
+8ccL	.
+8eeq	.
+8ffJ	.
+16ccL	.
+16a\J	.
+=19	=19
+16ccL	.
+16ee	.
+8ffJ	.
+8ggq	.
+16ffL	.
+16eeJ	.
+=20	=20
+8ccL	.
+8a\	.
+8b-}J	.
 !!LO:LB:g=esac
-=21
-{16cc
-16dd
-8b-
-16b-
-16a
-=22
-8f
-8ee
-8ff
-=23
-16cc
-16dd
-8b-
-16b-
-16a
-=24
-8f
-8a
-8b-}
+=21	=21
+{16ccL	.
+16dd	.
+8b-J	.
+16b-L	.
+16a\J	.
+=22	=22
+8f	.
+8eeL	.
+8ffJ	.
+=23	=23
+16ccL	.
+16ddJ	.
+8b-/	.
+16b-L	.
+16a\J	.
+=24	=24
+8f	.
+8aL	.
+8b-/J}	.
 !!LO:LB:g=esac
-=25
-{16cc
-16ee
-8ff
-16ff
-16ee
-=26
-8cc
-8ff
-16cc
-16a
-=27
-16cc
-16ee
-8ff
-16ff
-16ee
-=28
-8cc
-8a
-8b-}
+=25	=25
+{16ccL	.
+16ee	.
+8ffJ	.
+(8ggq	.
+16ff)L	.
+16eeJ	.
+=26	=26
+8ccL	.
+8eeq	.
+8ffJ	.
+16ccL	.
+16a\J	.
+=27	=27
+16ccL	.
+16ee	.
+8ffJ	.
+8ggq	.
+16ffL	.
+16eeJ	.
+=28	=28
+8ccL	.
+8a\	.
+8b-J}	.
 !!LO:LB:g=esac
-=29
-{16cc
-16dd
-8b-
-16b-
-16a
-=30
-8f
-8ee
-8ff
-=31
-16cc
-16dd
-8b-
-16b-
-16a
-=32
-8f
-8a
-8b-}
-==
-*-
+=29	=29
+{16cLc	.
+16dd	.
+8b-J	.
+16b-L	.
+16a\J	.
+=30	=30
+8f	.
+8eeL	.
+8ffJ	.
+=31	=31
+16ccL	.
+16ddJ	.
+8b-/	.
+16b-L	.
+16a\J	.
+=32	=32
+8f	.
+8aL	.
+8b-/J}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Świnia my się oproszczyła
+!!w sieni na grzędzie, na grzędzie.
+!!Jedno prosię takie mądre,
+!!sołtysem będzie, da będzie.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=259 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 245-246} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 245-246}
 !!!page: 245-246
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-07
