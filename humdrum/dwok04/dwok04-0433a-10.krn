@@ -3,58 +3,74 @@
 !!!source: DWOK04
 !!!id: K0433a
 !!!signature: 0443300010
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16b
-16b
-8cc
-8ee
-=2
-8.dd
-16a
-16cc
-16dd
-=3
-16b
-16b
-8cc
-8ee
-=4
-8.dd
-16d
-16f#
-16g}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#]	*	*
+*G:	*	*
+*M3/8	*	*
+=1	=1	=1
+{16b	Cięż-	A
+16b	-ko	te
+8cc	my	ludzkie
+8ee	cię	.
+=2	=2	=2
+8.dd	żal	o-
+16a	dzie-	-mó-
+16cc	-wu-	-wis-
+16dd	-cho,	-ka,
+=3	=3	=3
+16b	cięż-	pój-
+16b	-ko	-dą
+8cc	my	na
+8ee	cię	stro-
+=4	=4	=4
+8.dd	żal	-nę
+16d	da	na
+16f#	i	stro
+16g}	żal,	nę;
 !!LO:LB:g=esac
-=5
-{16b
-16b
-8a
-8f#
-=6
-8.g
-16a
-16cc
-16g
-=7
-16b
-16b
-8cc
-16a
-16f#
-=8
-8.g
-16d
-16f#
-16g}
-==
-*-
-!!!ONB: Partia wokalna 
+=5	=5	=5
+{16b	przez	tyś
+16b	te	ko-
+8a\	ludzkie	-cha-
+8f#\	.	-nek,
+=6	=6	=6
+8.g	o-	to
+16a	-mó-	ma-
+16cc	-wiska	-luśką
+16g	.	.
+=7	=7	=7
+16b	nie	weźniesz
+16b	bę-	.
+8cc	-dę	za
+16aL	cię	żo-
+16f#J	.	.
+=8	=8	=8
+8.g	miał	-nę
+16d	da	za
+16f#	i	żo-
+16g}	miał.	-nę.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Ciężko my cię żal dziewucho,
+!!ciężko my cię żal da i żal,
+!!przez te ludzkie omówiska
+!!nie będę cię miał da i miał.
+!!@VERSE:
+!!2. A te ludzkie omówiska,
+!!pójdą na stronę na stro nę;
+!!tyś kochanek, to maluśką
+!!weźniesz za żonę za żonę.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!role-listener: Girl
+!!!singer-sex: Male
+!!!ONB: Partia wokalna
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=264 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 250} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 250}
 !!!page: 250
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-09

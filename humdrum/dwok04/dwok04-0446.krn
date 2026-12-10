@@ -3,154 +3,158 @@
 !!!source: DWOK04
 !!!id: K0446
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M3/8
-=1
-{8a
-8g
-8f
-=2
-16a
-16a
-8g
-8f
-=3
-8a
-8g
-8f
-=4
-16b
-16cc
-16b-
-16g
-8cc}
+**kern	**dynam
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M3/8	*
+=1	=1
+{8aL	.
+8g	.
+8fJ	.
+=2	=2
+16aL	.
+16aJ	.
+8gL	.
+8fJ	.
+=3	=3
+8aL	.
+8g	.
+8fJ	.
+=4	=4
+16bL	.
+16ccJ	.
+16b-L	.
+16g\	.
+8cc}J	.
 !!LO:LB:g=esac
-=5
-{8a
-8g
-8f
-=6
-16a
-16a
-8g
-8f
-=7
-8a
-8g
-8f
-=8
-16cc
-16b-
-16g
-16e
-8f}
+=5	=5
+{8aL	.
+8g	.
+8fJ	.
+=6	=6
+16aL	.
+16aJ	.
+8gL	.
+8fJ	.
+=7	=7
+8aL	.
+8g	.
+8fJ	.
+=8	=8
+16cLc	.
+16b-J	.
+16gL	.
+16e	.
+8f}J	.
 !!LO:LB:g=esac
-=9
-{16a
-16cc
-16ee
-16ff
-16dd
-16b-
-=10
-16a
-16cc
-16ee
-16gg
-8ff
-=11
-16a
-16cc
-16ee
-16ff
-16dd
-16b-
-=12
-16cc
-16cc
-8cc
-8cc}
+=9	=9
+{16a\L	.
+16cc	.
+16ee	.
+16ff	.
+16dd	.
+16b-J	.
+=10	=10
+16a\L	.
+16cc	.
+16ee	.
+16gg	.
+8ffJ	.
+=11	=11
+16a\L	.
+16cc	.
+16ee	.
+16ff	.
+16dd	.
+16b-J	.
+=12	=12
+16ccL	.
+16ccJ	.
+8cc/L	.
+8cc}/J	.
 !!LO:LB:g=esac
-=13
-{16a
-16cc
-16ee
-16ff
-16dd
-16b-
-=14
-16a
-16cc
-16ee
-16gg
-8ff
-=15
-16a
-16cc
-16ee
-16ff
-16dd
-16b-
-=16
-16cc
-16cc
-8cc
-8cc}
+=13	=13
+{16a\L	.
+16cc	.
+16ee	.
+16ff	.
+16dd	.
+16b-J	.
+=14	=14
+16a\L	.
+16cc	.
+16ee	.
+16gg	.
+8ffJ	.
+=15	=15
+16a\L	.
+16cc	.
+16ee	.
+16ff	.
+16dd	.
+16b-J	.
+=16	=16
+16ccL	.
+16ccJ	.
+8cc/L	.
+8cc}/J	.
 !!LO:LB:g=esac
-=17
-{4cc
-16dd
-16b-
-=18
-16a
-16cc
-16dd
-16gg
-8ff
-=
-16bb-
-16r
-24ff
-24gg
-24ff
-16dd
-16b-
-=19
-16cc
-16cc
-8cc
-8cc}
+=17	=17
+{4cc/^	.
+16ddL	.
+16b-J	.
+=18	=18
+16a\L	.
+16cc	.
+16dd	.
+16gg	.
+8ffJ	.
+=19	=19
+16bb-	ff
+16r	.
+*Xtuplet	*
+24ffL	.
+24gg	.
+24ffJ	.
+16ddL	.
+16b-J	.
+=20	=20
+16ccL	.
+16ccJ	.
+8cc/L	.
+8cc}/J	.
 !!LO:LB:g=esac
-=20
-{4cc
-16dd
-16b-
-=21
-16a
-16cc
-16ee
-16gg
-8ff
-=
-16ddd
-16r
-24ff
-24gg
-24ff
-16dd
-16b-
-=22
-16cc
-16cc
-8cc
-8cc}
-==
-*-
+=21	=21
+{4cc/^	.
+16ddL	.
+16b-J	.
+=22	=22
+16a\L	.
+16cc	.
+16ee	.
+16gg	.
+8ffJ	.
+=23	=23
+8dddq	.
+16ddd	.
+16r	.
+24ffL	.
+24gg	.
+24ffJ	.
+16ddL	.
+16b-J	.
+=24	=24
+16ccL	.
+16ccJ	.
+8cc/L	.
+8cc}/J	.
+==	==
+*-	*-
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
-!!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
+!!!URL: https://kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=271 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 257} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 257}
 !!!page: 257
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-10

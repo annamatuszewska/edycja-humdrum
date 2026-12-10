@@ -3,129 +3,139 @@
 !!!source: DWOK04
 !!!id: K0441
 !!!signature:
-**kern
-*clefG2
-*k[]
-*C:
-*M3/8
-=1
-{16b
-16dd
-8cc
-8a
-=2
-4.g
-=3
-16g
-16b
-8cc
-8a
-=4
-4.dd}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M3/8	*
+=1	=1
+{16bL	.
+16ddJ	.
+8ccL	.
+8a\J	.
+=2	=2
+4.g	.
+=3	=3
+16gL	.
+16b/J	.
+8ccL	.
+8a\J	.
+=4	=4
+4.dd}	.
 !!LO:LB:g=esac
-=5
-{8g
-16b
-16cc
-8dd
-=6
-8cc
-16ee
-16dd
-16ff
-16ee
-=7
-16dd
-16cc
-16b
-16cc
-8dd
-=8
-8cc
-8a
-8g}
+=5	=5
+{8g\	.
+16bL	.
+16cc	.
+8ddJ	.
+=6	=6
+8cc	.
+16eeL	.
+16ddJ	.
+16ffL	.
+16eeJ	.
+=7	=7
+16ddL	.
+16cc	.
+16b	.
+16ccJ	.
+8dd	.
+=8	=8
+8cc	.
+8aL	.
+8g}J	.
 !!LO:LB:g=esac
-=9
-{16cc
-16ee
-8gg
-8ff#
-=10
-4gg
-8ee
-=11
-16ee
-16ff
-8ff
-8dd
-=12
-4cc
-8g}
+=9	=9
+{16cc	Oj
+16ee	i
+8gg	psy
+8ff#	Ma-
+=10	=10
+4gg	-zu-
+8ee	-ry,
+=11	=11
+16ee	da
+16ffn	i
+8ff	psy,
+8dd	da
+=12	=12
+4cc	i
+8g}	psy;
 !!LO:LB:g=esac
-=13
-{16cc
-16ee
-8gg
-8ff#
-=14
-4gg
-8ee
-=15
-16ee
-16ff
-8ff
-8dd
-=16
-4cc
-8g}
+=13	=13
+{16cc	Oj
+16ee	szły
+8gg	na
+8ff#	Ku-
+=14	=14
+4gg	-ja-
+8ee	-wy,
+=15	=15
+16ee	da
+16ffn	i
+8ff	szły,
+8dd	da
+=16	=16
+4cc	i
+8g}	szły;
 !!LO:LB:g=esac
-=17
-{8cc
-8ee
-16dd
-16b
-=18
-16cc
-16ee
-8gg
-16ff
-16dd
-=19
-8cc
-8ee
-16dd
-16b
-=20
-16cc
-16a
-8a
-8g}
+=17	=17
+{8cc	Oj
+8ee	zo-
+16dd	-ba-
+16b	-czy-
+=18	=18
+16cc	-ły
+16ee	raroga,
+8gg	.
+16ffL	.
+16ddJ	.
+=19	=19
+8cc	da
+8ee	i
+16dd	myśla-
+16b	.
+=20	=20
+16cc/	-ły
+16a	że
+8bq	.
+8a	Bo-
+8g}	-ga
 !!LO:LB:g=esac
-=21
-{8cc
-8ee
-16dd
-16b
-=22
-16cc
-16ee
-8gg
-16ff
-16dd
-=23
-8cc
-8ee
-16dd
-16b
-=24
-16cc
-16a
-8a
-8g}
-==
-*-
+=21	=21
+{8cc	Oj
+8ee	zo-
+16dd	-ba-
+16b	-czy-
+=22	=22
+16cc	-ły
+16ee	raroga,
+8gg	.
+16fLf	.
+16ddJ	.
+=23	=23
+8cc	da
+8ee	i
+16dd	myśla-
+16b	.
+=24	=24
+16cc/	-ły
+16a	że
+8bq	.
+8a	Bo-
+8g}	-ga
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Oj i psy Mazury, da i psy, da i psy;
+!!Oj szły na Kujawy, da i szły, da i szły;
+!!Oj zobaczyły raroga, da i myślały że Boga
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=268 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 254-255} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 254-255}
 !!!page: 254-255
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-10

@@ -3,122 +3,140 @@
 !!!source: DWOK04
 !!!id: K0447
 !!!signature: 0444700000
-**kern
-*clefG2
-*k[f#c#g#]
-*A:
-*M3/8
-=1
-{8cc#
-8ee
-8ee
-=2
-8ee
-8ee
-8ee}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#c#g#]	*	*
+*A:	*	*
+*M3/8	*	*
+=1	=1	=1
+{8cc#L	.	.
+8ee	.	.
+8eeJ	.	.
+=2	=2	=2
+8eeL	.	.
+8ee	.	.
+8ee}J	.	.
 !!LO:LB:g=esac
-=3
-{16cc#
-16ee
-16ee
-16dd
-16cc#
-16b
-=4
-16cc#
-16dd
-8ee
-8b
-=5
-16cc#
-16ee
-16ee
-16dd
-16cc#
-16b
-=6
-16cc#
-16dd
-8ee
-8b}
+=3	=3	=3
+{16cc#	Nie	Lepsza
+16ee	bę-	.
+16eeL	-dę	w_gościn-
+16ddJ	.	.
+16ccL#	ja	.
+16bJ	.	.
+=4	=4	=4
+16cc#	żon	-cu
+16dd	.	Kasi-
+8ee	pszenicy	.
+8b	.	-ca
+=5	=5	=5
+16cc#	bo	ni
+16ee	ro-	że
+16eeL	-sa	li
+16ddJ	.	w_po-
+16cc#L	u-	.
+16bJ	.	.
+=6	=6	=6
+16cc#	-padła	-lu
+16dd	.	pszenica,
+8ee	na	.
+8b}	nią;	.
 !!LO:LB:g=esac
-=7
-{16cc#
-16ee
-16ee
-16dd#
-8ff#
-=
-24dd#
-24ee
-24dd#
-16b
-16dd#
-8ee
-=8
-16cc#
-16ee
-16ee
-16dd#
-8ff#
-=
-24dd#
-24ee
-24dd#
-16b
-16dd#
-8ee}
+=7	=7	=7
+{16cc#	i	lepiej
+16ee	dzie	.
+16eeL	Ka-	Ka
+16dd#J	.	.
+8ff#	-sia	się
+=8	=8	=8
+*Xtuplet	*	*
+(24dd#L	do	w_taniec
+24eeJ	.	.
+24dd#)	go-	.
+16bL	-ścin-	wo-
+16ddJ#	.	.
+8ee	-ca,	-dzić,
+=9	=9	=9
+16cc#	i	lepiej
+16ee	dzie	.
+16eeL	Ka-	Ka
+16dd#J	.	.
+8ff#	-sia	się
+=10	=10	=10
+(24dd#L	do	w_taniec
+24eeJ	.	.
+24dd#)	go-	.
+16bL	-ścin-	wo-
+16ddJ#	.	.
+8ee}	-ca,	-dzić,
 !!LO:LB:g=esac
-=9
-{8.cc#
-16b
-16a
-16b
-=10
-16e
-16e
-8g#
-8a
-=11
-16cc#
-16dd
-16cc#
-16b
-16a
-16b
-=12
-16e
-16e
-8g#
-8a}
+=11	=11	=11
+{8.cc#	pójndę	niż
+16b	.	pszeniczkę
+16a\	ja	.
+16b	za-	.
+=12	=12	=12
+16e	-nią	z_pola
+16e	da	.
+8g#	za	zwozić,
+8a	nią,	.
+=13	=13	=13
+16ccL#	pójndę	niż
+16ddJ	.	.
+16cc#L	.	psze-
+16bJ	.	.
+16a\	ja	-niczkę
+16b	za	.
+=14	=14	=14
+16e	nią	z_pola
+16e	da	.
+8g#	za-	zwozić.
+8a}	-nią.	.
 !!LO:LB:g=esac
-=13
-{8.cc#
-16b
-16a
-16b
-=14
-16e
-16e
-8g#
-8a
-=15
-16cc#
-16dd
-16cc#
-16b
-16a
-16b
-=16
-16e
-16e
-8g#
-8a}
-==
-*-
+=15	=15	=15
+{8.cc#	pójndę	niż
+16b	.	pszeniczkę
+16a\	ja	.
+16b	za-	.
+=16	=16	=16
+16e	-nią	z_pola
+16e	da	.
+8g#	za	zwozić,
+8a	nią,	.
+=17	=17	=17
+16ccL#	pójndę	niż
+16ddJ	.	.
+16cc#L	.	psze-
+16bJ	.	.
+16a\	ja	-niczkę
+16b	za	.
+=18	=18	=18
+16e	nią	z_pola
+16e	da	.
+8g#	za-	zwozić.
+8a}	-nią.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Nie będę ja żon pszenicy
+!!bo rosa upadła na nią;
+!!idzie Kasia do gościnca,
+!!pójndę ja zanią da za nią,
+!!pójndę ja za nią da zanią.
+!!@VERSE:
+!!2. Lepsza w gościncu Kasica
+!!niżeli w polu pszenica,
+!!lepiej Ka się w taniec wodzić,
+!!niż pszeniczkę z pola zwozić,
+!!niż pszeniczkę z pola zwozić.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
 !!!ONB: T. 1-2 przygrywka instrumentalna, dwudźwięki
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=272 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 258} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 258}
 !!!page: 258
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-10

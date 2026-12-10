@@ -3,193 +3,204 @@
 !!!source: DWOK04
 !!!id: K0439
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16b
-8dd
-8ff#
-=2
-16ee
-16a
-8cc
-32b
-16.cc
-=3
-16dd
-16b
-8g
-8a
-=4
-16d
-16d
-8f#
-8a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	Nie
+16b/	wiela
+8dd	.
+8ff#	nas
+=2	=2
+16ee	matka
+16a	.
+8cc	miała,
+32bL	.
+16.cJc	.
+=3	=3
+16dd	na
+16b	tarecz-
+8g	.
+8a	-ki
+=4	=4
+16d	wysyła-
+16d	.
+8f#	.
+8a}	-ła.
 !!LO:LB:g=esac
-=5
-{4g
-8a
-=6
-16f#
-16a
-8cc
-32b
-16.cc
-=7
-16dd
-16b
-8g
-8a
-=8
-16d
-16d
-8f#
-8a}
+=5	=5
+{4g	Weź-
+8a	-cie (dzieci)
+=6	=6
+16f#X	kobiałeczki
+16a	.
+8cc	.
+32bL	.
+16.cJc	.
+=7	=7
+8bq	.
+16dd	i
+16b	biegajcie
+8g	.
+8a	.
+=8	=8
+16d	na
+16d	tarecz
+8f#	.
+8a}	ki.
 !!LO:LB:g=esac
-=9
-{16g
-16b
-8dd
-16ff#
-16aa
-=10
-16gg
-16ff#
-8.a
-16cc
-=11
-16b
-16dd
-8dd
-8b
-=12
-16ee
-16cc
-8.a
-16cc}
+=9	=9
+{16Lg	.
+16b/J	.
+8ddL	.
+16ff#	.
+16aaJ	.
+=10	=10
+16ggL	.
+16ff#J	.
+8.a\	.
+16cc	.
+=11	=11
+16bL	.
+16ddJ	.
+8ddL	.
+8bJ	.
+=12	=12
+16eLe	.
+16ccJ	.
+8.a\L	.
+16cc}J	.
 !!LO:LB:g=esac
-=13
-{16b
-16dd
-8dd
-16dd
-16b
-=14
-16cc
-16ee
-8ee
-8gg
-=15
-16gg
-16ff#
-8dd
-8ff#
-=16
-16ee
-16cc
-8.a
-16cc}
+=13	=13
+{16bL	.
+16ddJ	.
+8ddL	.
+16dd	.
+16bJ	.
+=14	=14
+16ccL	.
+16eeJ	.
+8eeL	.
+8ggJ	.
+=15	=15
+16ggL	.
+16ff#J	.
+8ddL	.
+8ff#J	.
+=16	=16
+16eeL	.
+16ccJ	.
+8.a\L	.
+16cc}J	.
 !!LO:LB:g=esac
-=
-{24b
-24dd
-24dd
-8dd
-16cc
-16b
-=17
-16ee
-16cc
-8ee
-8gg
-=18
-8aa
-16gg
-16ff#
-16dd
-16gg
-=19
-16ee
-16cc
-8ee
-8gg}
+=17	=17
+*Xtuplet	*
+{24bL	.
+24dd	.
+24ddJ	.
+8ddL	.
+16cc	.
+16bJ	.
+=18	=18
+16eeL	.
+16ccJ	.
+8eeL	.
+8ggJ	.
+=19	=19
+8aaL	.
+16gg	.
+16ff#	.
+16dd	.
+16ggJ	.
+=20	=20
+16eeL	.
+16ccJ	.
+8eeL	.
+8gg}J	.
 !!LO:LB:g=esac
-=20
-{8aa
-16gg
-16ff#
-16dd
-16gg
-=21
-16ee
-16cc
-8ee
-8gg
-=22
-8aa
-16gg
-16ff#
-16dd
-16gg
-=23
-16ee
-16cc
-8.a
-16cc}
+=21	=21
+{8aaL	.
+16gg	.
+16ff#	.
+16dd	.
+16ggJ	.
+=22	=22
+16eeL	.
+16ccJ	.
+8eeL	.
+8ggJ	.
+=23	=23
+8aaL	.
+16gg	.
+16ff#	.
+16dd	.
+16ggJ	.
+=24	=24
+16eeL	.
+16ccJ	.
+8.a\L	.
+16cc}J	.
 !!LO:LB:g=esac
-=24
-{16a
-16cc
-8ee
-8ee
-=25
-16dd
-16dd
-8.b
-16dd
-=
-24ee
-24dd
-24b
-8g
-8a
-=26
-16d
-16d
-8f#
-8a}
+=25	=25
+{16a\L	.
+16ccJ	.
+8eeL	.
+8eeJ	.
+=26	=26
+16ddL	.
+16ddJ	.
+8.bL	.
+16ddJ	.
+=27	=27
+24eeL	.
+24dd	.
+24bJ	.
+8g\L	.
+8a\J	.
+=28	=28
+16dL	.
+16dJ	.
+8f#L	.
+8a}J	.
 !!LO:LB:g=esac
-=27
-{16g
-16a
-16b
-16a
-16g
-16a
-=28
-16b
-16g
-8b
-8dd
-=
-24ee
-24dd
-24b
-8g
-8a
-=29
-16d
-16d
-8f#
-8a}
-==
-*-
+=29	=29
+{16gL	.
+16aJ	.
+16b/L	.
+16a	.
+16g	.
+16aJ	.
+=30	=30
+16b/L	.
+16gJ	.
+8bL	.
+8ddJ	.
+=31	=31
+24eeL	.
+24dd	.
+24bJ	.
+8gL	.
+8aJ	.
+=32	=32
+16dL	.
+16dJ	.
+8f#L	.
+8a}J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Nie wiela nas matka miała,
+!!na tareczki wysyłała.
+!!Weźcie kobiałeczki
+!!i biegajcie na tareczki.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=267 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 253-254} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 253-254}
 !!!page: 253-254
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-09

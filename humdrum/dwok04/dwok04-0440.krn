@@ -3,191 +3,201 @@
 !!!source: DWOK04
 !!!id: K0440
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16a
-16cc
-8ee
-8ee
-=2
-8dd
-8dd
-16b
-16dd
-=3
-16ee
-16cc
-8a
-8f#
-=4
-16a
-16g
-8.e
-16g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16a\	Świeci
+16cc	.
+8ee	miesiąc
+8ee	.
+=2	=2
+8dd	a
+8dd	nie
+16b	grzeje,
+16dd	.
+=3	=3
+16ee	bez
+16cc	kocha-
+8a	.
+8f#	-nia
+=4	=4
+16a	ser-
+16g	-ce
+8.e	mgleje.
+16g}	.
 !!LO:LB:g=esac
-=5
-{16a
-16cc
-8a
-16f#
-16a
-=6
-16a
-16g
-8e
-8dd
-=7
-16a
-16cc
-8a
-16f#
-16a
-=8
-16b
-16g
-8.e
-16g}
+=5	=5
+{16a\	Trzeba
+16cc	.
+8a	ser-
+16f#L	-ce
+16aJ	.
+=6	=6
+16a	uspo-
+16g	.
+8e	-koić,
+8dd	.
+=7	=7
+16a\	do
+16cc	kochania
+8a	.
+16f#L	.
+16aJ	.
+=8	=8
+16b/	się
+16g	ustro-
+8.e	.
+16g}	-ić.
 !!LO:LB:g=esac
-=9
-{16f#
-16a
-8cc
-8ee
-=10
-16ee
-16dd
-8.e
-16g
-=11
-16f#
-16a
-8f#
-8a
-=12
-16b
-16g
-8.e
-16g}
+=9	=9
+{16fL#	.
+16aJ	.
+8ccL	.
+8eeJ	.
+=10	=10
+16eeL	.
+16ddJ	.
+8.eL	.
+16gJ	.
+=11	=11
+16f#L	.
+16aJ	.
+8f#L	.
+8aJ	.
+=12	=12
+16b/L	.
+16gJ	.
+8.eL	.
+16g}J	.
 !!LO:LB:g=esac
-=13
-{16f#
-16a
-8f#
-8a
-=14
-16a
-16g
-8e
-8dd
-=15
-16dd
-16cc
-8f#
-8a
-=16
-16b
-16g
-8.e
-16g}
+=13	=13
+{16f#L	.
+16aJ	.
+8f#L	.
+8aJ	.
+=14	=14
+16a\L	.
+16g\J	.
+8e\L	.
+8ddJ	.
+=15	=15
+16ddL	.
+16ccJ	.
+8f#L	.
+8aJ	.
+=16	=16
+16b/L	.
+16gJ	.
+8.eL	.
+16g}J	.
 !!LO:LB:g=esac
-=17
-{16a
-16cc
-8ee
-8ee
-=
-8dd
-8dd
-24dd
-24b
-24dd
-=18
-16ee
-16cc
-8a
-8f#
-=19
-16a
-16g
-8.e
-16g}
+=17	=17
+{16a\	Świeci
+16cc	.
+8ee	miesiąc
+8ee	.
+=18	=18
+8dd	a
+8dd	nie
+*Xtuplet	*
+24dd/L	grzeje,
+24b/	.
+24dd/J	.
+=19	=19
+16ee	bez
+16cc	kocha-
+8a	.
+8f#	-nia
+=20	=20
+16a	ser-
+16g	-ce
+8.e	mgleje.
+16g}	.
 !!LO:LB:g=esac
-=
-{24a
-24dd
-24cc
-8a
-16f#
-16a
-=20
-16a
-16g
-8e
-16dd
-16b
-=
-24a
-24dd
-24cc
-8a
-16f#
-16a
-=21
-16b
-16g
-8.e
-16g}
+=21	=21
+{24aL	Trzeba
+24dd/	.
+24cc/J	.
+8a	ser-
+16f#L	-ce
+16aJ	.
+=22	=22
+16a	uspo-
+16g	.
+8e	-koić,
+16ddL/	.
+16b/J	.
+=23	=23
+24aL	do
+24dd/	kochania
+24cc/J	.
+8a	.
+16f#L	.
+16aJ	.
+=24	=24
+16b/	się
+16g	ustro-
+8.e	.
+16g}	-ić.
 !!LO:LB:g=esac
-=22
-{16f#
-16a
-8cc
-8ee
-=23
-16ee
-16dd
-8.e
-16g
-=24
-16f#
-16a
-8f#
-8a
-=25
-16b
-16g
-8.e
-16g}
+=25	=25
+{16fL#	.
+16aJ	.
+8ccL	.
+8eeJ	.
+=26	=26
+16eeL	.
+16ddJ	.
+8.eL	.
+16gJ	.
+=27	=27
+16f#L	.
+16aJ	.
+8f#L	.
+8aJ	.
+=28	=28
+16b/L	.
+16gJ	.
+8.eL	.
+16g}J	.
 !!LO:LB:g=esac
-=26
-{16f#
-16a
-8f#
-8a
-=27
-16b
-16g
-8e
-8dd
-=
-24dd
-24ee
-24cc
-8f#
-8a
-=28
-16b
-16g
-8.e
-16g}
-==
-*-
+=29	=29
+{16f#L	.
+16aJ	.
+8f#L	.
+8aJ	.
+=30	=30
+16b/L	.
+16gJ	.
+8e\L	.
+8ddJ	.
+=31	=31
+24dd/L	.
+24ee/	.
+24cc/J	.
+8f#L	.
+8aJ	.
+=32	=32
+16b/L	.
+16gJ	.
+8.eL	.
+16gJ}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Świeci miesiąc a nie grzeje,
+!!bez kochania serce mgleje.
+!!Trzeba serce uspokoić,
+!!do kochania się ustroić.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=268 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 254} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 254}
 !!!page: 254
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-10

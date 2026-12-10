@@ -3,58 +3,69 @@
 !!!source: DWOK04
 !!!id: K0443
 !!!signature: 0444300010
-**kern
-*clefG2
-*k[]
-*C:
-*M3/8
-=1
-{16dd
-16ff
-8aa
-8dd
-=2
-16ee
-16ee
-8ff
-16dd
-16cc
-=3
-16dd
-16dd
-8.ee
-16dd
-=4
-16cc
-16b
-8g
-8cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Weselna	!
+{(8eeq	.
+16dd)	W_sie-
+16ff	-ni
+8aa	gra-
+8dd	-ją
+=2	=2
+16ee	w_izbie
+16ee	.
+8ff	gra-
+16ddL	-ją
+16ccJ	.
+=3	=3
+16dd	w_komóru-
+16dd	.
+8.ee	.
+16dd	-si
+=4	=4
+16cc	buzi
+16b	.
+8g	da-
+8cc}	-ją.
 !!LO:LB:g=esac
-=5
-{16b
-16cc
-8ee
-8dd
-=6
-16gg
-16ff
-8ee
-8g
-=7
-16b
-16cc
-8ee
-8dd
-=8
-16cc
-16b
-8g
-8cc}
-==
-*-
+=5	=5
+{16b	W_sieni
+16cc	.
+8ee	wódka,
+8dd	.
+=6	=6
+16gg	w_izbie
+16ff	.
+8ee	wódka,
+8g	.
+=7	=7
+16b	w_komóru-
+16cc	.
+8ee	.
+8dd	-si
+=8	=8
+16cc	śpi
+16b	jagód-
+8g	.
+8cc}	-ka.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!W sieni grają w izbie grają
+!!w komórusi buzi dają.
+!!W sieni wódka, w izbie wódka,
+!!w komórusi śpi jagódka.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Część wokalna. "Ob No 169"
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=269 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 255} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 255}
 !!!page: 255
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-10
