@@ -3,42 +3,55 @@
 !!!source: DWOK18
 !!!id: 18087
 !!!signature: 1808700000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{4.cc
-=2
-8b
-8a
-8b
-=3
-4.cc
-=4
-4g}
-8r
+**kern	**text	**text
+*clefG2	*	*
+*k[]	*	*
+*G:	*	*
+*M3/8	*	*
+=1	=1	=1
+!LO:TX:a:t=Gdy Młoda sierotą &colon;	!	!
+{4.cc;	Wstań-	Są-ć
+=2	=2	=2
+8b	-ze	ludzie
+8a\	ojce	.
+8b	.	na
+=3	=3	=3
+4.cc	z_gro-	świe-
+=4	=4	=4
+4g}	-bu,	cie,
+8r	.	.
 !!LO:LB:g=esac
-=5
-{4.cc
-=6
-8b
-8a
-8b
-=7
-8cc
-8g
-8a
-=8
-4.cc
-=9
-4g}
-8r
-==
-*-
+=5	=5	=5
+{4.cc	po-	po-
+=6	=6	=6
+8b	-błogosław	-błogosła-
+8a\	.	.
+8b	.	.
+=7	=7	=7
+8cc	córce	-wią
+8g\	.	sie-
+8a	do	.
+=8	=8	=8
+4.cc	ślu-	-ro-
+=9	=9	=9
+4g}	-bu.	-cie.
+8r	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Wstańze ojce z grobu,
+!!pobłogosław córce do ślubu.
+!!@VERSE:
+!!2. Są-ć ludzie na świecie,
+!!pobłogosławią sierocie.
+!!@@END: VERSES
+!!!role-singer: Bride
+!!!role-listener: Deceased father and mother
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=104 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 88} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 88}
 !!!page: 88
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

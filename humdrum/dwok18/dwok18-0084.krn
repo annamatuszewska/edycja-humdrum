@@ -3,52 +3,67 @@
 !!!source: DWOK18
 !!!id: 18084
 !!!signature: 1808400000
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8cc
-8cc
-8ee
-8ee
-=2
-8cc
-4b
-8g
-=3
-8b
-8b
-8cc
-8g
-=4
-8f
-4.g}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Po weselu &colon;	!
+{8cc	1._U-
+8cc	-waz-
+8ee	-ze
+8ee	se
+=2	=2
+8cc	u-
+(4b	-waz,
+8g)	.
+=3	=3
+8b	moja
+8b	.
+8cc	panno
+8g	.
+=4	=4
+8f	u-
+4.g}	-waz,
 !!LO:LB:g=esac
-=5
-{16cc
-16b
-8cc
-8ee
-8ee
-=6
-8cc
-4b
-8g
-=7
-8cc
-8b
-8cc
-8g
-=8
-8f
-4.g}
-==
-*-
+=5	=5
+{16cc/L	jak
+16b/	to
+8cc/J	.
+8ee	trze-
+8ee	-ba
+=6	=6
+8cc	ro-
+(4b	-bić,
+8g)	.
+=7	=7
+8cc/L	a
+8b/J	w_tym
+8cc	Solcu
+8g	.
+=8	=8
+8f	u
+4.g}	nas.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. 1. Uwazze se uwaz,
+!!moja panno uwaz,
+!!jak to trzeba robić,
+!!a w tym Solcu u nas.
+!!@VERSE:
+!!2. Powiadają ludzie,
+!!ze to w Solcu dobrze;
+!!a to trzeba robić
+!!jaz sie skóra zedrze.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Po weselu
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=103 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 87} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 87}
 !!!page: 87
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

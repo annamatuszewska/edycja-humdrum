@@ -3,72 +3,86 @@
 !!!source: DWOK18
 !!!id: 18091
 !!!signature: 1809100000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8dd
-8dd
-=2
-8ee
-4cc
-=3
-8dd
-4ee
-=4
-4dd
-8b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8dd	1._Błogo-
+8dd	.
+8dd	-sław-
+=2	=2
+8ee	-ze
+4cc	nas
+=3	=3
+8dd	Jezu-
+4ee	.
+=4	=4
+(4dd	-sie,
+8b)}	.
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8dd
-=6
-8cc
-4g
-=7
-8a
-4cc
-=8
-4g}
-8r
+=5	=5
+{8dd	od
+8dd	téj
+8dd	ko-
+=6	=6
+8cc	-chanéj
+4g	.
+=7	=7
+8a\	ma-
+4cc	-tu-
+=8	=8
+4g}	-sie.
+8r	.
 !!LO:LB:g=esac
-=9
-{8cc
-8b
-8a
-=10
-8b
-8cc
-8g
-=11
-8a
-4cc
-=12
-8a
-4g}
+=9	=9
+{8cc	2._Błogosław-
+8b	.
+8a	.
+=10	=10
+8b	-ze
+8ccL	nas
+8g\J	.
+=11	=11
+8a\	drugi
+4cc	.
+=12	=12
+(8a	raz,
+4g)}	.
 !!LO:LB:g=esac
-=13
-{8cc
-8b
-8a
-=14
-8b
-8cc
-8g
-=15
-8a
-4cc
-=16
-8a
-4g}
-==
-*-
+=13	=13
+{8cc	Najświętsa
+8b	.
+8a	.
+=14	=14
+8b	Panno
+8ccL	.
+8g\J	.
+=15	=15
+8a\	trzeci
+4cc	.
+=16	=16
+(8a	raz.
+4g)}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Błogosławze nas Jezusie,
+!!od téj kochanéj matusie.
+!!@VERSE:
+!!2. Błogosławze nas drugi raz,
+!!Najświętsa Panno trzeci raz.
+!!@VERSE:
+!!3. Błogosławcie nas i Święci,
+!!miej mnie, matulu, w pamięci.
+!!@@END: VERSES
+!!!role-singer: Bride, Groom
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=105 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 89} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 89}
 !!!page: 89
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

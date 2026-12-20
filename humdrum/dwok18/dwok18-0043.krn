@@ -3,100 +3,119 @@
 !!!source: DWOK18
 !!!id: 18043
 !!!signature: 1804300000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8cc#
-8dd
-=2
-8ee
-4dd
-=3
-8cc
-8b
-8cc
-=4
-4.a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Przy składaniu wieńca (w Potoku)&colon;	!
+{8dd	Oj
+8cc#	chmiel
+8dd	się
+=2	=2
+8ee	wije
+4dd	.
+=3	=3
+8ccn	po
+8b	drzewi-
+8cc	.
+=4	=4
+4.a}	-nie.
 !!LO:LB:g=esac
-=5
-{8dd
-8cc#
-8ee
-=6
-8ee
-4dd
-=7
-8cc
-8b
-8cc
-=8
-4.a}
+=5	=5
+{8ddL/	Oj
+8cc#/	chmiel
+8ee/J	się
+=6	=6
+8ee	wije
+4dd	.
+=7	=7
+8ccn	po
+8b	drzewi-
+8cc	.
+=8	=8
+4.a}	-nie.
 !!LO:LB:g=esac
-=9
-{16g
-16a
-8b
-8cc
-=10
-16cc
-16b
-8dd
-8cc
-=11
-16cc
-16cc
-8b
-8cc
-=12
-16cc
-16b
-8dd
-8g}
+=9	=9
+{16g	Bije
+16a	.
+8b	bi-
+8cc	-je
+=10	=10
+16cc	nie
+16b	lutuje,
+8dd	.
+8cc	.
+=11	=11
+16cc	któż
+16cc	mnie
+8b	teraz
+8cc	.
+=12	=12
+16cc	pozału-
+16b	.
+8dd	.
+8g}	-je.
 !!LO:LB:g=esac
-=13
-{8dd
-8a
-8g
-=14
-16dd
-16cc
-8a
-8g
-=15
-8dd
-8a
-8g
-=16
-16dd
-16cc
-8a
-8g}
+=13	=13
+{8dd	Bij
+8a	zięciu,
+8g	.
+=14	=14
+16dd	bij
+16cc	naucaj,
+8a	.
+8g	.
+=15	=15
+8dd	na
+8a	swój
+8g	do-
+=16	=16
+16dd	-bry
+16cc	obycaj,
+8a	.
+8g}	.
 !!LO:LB:g=esac
-=17
-{8dd
-16dd
-16cc
-16b
-16cc
-=18
-4.a
-=19
-8dd
-16dd
-16cc
-16b
-16cc
-=20
-4.a}
-==
-*-
+=17	=17
+{8dd	przystępuj
+16dd	.
+16cc	.
+16bL	no-
+16ccJ	.
+=18	=18
+4.a	-gą.
+=19	=19
+8dd	polewaj
+16dd	.
+16cc	.
+16bL	wo-
+16ccJ	.
+=20	=20
+4.a}	-dą.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj chmiel się wije po drzewinie,
+!!Bije bije nie lutuje,
+!!któż mnie teraz pozałuje.
+!!Bij zięciu, bij naucaj,
+!!na swój dobry obycaj,
+!!przystępuj nogą.
+!!polewaj wodą!
+!!@VERSE:
+!!2. Oj do kogoz się przytulić mam,
+!!oj kiedy teraz matuli nié mam.
+!!Przytulę się do Wojtusia,
+!!będzie ojciec i matusia.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Female
 !!!ONB: Przy składaniu wieńca
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=92 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 76} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 76}
 !!!page: 76
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

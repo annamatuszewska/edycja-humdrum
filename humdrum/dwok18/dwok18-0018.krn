@@ -3,84 +3,115 @@
 !!!source: DWOK18
 !!!id: 18018
 !!!signature: 1801800000
-**kern
-*clefG2
-*k[b-]
-*F:
-*M3/8
-=1
-{8cc
-4ff
-=2
-16cc
-16cc
-8b-
-8g
-=3
-4b-
-8dd
-=4
-16cc
-16cc
-8a
-8f}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M3/8	*
+=1	=1
+{8cc	Oj
+4ff	mo-
+=2	=2
+16cc	-ja
+16cc	dziewcyno,
+8b-	.
+8g\	.
+=3	=3
+4b-	co
+8dd	ci
+=4	=4
+16cc	u
+16cc	mnie
+8a\	będzie,
+8f}\	.
 !!LO:LB:g=esac
-=5
-{16cc
-16ee
-8ff
-8a
-=6
-16cc
-16cc
-8b-
-8b-
-=7
-4dd
-8ee
-=8
-16ff
-16ff
-8ee
-8cc}
+=5	=5
+{16c/Lc	będzies
+16ee/J	.
+8ff/L	.
+8aJ	.
+=6	=6
+16cc	se
+16cc	sia-
+8b-/L	-da-
+8b-/J	-ła
+=7	=7
+4dd/	z_ku-
+8ee/	-ra-
+=8	=8
+16ff/L	-mi
+16ff/J	na
+8ee/L	grzędzie.
+8cc}/J	.
 !!LO:LB:g=esac
-=9
-{4g
-8b-
-=10
-16dd
-16cc
-8a
-8f
-=11
-4b-
-8dd
-=12
-16ff
-16ff
-8ee
-8cc}
+=9	=9
+{4g	Z_kura-
+8b-	.
+=10	=10
+16dd	-mi
+16cc	na
+8a	grzędzie,
+8f	.
+=11	=11
+4b-	z_kacka-
+8dd	.
+=12	=12
+16ff	-mi
+16ff	na
+8ee	wodzie.
+8cc}	.
 !!LO:LB:g=esac
-=13
-{4g
-8b-
-=14
-16dd
-16cc
-8a
-8f
-=15
-4b-
-8dd
-=16
-16cc
-16cc
-8a
-8f}
-==
-*-
+=13	=13
+{4g	Uwazaj
+8b-	.
+=14	=14
+16dd	dziewcyno,
+16cc	.
+8a	.
+8f	.
+=15	=15
+4b-	jak
+8dd	to
+=16	=16
+16cc	tobie
+16cc	.
+8a	będzie.
+8f}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj moja dziewcyno,
+!!co ci u mnie będzie,
+!!będzies se siadała
+!!z kurami na grzędzie.
+!!@VERSE:
+!!2. Z kurami na grzędzie,
+!!z kackami na wodzie.
+!!Uwazaj dziewcyno,
+!!jak to tobie będzie.
+!!@VERSE:
+!!3. Z kurami siadała,
+!!z gęsiami jadała;
+!!pewno'ś tak dziewcyno
+!!u matki nie miała.
+!!@VERSE:
+!!4. Nie będzies dziewcyno,
+!!siekierą drew rąbać,
+!!bo się ony będą
+!!same o cię łomać.
+!!@VERSE:
+!!5. Nie będzies dziewcyno,
+!!cebrem wody nosić,
+!!bo jéj będzies miała
+!!pod ocami dosić.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=82 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 66} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 66}
 !!!page: 66
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

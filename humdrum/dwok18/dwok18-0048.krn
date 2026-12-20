@@ -3,55 +3,65 @@
 !!!source: DWOK18
 !!!id: 18048
 !!!signature: 1804800000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8dd
-8dd
-8ee
-8ee
-=2
-4dd
-4b
-=3
-4cc
-4cc
-=4
-2a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+{8dd	A
+8dd	gdziez
+8ee	to
+8ee	ten
+=2	=2
+4dd	druzba
+4b	.
+=3	=3
+4cc	marsa-
+4cc	.
+=4	=4
+2a}	-łek,
 !!LO:LB:g=esac
-=5
-{4b
-4b
-=6
-2g}
+=5	=5
+{8ccq	.
+4b	marsa-
+4b	.
+=6	=6
+2g}	-łek?
 !!LO:LB:g=esac
-=7
-{8dd
-8dd
-8ee
-8ee
-=8
-4dd
-4b
-=9
-4cc
-8cc
-8b
-=10
-2a}
+=7	=7
+{8dd	niech
+8dd	się
+8ee	stara
+8ee	pannie
+=8	=8
+4dd	młodéj
+4b	.
+=9	=9
+4cc	o
+8cc/L	sto-
+8b/J	.
+=10	=10
+2a}	-łek,
 !!LO:LB:g=esac
-=11
-{4b
-4b
-=12
-2g}
-==
-*-
+=11	=11
+{8ccq	.
+4b	o
+4b	sto-
+=12	=12
+2g}	-łek.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!A gdziez to ten druzba marsałek, marsałek?
+!!niech się stara pannie młodéj o stołek, o stołek.
+!!@@END: VERSES
+!!!role-singer: Wedding matrons
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=93 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 77} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 77}
 !!!page: 77
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

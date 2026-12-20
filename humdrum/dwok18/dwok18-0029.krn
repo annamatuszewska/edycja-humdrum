@@ -3,48 +3,75 @@
 !!!source: DWOK18
 !!!id: 18029
 !!!signature: 1802900000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{16cc
-16dd
-8ee
-8ee
-=2
-16ff
-16ee
-8dd
-8cc
-=3
-4dd
-8ee
-=4
-8cc
-4a}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+{16cc	Sama
+16dd	.
+8ee	ja
+8ee	se
+=2	=2
+16ff	matulinku
+16ee	.
+8dd	.
+8cc	.
+=3	=3
+4dd	sa-
+8ee	.
+=4	=4
+(8cc	-ma,
+4a\)}	.
 !!LO:LB:g=esac
-=5
-{16cc
-16cc
-8cc
-8cc
-=6
-8.ee
-16dd
-16cc
-16b
-=7
-8a
-4b
-=8
-4a}
-8r
-==
-*-
+=5	=5
+{16cc	wydajciez
+16cc	.
+8cc	.
+8bq	.
+8cc	mnie
+=6	=6
+8.ee	za
+16dd	grzecnego
+16cc	.
+16b	.
+=7	=7
+8a	pa-
+4b/	.
+=8	=8
+4a}	-na.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Sama ja se matulinku sama,
+!!wydajciez mnie za grzecnego pana.
+!!@VERSE:
+!!2. Zeby było seść koni w karécie,
+!!zeby byli słudzy w jaksamicie.
+!!@VERSE:
+!!3. Zeby było seść panien stołowych,
+!!zeby było dziewięć pokojowych.
+!!@VERSE:
+!!4. Zeby były panny do śpiewania,
+!!zeby byli chłopcy do kochania.
+!!@VERSE:
+!!5. Zeby była krakowska muzyka,
+!!zeby była piękna polityka.
+!!@VERSE:
+!!6. Stoji oset przy drodze nigdy nie tykany,
+!!a rozmaryn wykradają przez najwiękse ściany.
+!!Pokrzywy nikt nie urwie, bo się boji sparzyć,
+!!a brońze mnie mocny Boze złym cłekiem zarazić.
+!!@@END: VERSES
+!!!role-singer: Daughter
+!!!role-listener: Mother
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=88 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 72} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 72}
 !!!page: 72
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

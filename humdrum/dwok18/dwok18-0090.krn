@@ -3,59 +3,68 @@
 !!!source: DWOK18
 !!!id: 18090
 !!!signature: 1809000000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8g
-8a
-8b
-=2
-8cc
-8dd
-8ee
-=3
-8dd
-8b
-8dd}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8g\	Sia-
+8a\	-da-
+8b	-ją
+=2	=2
+8cc	wy-
+8dd	-jezdza-
+8ee	.
+=3	=3
+8ddL	-ją,
+8bJ	.
+8dd}	da
 !!LO:LB:g=esac
-=4
-{8cc
-8b
-8a
-=5
-4.cc
-=6
-4g}
-8r
+=4	=4
+{8cc	dziewcyna
+8b	.
+8a\	.
+=5	=5
+4.cc	nie
+=6	=6
+4g}	chce.
+8r	.
 !!LO:LB:g=esac
-=7
-{8dd
-8dd
-8dd
-=8
-8dd
-8dd
-8ee
-=9
-4dd
-8dd}
+=7	=7
+{8dd/L	Wynieś-
+8dd/	.
+8dd/J	-ze
+=8	=8
+8dd/L	Wojta-
+8dd/J	.
+8ee	-sku
+=9	=9
+4dd/	go-
+8dd}	-rza-
 !!LO:LB:g=esac
-=10
-{8cc
-8b
-8a
-=11
-4.cc
-=12
-4g}
-8r
-==
-*-
+=10	=10
+{8cLc/	-łec-
+8bJ/	.
+8a\	-ki
+=11	=11
+4.cc	je-
+=12	=12
+4g}	-sce.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Siadają wyjezdzają,
+!!da dziewcyna nie chce.
+!!Wynieśze Wojtasku
+!!gorzałecki jesce.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=104 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 88} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 88}
 !!!page: 88
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

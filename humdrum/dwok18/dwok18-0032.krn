@@ -3,50 +3,64 @@
 !!!source: DWOK18
 !!!id: 18032
 !!!signature: 1803200000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8b
-8dd
-8cc
-=2
-16b
-16dd
-8dd
-8cc
-=3
-16b
-16a
-8g
-8a
-=4
-8f#
-4g}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#]	*	*
+*G:	*	*
+*M3/8	*	*
+=1	=1	=1
+!LO:TX:a:t=Drużba starszy gdy wychodzą do kościoła&colon;	!	!
+{8b	Da	Da
+8dd	wyciął	cisnął
+8cc	.	.
+=2	=2	=2
+16b	diabeł	go
+16dd	.	w_pokrzywy,
+8dd	diabła	.
+8cc	.	.
+=3	=3	=3
+16b	siekie-	diabeł
+16a	.	.
+8g	-re-	juz
+8a	-cką	nie
+=4	=4	=4
+8f#	znagła,	zywy.
+4g}	.	.
 !!LO:LB:g=esac
-=5
-{8d
-8f#
-8g
-=6
-16d
-16f#
-8f#
-8g
-=7
-16b
-16a
-8g
-8a
-=8
-8f#
-4g}
-==
-*-
+=5	=5	=5
+{8d	da	.
+8f#	wyciął	.
+8g	.	.
+=6	=6	=6
+16d	go	.
+16f#	za	.
+8f#	plecy	.
+8g	.	.
+=7	=7	=7
+16b/	ja-	.
+16a	-ze	.
+8g	diabeł	.
+8a	.	.
+=8	=8	=8
+8f#	becy.	.
+4g}	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Da wyciął diabeł diabła
+!!siekierecką znagła,
+!!da wyciął go za plecy
+!!jaze diabeł becy.
+!!@VERSE:
+!!2. Da cisnął go w pokrzywy,
+!!diabeł juz nie zywy.
+!!@@END: VERSES
+!!!role-singer: Best man
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=89 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 73} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 73}
 !!!page: 73
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-12

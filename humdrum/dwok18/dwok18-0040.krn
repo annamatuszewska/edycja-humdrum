@@ -3,86 +3,107 @@
 !!!source: DWOK18
 !!!id: 18040
 !!!signature: 1804000000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8b
-8cc
-8dd
-8dd
-=2
-8dd
-8dd
-8dd
-8dd
-=3
-4ee
-8dd
-8cc
-=4
-2a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Gdy drużbowie zasadzają starościny za stoły do obiadu składkowego we Wtorek (w Potoku)&colon;	!
+{8b	1._A
+8cc	sadzajcie
+8dd	.
+8dd	.
+=2	=2
+8dd	starościny
+8dd	.
+8dd	.
+8dd	.
+=3	=3
+4ee	sadzaj-
+8ddL	.
+8ccJ	.
+=4	=4
+2a}	-cie,
 !!LO:LB:g=esac
-=5
-{8a
-8b
-8cc
-8cc
-=6
-4cc
-8cc
-8b
-=7
-4g}
-4r
+=5	=5
+{8a\	któréj
+8b	.
+8cc	nima
+8cc	.
+=6	=6
+4cc	sukaj-
+8ccL	.
+8bJ	.
+=7	=7
+4g}	-cie.
+4r	.
 !!LO:LB:g=esac
-=8
-{8dd
-8dd
-8cc#
-8cc#
-=9
-8.dd
-16cc
-8b
-8a
-=10
-8dd
-8dd
-8cc#
-8ee
-=11
-8.dd
-16cc
-8b
-8a}
+=8	=8
+!LO:TX:a:t=prędzéj&colon;	!
+{8dd	2._Bo
+8dd	ta
+8cc#	która
+8cc#	.
+=9	=9
+8.dd	plac-
+16cnc	-ka
+8b	dała,
+8a\	.
+=10	=10
+8dd	będzie
+8dd	.
+8cc/L#	najprzód
+8ee/J	.
+=11	=11
+8.dd	tań-
+16ccn	-cowała;
+8b	.
+8a}\	.
 !!LO:LB:g=esac
-=12
-{8b
-8b
-8cc
-8cc
-=13
-8.dd
-16cc
-8b
-8a
-=14
-8b
-8b
-8cc
-8cc
-=15
-8.dd
-16cc
-8b
-8a}
-==
-*-
+=12	=12
+{8b	a
+8b	ta
+8cc	która
+8cc	.
+=13	=13
+8.dd	nie
+16cc	przyniesła,
+8b	.
+8a\	.
+=14	=14
+8b	ta
+8b	nie
+8cc	będzie
+8cc	.
+=15	=15
+8.dd	d....
+16cc	.
+8b	trzęsła.
+8a}\	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A sadzajcie starościny sadzajcie,
+!!któréj nima sukajcie.
+!!@VERSE:
+!!2. Bo ta która placka dała,
+!!będzie najprzód tańcowała;
+!!a ta która nie przyniesła,
+!!ta nie będzie d.... trzęsła.
+!!@VERSE:
+!!3. Kurę miała, kurę dała,
+!!zeby za stołem siedziała;
+!!kurę wzięli, kurę zjedli,
+!!starościna stoji w sieni.
+!!@@END: VERSES
+!!!role-singer:Groomsmen
+!!!role-listener: Group of women
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=91 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 75} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 75}
 !!!page: 75
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-12

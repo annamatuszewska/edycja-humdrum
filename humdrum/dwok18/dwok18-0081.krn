@@ -3,99 +3,108 @@
 !!!source: DWOK18
 !!!id: 18081
 !!!signature: 1808100000
-**kern
-*clefG2
-*k[]
-*C:
-*M3/8
-=1
-{16dd
-16ee
-8ff
-8ee
-=2
-16dd
-16cc
-8ee
-8dd
-=3
-16cc
-16b
-8dd
-8b
-=4
-4.cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M3/8	*
+=1	=1
+{16ddL	Pocóześ
+16eeJ	.
+8ffL	.
+8eeJ	mię
+=2	=2
+16ddL	pani
+16ccJ	.
+8eeL	matko
+8ddJ	.
+=3	=3
+16ccL	za
+16bJ	mąz
+8ddL	wyda-
+8bJ	.
+=4	=4
+4.cc}	-ła,
 !!LO:LB:g=esac
-=5
-{16dd
-16ee
-8ff
-8aa
-=6
-16gg
-16ff#
-8gg
-8ee
-=7
-16dd
-16ee
-8ff
-8b
-=8
-4.cc}
+=5	=5
+{16dd	kiedy
+16ee	.
+8ff	ja
+8aa	się
+=6	=6
+16gg	w_gospodarstwie
+16ff#	.
+8gg	.
+8ee	.
+=7	=7
+16dd	nie
+16ee	rozu-
+8ff	.
+8b	-mia-
+=8	=8
+4.cc}	-ła.
 !!LO:LB:g=esac
-=9
-{16dd
-16ee
-8ff
-8ee
-=10
-16dd
-16cc
-16dd
-16ee
-16dd
-16cc
-=11
-32cc
-32b
-32a
-32b
-8dd
-16b
-16g
-=12
-4.cc}
+=9	=9
+{16Ldd	Pocóześ
+16eeJ	.
+8ffL	.
+8eeJ	mię
+=10	=10
+16ddL	pani
+16ccJ	.
+16dd/L	matko
+16ee/J	.
+16dd/L	.
+16cc/J	.
+=11	=11
+32ccL/	za
+32b/	.
+32a	mąz
+32b/J	.
+8dd/L	wyda-
+16b/	.
+16gJ	.
+=12	=12
+4.cc}	-ła,
 !!LO:LB:g=esac
-=13
-{16dd
-16ee
-16ff
-16ee
-16ff
-16aa
-=14
-16aa
-16gg
-16ff#
-16gg
-16ee
-16cc
-=15
-16dd
-16ee
-16ff
-16g
-16b
-16dd
-=16
-4cc
-16ee
-16cc}
-==
-*-
+=13	=13
+{16dd	kiedy
+16ee	.
+16ff/L	ja
+16ee/	.
+16ff/	się
+16aa/J	.
+=14	=14
+16aa/L	w_gospodarstwie
+16gg/	.
+16ff#/	.
+16gg/	.
+16ee/	.
+16cc/J	.
+=15	=15
+16dd	nie
+16ee	rozu-
+16ff/L	.
+16g/	.
+16b/	-mia-
+16dd/J	.
+=16	=16
+4cc/	-ła.
+16ee/L	.
+16cc}/J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Pocóześ mię pani matko za mąz wydała,
+!!kiedy ja się w gospodarstwie nie rozumiała.
+!!@@END: VERSES
+!!!role-singer: Daughter
+!!!role-listener: Mother
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=102 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 86} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 86}
 !!!page: 86
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

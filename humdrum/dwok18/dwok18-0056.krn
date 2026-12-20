@@ -3,53 +3,70 @@
 !!!source: DWOK18
 !!!id: 18056
 !!!signature: 1805600000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8dd
-8dd
-8cc
-8b
-=2
-8a
-4dd
-8a
-=3
-8dd
-8dd
-8cc
-8a
-=4
-8b
-4cc
-8b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Przy wiciu różczki, druchny&colon;	!
+{8dd	A
+8dd	do-
+8cc	-wi-
+8b	-jaj
+=2	=2
+8a\	ró-
+4dd	-ze
+8a\	cki
+=3	=3
+8dd/L	wianec-
+8dd/J	.
+8cc/L	.
+8aJ	-ka
+=4	=4
+8b/	do-
+4cc/	-wijaj,
+8b/}	.
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8cc
-8b
-=6
-8a
-4dd
-8a
-=7
-8a
-8b
-8cc
-8b
-=8
-8a
-4b
-8g}
-==
-*-
+=5	=5
+{8dd	na-
+8dd	-pi-
+8cc	-jaj
+8b	go-
+=6	=6
+8a\	-rzałec-
+4dd	.
+8a\	-ki,
+=7	=7
+8a\	pi-
+8b	-wec-
+8ccL	-ka
+8bJ	.
+=8	=8
+8a\	na-
+4b	-pijaj.
+8g}\	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A dowijaj rózecki
+!!wianecka dowijaj,
+!!napijaj gorzałecki,
+!!piwecka napijaj.
+!!@VERSE:
+!!2. Juzem ci dowiła
+!!różecki, wianecka;
+!!juzem ci napiła
+!!gorzałki, piwecka.
+!!@@END: VERSES
+!!!role-singer: Bridesmaids, Bride-to-be
+!!!role-listener: Bridesmaids, Bride-to-be
+!!!singer-sex: Female
 !!!ONB: Przy wiciu różczki
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=96 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 80} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 80}
 !!!page: 80
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

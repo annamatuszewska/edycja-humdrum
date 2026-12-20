@@ -3,74 +3,85 @@
 !!!source: DWOK18
 !!!id: 18039
 !!!signature: 1803900000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8g
-8a
-8b
-8cc
-=2
-4.dd
-8dd
-=3
-8dd
-8ee
-8cc#
-8ee
-=4
-4dd
-8b
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Drużba ze starościnami w tańcu&colon;	!
+{8g	Za-
+8a	-sia-
+8b	-łem
+8cc	ta-
+=2	=2
+4.dd	-tar-
+8dd	-ki
+=3	=3
+8dd	na
+8ee	pół-
+8cc#	-to-
+8ee	-ry
+=4	=4
+4dd	miarki,
+8b/L	.
+8g}J	.
 !!LO:LB:g=esac
-=5
-{8g
-8b
-8dd
-8dd
-=6
-4b
-8a
-8f#
-=7
-2g}
+=5	=5
+{8g	da
+8b	pod
+8dd	dębem
+8dd	.
+=6	=6
+4b	pod
+8aL	dę-
+8f#J	.
+=7	=7
+2g}	-bem,
 !!LO:LB:g=esac
-=8
-{8g
-8a
-8b
-8cc
-=9
-4.dd
-8dd
-=10
-8dd
-8ee
-8cc#
-8ee
-=11
-4dd
-8b
-8g}
+=8	=8
+{8g	a
+8a	wy-
+8b	-jadła
+8cc	.
+=9	=9
+4.dd	mi
+8dd	ją
+=10	=10
+8dd	siwa
+8ee	.
+8cc#	go-
+8ee	-łę-
+=11	=11
+4dd	-bi-
+8b/L	-ca
+8g}J	.
 !!LO:LB:g=esac
-=12
-{8g
-8b
-8dd
-8dd
-=13
-4b
-8a
-8f#
-=14
-2g}
-==
-*-
+=12	=12
+{8g	da
+8b	z_go-
+8dd	-łębiem,
+8dd	.
+=13	=13
+4b	z_go-
+8aL	-łę-
+8f#J	.
+=14	=14
+2g}	-biem.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Zasiałem tatarki na półtory miarki,
+!!da pod dębem pod dębem,
+!!a wyjadła mi ją siwa gołębica
+!!da z gołębiem, z gołębiem.
+!!@@END: VERSES
+!!!role-singer: Best man
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=65 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 39} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 39}
 !!!page: 39
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-12

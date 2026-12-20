@@ -3,63 +3,84 @@
 !!!source: DWOK18
 !!!id: 18106
 !!!signature: 1810600000
-**kern
-*clefG2
-*k[b-]
-*F:
-*M2/4
-=1
-{8ff
-8ff
-8gg
-8ff
-=2
-4ee
-4ff
-=3
-2cc}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Przed czepinami &colon;	!
+{8ff	Po-
+8ff	-to-
+8gg	-cy-
+8ff	-ła
+=2	=2
+4ee	Ka-
+4ff	-sie-
+=3	=3
+2cc}	-nia
 !!LO:LB:g=esac
-=4
-{8b-
-8a
-8g
-16a
-16b-
-=5
-4cc
-4a
-=6
-2f}
+=4	=4
+{8b-	swój
+8a	wia-
+8g	-ne-
+16aL	-cek
+16b-/J	.
+=5	=5
+4cc	po
+4a\	sto-
+=6	=6
+2f}	-le,
 !!LO:LB:g=esac
-=7
-{8ff
-8ff
-8gg
-8ff
-=8
-8ee
-8cc
-4ff
-=9
-2cc}
+=7	=7
+{8ff	A
+8ff	matusiu
+8gg	.
+8ff	.
+=8	=8
+8ee/L	so-
+8cc/J	.
+4ff	-ko-
+=9	=9
+2cc}	-le
 !!LO:LB:g=esac
-=10
-{8b-
-8a
-8g
-16a
-16b-
-=11
-4cc
-8a
-8e
-=12
-2f}
-==
-*-
+=10	=10
+{8b-	zbieraj
+8a	.
+8g	ze
+16aL	mną
+16b-/J	.
+=11	=11
+4cc	to
+8aL	zie-
+8eJ	.
+=12	=12
+2f}	le!
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Potocyła Kasienia — swój wianecek po stole,
+!!a po stole, po stole — a mój drogi sokole!
+!!A matusiu sokole — zbieraj ze mną to ziele!
+!!a to ziele, to ziele — co'm go siała w niedzielę. —
+!!— Ja ziela nie nazbieram,
+!!i ciebie się nie natéram.
+!!@VERSE:
+!!2. Potocyła Kasienia — swój wianecek po stole,
+!!a po stole, po stole, — a mój drogi sokole!
+!!A Wojtasku sokole, — zbieraj ze mną to ziele!
+!!a to ziele, to ziele, — co'm go siała w niedzielę.
+!!— A ja to ziele pozbiéram,
+!!a i z tobą świat stéram.
+!!@@END: VERSES
+!!!role-singer: Girl
+!!!role-listener: Mother, Boy
+!!!singer-sex: Female
 !!!ONB: Przed czepinami
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=108 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 92} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 92}
 !!!page: 92
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

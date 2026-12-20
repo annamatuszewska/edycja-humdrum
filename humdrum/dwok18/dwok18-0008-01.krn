@@ -3,47 +3,55 @@
 !!!source: DWOK18
 !!!id: 18008
 !!!signature: 1800800001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{4.dd
-=2
-8ee
-8dd
-8cc
-=3
-8b
-4a
-=4
-16g
-16b
-4a
-=5
-16g
-16b
-4a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{4.dd	I-
+=2	=2
+8ddq	.
+8ee	-dzie
+8ddL	chmu-
+8ccJ	.
+=3	=3
+8b	-re-
+4a\	-cka
+=4	=4
+16g\L	car-
+16bJ	.
+4a\	-na
+=5	=5
+16g\	nie
+16b	bia-
+4a}\	-ła,
 !!LO:LB:g=esac
-=6
-{8dd
-16dd
-16dd
-16dd
-16cc
-=7
-8b
-8a
-8g
-=8
-16a
-16f#
-4g}
-==
-*-
+=6	=6
+{8dd	i-
+16dd	-dzie
+16dd	groma-
+16dd	.
+16cc	-da
+=7	=7
+8b	du-
+8a\L	-ża
+8g\J	.
+=8	=8
+16a	nie
+16f#	mała.
+4g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Idzie chmurecka carna nie biała,
+!!idzie gromada duża nie mała.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=73 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 57} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 57}
 !!!page: 57
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

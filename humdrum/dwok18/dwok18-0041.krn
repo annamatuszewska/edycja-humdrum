@@ -3,55 +3,66 @@
 !!!source: DWOK18
 !!!id: 18041
 !!!signature: 1804100000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16dd
-16dd
-8cc#
-8ee
-=2
-8dd
-4a
-=3
-8dd
-8cc#
-8a
-=
-8b-
-24a
-24g
-24f#
-8f#}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Po obiedzie tocząc wianek po stole (w Potoku)&colon;	!
+{16dd	Tocnij-
+16dd	.
+8cc#	-ze
+8ee	się
+=2	=2
+8dd	tocnij
+4a	.
+=3	=3
+8dd	mój
+8cc#	wianku
+8a\	złoty
+=4	=4
+8b-	po
+*Xtuplet	*
+24aL	sto-
+24g	.
+24f#J	.
+;8f#}	-le,
 !!LO:LB:g=esac
-=4
-{16dd
-16dd
-8cc#
-8ee
-=5
-8dd
-4a
-=6
-16dd
-16dd
-8cc#
-16a
-16a
-=
-8b-
-24a
-24g
-24f#
-8f#}
-==
-*-
+=5	=5
+{16dd	z_na-
+16dd	-są
+8cc#	panią
+8ee	.
+=6	=6
+8dd	młodą,
+4a	.
+=7	=7
+16dd/L	bo
+16dd/	.
+8cc#/J	juz
+16aL	ich
+16aJ	.
+=8	=8
+8b-	jest
+24aL	dwo-
+24g	.
+24f#J	.
+8f#};	-je.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Tocnijze się tocnij
+!!mój wianku złoty po stole,
+!!z nasą panią młodą,
+!!bo juz ich jest dwoje.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Po obiedzie tocząc wianek po stole
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=92 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 76} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 76}
 !!!page: 76
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-12

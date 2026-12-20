@@ -3,58 +3,71 @@
 !!!source: DWOK18
 !!!id: 18023
 !!!signature: 1802300000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16b
-8dd
-8dd
-=2
-16dd
-16ee
-8a
-16cc
-16b
-=3
-16a
-16b
-8cc
-8ee
-=4
-16dd
-16b
-8g
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	Oj-
+16b	-ze
+8dd	wianec-
+8dd	.
+=2	=2
+16dd	-ku,
+16ee	wianecku,
+8a\	.
+16cMLc	.
+16bJ	.
+=3	=3
+16a\	da
+16b	i
+8cc	cięzys
+8ee	.
+=4	=4
+16dd	mi
+16b	na
+8g\	gło-
+8g}\	-wie,
 !!LO:LB:g=esac
-=5
-{16d
-16f#
-8a
-8b
-=6
-16g
-16a
-8b
-8dd
-=7
-16a
-16b
-8cc
-8ee
-=8
-16dd
-16b
-8g
-16f#
-16g}
-==
-*-
+=5	=5
+{16d	ojze
+16f#	.
+8a\	powia-
+8b	.
+=6	=6
+16g	-dają
+16a	.
+8b	ludzie
+8dd	.
+=7	=7
+16a\	da
+16b	i
+8cc	ze
+8ee	mi
+=8	=8
+16dd	nic
+16b	po
+8g	tobie.
+16f#L	.
+16g}J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Ojze wianecku, wianecku,
+!!da i cięzys mi na głowie,
+!!ojze powiadają ludzie
+!!da i ze mi nic po tobie.
+!!@@END: VERSES
+!!!role-singer: Bride
+!!!singer-sex: Female
+!!@@BEGIN:
+!!@COMMENTARY: Oczepiny
+!!@@END:
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=85 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 69} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 69}
 !!!page: 69
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

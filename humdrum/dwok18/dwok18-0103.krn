@@ -3,66 +3,76 @@
 !!!source: DWOK18
 !!!id: 18103
 !!!signature: 1810300000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16a
-8b
-8cc
-=2
-16dd
-16dd
-8b
-8cc
-=3
-16dd
-16dd
-8b
-8a}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#]	*	*
+*G:	*	*
+*M3/8	*	*
+=1	=1	=1
+{16g	1._Kapusta	2._Dziewcyna
+16a	.	.
+8b	.	.
+8cc	się	się
+=2	=2	=2
+16dd	urodzi-	uchowała,
+16dd	.	.
+8b	.	.
+8cc	-ła,	.
+=3	=3	=3
+16dd	urodzi-	uchowała,
+16dd	.	.
+8b	.	.
+8a}\	-ła,	.
 !!LO:LB:g=esac
-=4
-{4b
-8cc
-=5
-16b
-16a
-8b
-8g
-=6
-4b
-8cc
-=7
-16b
-16a
-8b
-8g}
+=4	=4	=4
+{4b	groch	wia-
+8cc	.	.
+=5	=5	=5
+16b	nie	-necka
+16a\	uwiéra,	.
+8b	.	niema,
+8g	.	.
+=6	=6	=6
+4b	groch	wia-
+8cc	.	.
+=7	=7	=7
+16b	nie	-necka
+16a\	uwiéra,	.
+8b	.	niema.
+8g}	.	.
 !!LO:LB:g=esac
-=8
-{4b
-16dd
-16cc
-=9
-16b
-16a
-8b
-8g
-=10
-4b
-16dd
-16cc
-=11
-16b
-16a
-8b
-8g}
-==
-*-
+=8	=8	=8
+{(4b	groch	wia-
+16dd/L	.	.
+(16cc/J)	.	.
+=9	=9	=9
+16b	nie	-necka
+16\a	.	.
+8b	uwiéra,	niema,
+8g	.	.
+=10	=10	=10
+4b	groch	wia-
+16dd/L	.	.
+16cc/J	.	.
+=11	=11	=11
+16b	nie	-necka
+16a\	uwiéra.	.
+8b	.	niema.
+8g}	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Kapusta się urodziła, urodziła,
+!!groch nie uwiéra, groch nie uwiéra.
+!!@VERSE:
+!!2. Dziewcyna się uchowała, uchowała,
+!!wianecka niema, wianecka niema.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=108 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 92} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 92}
 !!!page: 92
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

@@ -3,79 +3,117 @@
 !!!source: DWOK18
 !!!id: 18027
 !!!signature: 1802700000
-**kern
-*clefG2
-*k[b-]
-*d:
-*M3/8
-=1
-{4dd
-8ff
-=2
-8ee
-4dd
-=3
-4b-
-8cc
-=4
-8b-
-4a}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*d:	*
+*M3/8	*
+=1	=1
+{4dd	Co
+8ff	się
+=2	=2
+8ee	wi-
+4dd	-je
+=3	=3
+4b-	po
+8cc	drze-
+=4	=4
+8b-	-wi-
+4a}	-nie,
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8ff
-=6
-8ee
-4dd
-=7
-4cc
-8cc
-=8
-8b-
-4a}
+=5	=5
+{8ddL/	Wąż
+8dd/	.
+8ff/J	się
+=6	=6
+8ee	wi-
+4dd	-je
+=7	=7
+4cc/	po
+8cc	drze-
+=8	=8
+8b-	-wi-
+4a}	-nie,
 !!LO:LB:g=esac
-=9
-{16g
-16f
-8g
-8a
-=10
-4cc
-8b
-=11
-8dd
-4cc}
+=9	=9
+{16g	Mo-
+16f	-ja
+8g	matko
+8a	.
+=10	=10
+4cc	mąż
+8bi	mnie
+=11	=11
+8dd	bije,
+4cc}	.
 !!LO:LB:g=esac
-=12
-{16g
-16f
-8g
-8a
-=13
-4cc
-8b
-=14
-8dd
-8cc
-8a}
+=12	=12
+{16g	Mo-
+16f	-ja
+8g	matko
+8a	.
+=13	=13
+4cc	mąż
+8bi	mnie
+=14	=14
+8dd	bije,
+8cc/L	.
+8a}J	.
 !!LO:LB:g=esac
-=15
-{16g
-16f
-8g
-8a
-=16
-4b-
-8cc
-=17
-8b-
-4a}
-==
-*-
-!!!ONB: zakodować od G
+=15	=15
+{16g	a
+16f	cém
+8g	dobrém
+8a	.
+=16	=16
+4b-	ob-
+8cc	-da-
+=17	=17
+8b-	-ruj
+4a}\	mnie.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Co się wije po drzewinie?
+!!Wąz się wije po drzewinie.
+!!Moja matko! mąz mnie bije!
+!!przyjedź, przyjedź, pozałuj mnie,
+!!a cém dobrém obdaruj mnie.
+!!Matula przyjechała,
+!!porządek obejrzała.
+!!„Bij-ze zięciu, bij, naucaj,
+!!na twój to dobry obycaj!“
+!!@VERSE:
+!!2. Co się wije po drzewinie?
+!!Wąz się wije po drzewinie.
+!!Mój tatuniu, mąz mnie bije!
+!!przyjedź, przyjedź, pozałuj mnie,
+!!a cém dobrém obdaruj mnie!
+!!Tatuniek przyjechał,
+!!porządek obejrzał.
+!!„Bijze zięciu, bij, naucaj,
+!!na twój to dobry obycaj!“
+!!@VERSE:
+!!3. Co się wije po drzewinie?
+!!Wąz się wije po drzewinie.
+!!Mój bracisku, mąz mnie bije!
+!!Bracisek przyjechał,
+!!porządek obejrzał.
+!!Szwagierek tędy owędy,
+!!uciekałby, nie wie kędy,
+!!cy okienkiem, cyli drzwiami,
+!!wsędzie stoją z sabelkami.
+!!A mój śwagrze, nie bij siostry,
+!!mam ja na cię kańcug (v. pałas) ostry!
+!!@@END: VERSES
+!!!role-singer: Girl
+!!!role-listener: Mother, Father, Brother, Brother-in-law
+!!!singer-sex: Female
+!!!RDF**kern: i = editorial accidental
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=86 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 70} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 70}
 !!!page: 70
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

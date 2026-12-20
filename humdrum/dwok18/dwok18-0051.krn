@@ -3,51 +3,63 @@
 !!!source: DWOK18
 !!!id: 18051
 !!!signature: 1805100000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8dd
-8ee
-=2
-8ee
-4dd}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Starościny do pana-młodego&colon;	!
+{8dd	Gdzież
+8dd	ten
+8ee	pan
+=2	=2
+8ee	młody,
+4dd}	.
 !!LO:LB:g=esac
-=3
-{16dd
-16dd
-16dd
-16cc
-16b
-16cc
-=4
-4.a}
+=3	=3
+{16dd	co
+16dd	ma
+16ddL	dłu-
+16ccJ	.
+16bL	-gi
+16ccJ	.
+=4	=4
+4.a}	nos,
 !!LO:LB:g=esac
-=5
-{16dd
-16dd
-8dd
-8ee
-=6
-8ee
-8dd
-8b}
+=5	=5
+{16dLd/	Nie
+16dd/	damy
+8dd/J	.
+8ee	mu
+=6	=6
+8ee	Ma-
+8dd/L	-rysi
+8b}/J	.
 !!LO:LB:g=esac
-=7
-{8dd
-16dd
-16cc
-16b
-16cc
-=8
-4.a}
-==
-*-
+=7	=7
+{8dd/	za
+16ddL	dziura-
+16ccJ	.
+16bL	-wy
+16ccJ	.
+=8	=8
+4.a}	gros.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Gdzież ten pan młody,
+!!co ma długi nos,
+!!Nie damy mu Marysi
+!!za dziurawy gros.
+!!@@END: VERSES
+!!!role-singer: Matrons of honor
+!!!role-listener: Groom
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=94 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 78} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 78}
 !!!page: 78
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

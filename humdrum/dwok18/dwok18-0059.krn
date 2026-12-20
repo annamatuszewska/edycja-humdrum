@@ -3,67 +3,80 @@
 !!!source: DWOK18
 !!!id: 18059
 !!!signature: 1805900000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8a
-8a
-8b
-=2
-8cc
-8b
-8a
-=3
-8b
-4g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8a	Błogosław-
+8a	.
+8b	.
+=2	=2
+8cc	-ze
+8b	nam
+8a\	Je-
+=3	=3
+8ccq	.
+8b	-zusie,
+4g};	.
 !!LO:LB:g=esac
-=4
-{8g
-8b
-8cc
-=5
-8dd
-8dd
-8dd
-=6
-8b
-8dd
-8b}
+=4	=4
+{8g	błogosław-
+8b	.
+8cc	.
+=5	=5
+8dd	-ze
+8dd	nam
+8dd	Je-
+=6	=6
+8b	-zu-
+8ddL	-sie
+8b}J	.
 !!LO:LB:g=esac
-=7
-{8dd
-8dd
-8cc
-=8
-8b
-8g
-8a
-=9
-8b
-4g}
+=7	=7
+{8dd	od
+8dd	téj
+8cc	ko-
+=8	=8
+8b	chanéj
+8g\	.
+8a\	ma-
+=9	=9
+8b	-tusie
+4g}	.
 !!LO:LB:g=esac
-=10
-{8a
-8a
-8b
-=11
-4cc
-8b
-=12
-4dd
-8g
-=13
-8a
-4b
-=14
-4.g}
-==
-*-
+=10	=10
+{8a	od
+8a	téj
+8b	ko-
+=11	=11
+(4cc	.
+8b)	-cha
+=12	=12
+(4dd	néj
+8g)	.
+=13	=13
+8a	ma-
+4b	-tu
+=14	=14
+8f#q	.
+4.g}	-sie.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Błogosławze nam Jezusie,
+od téj kochanéj matusie.
+!!@VERSE:
+!!2. Błogosławze nam Maryja.
+!!ślicny kwiatecku lelija.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Saints
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=97 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 81} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 81}
 !!!page: 81
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

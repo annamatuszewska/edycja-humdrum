@@ -13,33 +13,33 @@
 4a
 8g
 =2
-8a
-8a
-8b
-8b
+8aL
+8aJ
+8bL
+8bJ
 =3
 8cc
-4b
-8dd
+4b/
+8dd/
 =4
 2a}
 !!LO:LB:g=esac
 =5
-{8cc
-8cc
-8dd
-8cc
+{8ccL
+8ccJ
+8dd/L
+8cc/J
 =6
-16b
+16b/L
 16g
-8a
-8b
-8g
+8aJ
+8b/L
+8gJ
 =7
-8e
+8eL
 8d
 8f#
-8a
+8aJ
 =8
 2g}
 ==
@@ -50,3 +50,5 @@
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=98 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 82} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 82}
 !!!page: 82
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

@@ -3,51 +3,63 @@
 !!!source: DWOK18
 !!!id: 18086
 !!!signature: 1808600000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8g
-8a
-8b
-8cc
-=2
-4.dd
-8b
-=3
-8dd
-8ee
-8dd
-8b
-=4
-4.cc
-8g}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#]	*	*
+*G:	*	*
+*M2/4	*	*
+=1	=1	=1
+!LO:TX:a:t=Wybierając się do ślubu &colon;	!	!
+{8g	1._Zawo-	2._Zawo-
+8a	.	.
+8b	-łajcie	-łajcie
+8cc	.	.
+=2	=2	=2
+(4.dd	mi	mi
+8b)	.	.
+=3	=3	=3
+8dd	matusi	tatusia
+8ee	.	.
+8dd	.	.
+8b	mo-	me-
+=4	=4	=4
+(4.cc	-jéj,	-go,
+8g)}	.	.
 !!LO:LB:g=esac
-=5
-{8g
-8b
-8b
-8a
-=6
-8b
-8dd
-8dd
-8cc
-=7
-8b
-8dd
-8dd
-8b
-=8
-4.cc
-8g}
-==
-*-
+=5	=5	=5
+{8g\	niech	niech
+8b	mi	mi
+8b	scęścia	scęścia
+8a\	.	.
+=6	=6	=6
+8b	błogosławi	błogosławi
+8dd	.	.
+8dd	.	.
+8cc	.	.
+=7	=7	=7
+8b	z_chałupy	z_domu
+8dd	.	.
+8dd	.	swoje-
+8b	swo-	.
+=8	=8	=8
+(4.cc	-jéj.	-go.
+8g)}	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Zawołajcie mi matusi mojéj,
+!!niech mi scęścia błogosławi z chałupy swojéj.
+!!@VERSE:
+!!2. Zawołajcie mi tatusia mego,
+!!niech mi scęścia błogosławi z domu swojego.
+!!@@END: VERSES
+!!!role-singer: Bride
+!!!singer-sex: Female
 !!!ONB: Wybierajac się do ślubu
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=104 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 88} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 88}
 !!!page: 88
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

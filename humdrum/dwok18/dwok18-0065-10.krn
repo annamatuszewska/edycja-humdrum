@@ -3,52 +3,66 @@
 !!!source: DWOK18
 !!!id: 18065
 !!!signature: 1806500010
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8cc
-8b
-8dd
-8cc
-=2
-16b
-16g
-8a
-8cc
-8ee
-=3
-8cc
-8b
-8dd
-8b
-=4
-2a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+{8cc	A
+8b	kadyz
+8dd	.
+8cc	to
+=2	=2
+16b/L	star-
+16gJ	.
+8a	-sy
+8cc/L	druzba
+8ee/J	.
+=3	=3
+8ccL/	co
+8b/	nie
+8dd/	cę-
+8b/J	-stu-
+=4	=4
+2a}	-je?
 !!LO:LB:g=esac
-=5
-{8cc
-8b
-8dd
-8cc
-=6
-8b
-8a
-8b
-8g
-=7
-8e
-8d
-8f#
-8a
-=8
-2g}
-==
-*-
+=5	=5
+{8cc	cy
+8b	nie
+8dd	wi-
+8cc	-dzi
+=6	=6
+8b	star-
+8a	-séj
+8b	druchny
+8g\	.
+=7	=7
+8e\	ze
+8d\	nie
+8f#\	tań-
+8a\	-cu-
+=8	=8
+2g}\	-je.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A kadyz to starsy druzba
+!!co nie cęstuje?
+!!cy nie widzi starséj druchny
+!!ze nie tańcuje.
+!!@VERSE:
+!!2. Ona sobie uboziuśka,
+!!kaze sobie dać,
+!!skrzypecka se pocęstuje,
+!!kaze sobie grać.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: W karczmie, partia wokalna
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=98 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 82} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 82}
 !!!page: 82
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

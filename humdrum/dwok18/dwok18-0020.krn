@@ -3,46 +3,82 @@
 !!!source: DWOK18
 !!!id: 18020
 !!!signature: 1802000000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8g
-8b
-8cc
-=2
-8dd
-4cc#
-=3
-8dd
-4ee
-=4
-4dd
-8b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Gdy się zgromadzą krewni i wszyscy zaproszeni goście, oczekując Panny-młodéj, cała drużyna śpiewa&colon;	!
+{8g	1._A
+8b	wychodź-
+8cc	.
+=2	=2
+(8dd	-ze
+4cc#)	.
+=3	=3
+8dd	bo
+4ee	juz
+=4	=4
+(4dd	cas!
+8b)}	.
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8dd
-=6
-8.cc
-16b
-16a
-16g
-=7
-8g
-8.cc
-32b
-32a
-=8
-4g}
-8r
-==
-*-
+=5	=5
+{8dd	wdziéwaj
+8dd	.
+8dd	spó-
+=6	=6
+8bqq	.
+8.ccL	-dni-
+16bJ	.
+16aL	-cę
+16gJ	.
+=7	=7
+8a	w_si-
+8.ccL	-wny
+32b	.
+32a\J	.
+=8	=8
+4g}	pas.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A wychodźze bo juz cas!
+!!wdziéwaj spódnicę w siwny pas.
+!!Juz-ci ja się wybrała,
+!!we swoje chusty, com miała.
+!!@VERSE:
+!!2. Teraz dudarzu, teraz graj!
+!!niejednemu jéj będzie zal!
+!!Teraz dudarzu, teraz brzmij!
+!!niechaj krakowskie pole grzmi!
+!!@VERSE:
+!!3. A wychodź-ze, za progi,
+!!padnij matuli do nogi!
+!!Juzci ja się wybrała,
+!!bym ojcu matce paść do nóg miała.
+!!@VERSE:
+!!4. Pobłogosław-ze mi, matko moja,
+!!bo juz ja idę do kościoła.
+!!Pobłogosławze mi ręką swoją!
+!!niechze ja idę z wolą twoją.
+!!@VERSE:
+!!5. Na krakowskiéj dziedzinie
+!!stoji jabłonka w dolinie.
+!!Pod nią dziewcyna siadała,
+!!i złoty warkoc cesała.
+!!@VERSE:
+!!6. O mój warkocyku złocisty!
+!!urósł-ześ-ci mi rzęsisty;
+!!urósł-ześ ci mi po mój pas,
+!!na mojéj matki cięzki płac!
+!!@@END: VERSES
+!!!role-singer: Group
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=83 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 67} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 67}
 !!!page: 67
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

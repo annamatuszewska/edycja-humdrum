@@ -3,83 +3,102 @@
 !!!source: DWOK18
 !!!id: 18014
 !!!signature: 1801400000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/4
-=1
-{4a
-4.b
-8cc
-=2
-4dd
-4.b
-8a
-=3
-4g#
-4e}
-4r
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/4	*
+=1	=1
+!LO:TX:a:t=Przy zwłokach zmarłego śpiewają częstokroć pieśń następującą&colon;	!
+{4a\	Je-
+4.b	-zu
+8cc	w_o-
+=2	=2
+4dd	-groj-
+4.b	-cu
+8a\	mgle-
+=3	=3
+4g#	-ją-
+4e}	-cy,
+4r	.
 !!LO:LB:g=esac
-=4
-{4a
-4.b
-8cc
-=5
-8dd
-8cc
-4.b
-8a
-=6
-4g#
-4e}
-4r
+=4	=4
+{4a\	krwawy
+4.b	.
+8cc	pot
+=5	=5
+8dd/L	wy-
+8cc/J	.
+4.b	-le-
+8a\	-wa-
+=6	=6
+4g#	-ją-
+4e}	-cy.
+4r	.
 !!LO:LB:g=esac
-=7
-{2cc
-4g
-=8
-2ee}
-4r
+=7	=7
+{(16bqqL	.
+16ccqq	.
+16ddqqJ	.
+2cc)	O
+4gn	Je-
+=8	=8
+2ee;}	-zu!
+4r	.
 !!LO:LB:g=esac
-=9
-{4cc
-4.ee
-8ee
-=10
-4ee
-4dd
-4g
-=11
-4.ee
-8dd
-8cc
-8b}
+=9	=9
+{4cc	Dusze
+4.ee	w_czyścu
+8ee	.
+=10	=10
+(4ee	om-
+4dd)	.
+4g	-gle-
+=11	=11
+(4.ee	-wa-
+8dd)	.
+(8cc	-ją,
+8b`)}	.
 !!LO:LB:g=esac
-=12
-{4a
-4.b
-8cc
-=13
-4.dd
-8cc
-8b
-8a
-=14
-4g#
-4e}
-4r
+=12	=12
+{4a\	Twéj
+4.b	ochło-
+8cc	.
+=13	=13
+(4.dd	.
+8cc)	-dy
+8b	wy-
+8a\	-glą-
+=14	=14
+4g#	-da-
+4e}	-ją.
+4r	.
 !!LO:LB:g=esac
-=15
-{2ee
-4cc
-=16
-2a}
-4r
-==
-*-
+=15	=15
+{(16bqqL	.
+16ccqq	.
+16ddqqJ	.
+2ee)	O
+8ddq	.
+4cc	Je-
+=16	=16
+2a}	-zu!
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Jezu w ogrojcu mglejący,
+!!krwawy pot wylewający.
+!!O Jezu!
+!!Dusze w czyścu omglewają,
+!!Twéj ochłody wyglądają.
+!!O Jezu!
+!!@@END: VERSES
+!!!role-singer: Group
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=78 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 62} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 62}
 !!!page: 62
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

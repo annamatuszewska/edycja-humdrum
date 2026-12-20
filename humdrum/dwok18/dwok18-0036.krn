@@ -3,74 +3,99 @@
 !!!source: DWOK18
 !!!id: 18036
 !!!signature: 1803600000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16a
-8b
-8cc
-=2
-16dd
-16ee
-8b
-8dd
-=3
-16dd
-16ee
-8b
-8dd}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Wieczorem, po powrocie do domu, przed obiadem, gdy starszy drużba chleb podaje, śpiewają&colon;	!
+{16g	A
+16a	witaj-
+8b	.
+8cc	-ze
+=2	=2
+16dd	nas
+16ee	chlebusiu
+8b	.
+8dd	.
+=3	=3
+16dd	nas
+16ee	chlebusiu,
+8b	.
+8dd}	.
 !!LO:LB:g=esac
-=4
-{8b
-4dd
-=5
-8dd
-4g
-=6
-16b
-16a
-4cc}
+=4	=4
+{8b	ciebie
+4dd	.
+=5	=5
+8dd	nam
+4g	po-
+=6	=6
+16bL	-trzeba,
+16a\J	.
+4cc}	.
 !!LO:LB:g=esac
-=7
-{8b
-4dd
-=8
-8dd
-4g
-=9
-16b
-16a
-4cc}
+=7	=7
+{8b	ciebie
+4dd	.
+=8	=8
+8dd	nam
+4g	po-
+=9	=9
+16bL	-trzeba.
+16a\J	.
+4cc}	.
 !!LO:LB:g=esac
-=10
-{8b
-4dd
-=11
-8dd
-4g
-=12
-16b
-16a
-4cc}
+=10	=10
+{8b	dał-
+4dd	-ci
+=11	=11
+8dd	nam
+4g	cię
+=12	=12
+16bL	sam
+16a\J	.
+4cc}	Pan
 !!LO:LB:g=esac
-=13
-{8b
-4dd
-=14
-8dd
-4g
-=15
-16b
-16a
-4cc}
-==
-*-
+=13	=13
+{8b	Jezus
+4dd	.
+=14	=14
+8dd	z_wysokiego
+4g	.
+=15	=15
+16bL	nieba.
+16a\J	.
+4cc}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A witaj-ze nas chlebusiu!
+!!ciebie nam potrzeba;
+!!dał-ci nam cię sam Pan Jezus
+!!z wysokiego nieba.
+!!@VERSE:
+!!2. A chociaześ ty jest zytny,
+!!aleś nam jest sytny —
+!!chociaześ ty jest owsiany,
+!!aleś jest kochany.
+!!@VERSE:
+!!3. Chociaześ ty jest jęcmienny,
+!!aleś nam przyjemny;
+!!chociaześ ty jest miesany,
+!!aleś nam jest dany.
+!!@VERSE:
+!!4. Kapusta się nam zrodziła,
+!!nima do nij miąska;
+!!zakupili kupcy świnie,
+!!pognali do Śląska.
+!!@@END: VERSES
+!!!role-singer: Group
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=91 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 75} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 75}
 !!!page: 75
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-12
