@@ -3,74 +3,103 @@
 !!!source: DWOK18
 !!!id: 18141
 !!!signature: 1814100000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8b
-8dd
-8dd
-=2
-8cc
-4ee
-=3
-8ee
-8dd
-8cc
-=4
-8b
-4a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8b	Dobranoc
+8dd	.
+8dd	.
+=2	=2
+8cc	dobra,
+4ee	.
+=3	=3
+8ee	Kasiu
+8dd	.
+8cc	na-
+=4	=4
+8b	-dobna,
+4a}\	.
 !!LO:LB:g=esac
-=5
-{8a
-8b
-8cc
-=6
-8dd
-4ee
-=7
-4dd
-8b
-=8
-4a}
-8r
+=5	=5
+{8a\	bodajeś
+8b	.
+8cc	.
+=6	=6
+8dd	zdrowa
+4ee	.
+=7	=7
+(4dd	spa-
+8b)	.
+=8	=8
+4a}	-ła,
+8r	.
 !!LO:LB:g=esac
-=9
-{8cc
-8b
-8cc
-=10
-8dd
-4cc
-=11
-16dd
-16ee
-8dd
-16cc
-16b
-=12
-8a
-4g}
+=9	=9
+{8cc	a
+8b	opuść-
+8cc	.
+=10	=10
+8dd	-ze
+4cc	tych
+=11	=11
+16ddL	twych
+16eeJ	.
+8dd	kawa-
+16ccL	.
+16bJ	.
+=12	=12
+8a	-lerów,
+4g}\	.
 !!LO:LB:g=esac
-=13
-{8a
-8b
-8cc
-=14
-8dd
-4cc
-=15
-4.a
-=16
-4a}
-8r
-==
-*-
+=13	=13
+{8a\	coś
+8b	ich
+8cc	na
+=14	=14
+8dd	myśli
+4cc	.
+=15	=15
+4.a	mia-
+=16	=16
+4a}	-ła.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Dobra noc, dobra, — Kasia nadobna,
+!!bodaj-eś zdrowa spała;
+!!a opuść-ze ty twych kawalerów,
+!!coś ich na myśli miała.
+!!@VERSE:
+!!2. A jakze ja ich poopuscać mam,
+!!kiedy mi ich bardzo zal,
+!!nachodziłam się w pięknych bucikach,
+!!a on ci mi nic nie dał.
+!!@VERSE:
+!!3. Dobra noc, dobra, — Kasiu nadobna,
+!!mijamy twoje progi,
+!!co'm sie naprosiuł, co'm sie nachytáł
+!!twojéj matusi pod nogi.
+!!@VERSE:
+!!4. Dobra noc, dobra, — Kasiu nadobna,
+!!mijamy twoje ściany,
+!!co'm sie naprosiuł, co'm sie nachytáł
+!!twojéj matusi kochanéj.
+!!@VERSE:
+!!5. Dobra noc, dobra, — Kasiu nadobna,
+!!mijamy twoje okna,
+!!oj na mnie karazyja i sukmanecka,
+!!na mnie kosulka przemokła.
+!!@@END: VERSES
+!!!role-singer: Many characters
 !!!ONB: Podane metrum 3/4, poprawiono na 3/8
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=120 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 104} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 104}
 !!!page: 104
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

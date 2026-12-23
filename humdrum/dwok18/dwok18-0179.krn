@@ -3,53 +3,78 @@
 !!!source: DWOK18
 !!!id: 18179
 !!!signature: 1817900000
-**kern
-*clefG2
-*k[]
-*C:
-*M3/8
-=1
-{16g
-16b
-4cc
-=2
-16ee
-16dd
-8ff
-8b
-=3
-16cc
-16dd
-4ee
-=4
-16cc
-16a
-8f
-8g}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M3/8	*
+=1	=1
+{16g	Ku-
+16b	-kułec-
+4cc	.
+=2	=2
+16eeL	-ka
+16ddJ	.
+8ff	ku-
+8b	-ka,
+=3	=3
+16cc	Ka-
+16dd	-sia
+4ee	Ja-
+=4	=4
+16ccL	-sia
+16a\J	.
+8f	suka
+8g}	.
 !!LO:LB:g=esac
-=5
-{16g
-16b
-4cc
-=6
-16dd
-16ee
-8ff
-8b
-=7
-16cc
-16dd
-4ee
-=8
-16cc
-16a
-8f
-8g}
-==
-*-
-!!!ONB: zakodować od G
+=5	=5
+{16g	nalázła
+16b	.
+4cc	.
+=6	=6
+16ddL/	go
+16ee/	.
+8ff/J	w_roli,
+8b	.
+=7	=7
+16cc	głowisia
+16dd	.
+4ee	.
+=8	=8
+16ccL	ją
+16a\J	.
+8f	boli.
+8g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Kukułecka kuka,
+!!Kasia Jasia s(z)uka;
+!!nalázła go w roli,
+!!głowisia ją boli.
+!!@VERSE:
+!!2. A boli mnie, boli,
+!!sama niewiem, co mi?
+!!cy bolącka, cy wrzód,
+!!cyś mnie Jasiu uwiód?
+!!@VERSE:
+!!3. Nie uwiód mnie konik,
+!!ani siodełecko,
+!!ino mnie uwiodło
+!!Jasiowe słówecko.
+!!@VERSE:
+!!4. Uwiód'eś mnie, uwiód
+!!z gorzałecki na miód;
+!!teráz nie uwiedzies,
+!!jak nazad pojedzies.
+!!@@END: VERSES
+!!!role-singer: Mistress
+!!!role-listener: Lover
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=133 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 117} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 117}
 !!!page: 117
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

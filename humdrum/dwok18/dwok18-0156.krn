@@ -3,56 +3,66 @@
 !!!source: DWOK18
 !!!id: 18156
 !!!signature: 1815600000
-**kern
-*clefG2
-*k[f#]
-*e:
-*M3/8
-=1
-{16e
-16g
-8b
-8dd
-=2
-16a
-16cc
-8b
-8a
-=3
-8e
-8g
-8d
-=4
-16e
-16g
-8f#
-8e}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*e:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Starościny po obiedzie&colon;	!
+{16eL\	Da
+16g\J	.
+8b	ja
+8dd	so-
+=2	=2
+16a\	-bie
+16cc	da
+8b	i-
+8a\	-dę,
+=3	=3
+8e\	da
+8g\	chłop
+8d	ta-
+=4	=4
+16e	-tar-
+16g	-kę
+8f#	sie-
+8e}	-ce,
 !!LO:LB:g=esac
-=5
-{16g
-16a
-8b
-8dd
-=6
-16a
-16cc
-8b
-8a
-=7
-16e
-16f#
-8g
-8d
-=8
-16e
-16g
-8f#
-8e}
-==
-*-
-!!!ONB: Starościny po obiedzie
+=5	=5
+{16gL	ko-
+16aJ	.
+8b	-sa
+8dd	mu
+=6	=6
+16a\	sie
+16cc	urwa-
+8b	.
+8a\	-ła,
+=7	=7
+16eL	da
+16f#	chłop
+8gJ	.
+8d	dzi-
+=8	=8
+16e	-wnie
+16g	sie
+8f#	wściece.
+8e}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Da ja sobie da idę,
+!!da chłop tatarkę siece,
+!!kosa mu sie urwała,
+!!da chłop dziwnie sie wściece.
+!!@@END: VERSES
+!!!role-singer: Matrons of honor at a wedding
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=126 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 110} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 110}
 !!!page: 110
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

@@ -3,38 +3,56 @@
 !!!source: DWOK18
 !!!id: 18154
 !!!signature: 1815400000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16g
-8b
-8cc
-=2
-4dd
-8ee
-=3
-8dd
-4b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	Ta
+16g	fla-
+8b	-se-
+8cc	-cka,
+=2	=2
+4dd	ta
+8ee	bie-
+=3	=3
+8dd	-luś-
+4b}	-ka,
 !!LO:LB:g=esac
-=4
-{16b
-16cc
-8dd
-8cc
-=5
-4b
-8a
-=6
-8a
-4g}
-==
-*-
+=4	=4
+{16b	go-
+16cc	-rza-
+8dd	-łecka
+8cc	.
+=5	=5
+4b	w_niéj
+8a	sło-
+=6	=6
+8a	-dziuśka.
+4g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Ta flasecka, ta bieluśka,
+!!gorzałecka w niéj słodziuśka.
+!!@VERSE:
+!!2. Ta flasecka długiéj syje
+!!nie kázdy sie z niéj napije.
+!!@VERSE:
+!!3. Kawalerze co krzykają,
+!!i te panny co śpiewają.
+!!@@END: VERSES
+!!!role-singer: Bridesmaids
+!!!role-listener: Best man
+!!!singer-sex: Female
+!!@@BEGIN:
+!!@COMMENTARY: Powtarzają to i po ślubie w karczmie.
+!!@@END:
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=125 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 109} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 109}
 !!!page: 109
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

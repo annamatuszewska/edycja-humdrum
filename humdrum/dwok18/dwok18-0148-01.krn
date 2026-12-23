@@ -3,54 +3,70 @@
 !!!source: DWOK18
 !!!id: 18148
 !!!signature: 1814800001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8g
-8b
-8dd
-=2
-16a
-16cc
-8cc
-8ee
-=3
-8ee
-8dd
-8b
-=4
-16cc
-16a
-8a
-16e
-16d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8g	Oj
+8b	pose-
+8dd	.
+=2	=2
+16a\	-dem
+16cc	do
+8cc/L	Kasi
+8ee/J	.
+=3	=3
+8eeL/	da
+8dd/	do-
+8b/J	-bra-
+=4	=4
+16cc/L	-noc
+16aJ	.
+8a\	powiedzieć
+16eL	.
+16d}J	.
 !!LO:LB:g=esac
-=5
-{8g
-8b
-8dd
-=6
-16a
-16cc
-8cc
-8a
-=7
-8cc
-8b
-8dd
-=8
-16a
-16a
-8a
-16e
-16d}
-==
-*-
+=5	=5
+{8g	Oj
+8b	pose-
+8dd	.
+=6	=6
+16a\	-dem
+16cc	do
+8cc	Kasi
+8a\	.
+=7	=7
+8cc	da
+8b	do-
+8dd	-bra-
+=8	=8
+16a\	-noc
+16cc	powiedzieć.
+8a\	.
+16eL	.
+16dJ}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj posedem do Kasi
+!!da dobranoc powiedzieć
+!!Oj posedem do Kasi
+!!da dobranoc powiedzieć.
+!!@VERSE:
+!!2. Oj dobránoc Kasieńko
+!!da jade z konikami, —
+!!oj zebyś nie gadała
+!!da z insemi chopcami.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!role-listener: Girl
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=124 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 108} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 108}
 !!!page: 108
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

@@ -5,20 +5,21 @@
 !!!signature: 1816600002
 **kern
 *clefG2
-*k[f#]
+*k[]
 *G:
 =1
 *M3/4
+!LO:TX:a:t=Taniec Obchodny (gdy obchodzą izbę)&colon;
 {8dd
 4ee
 8cc
 4b
 =2
 4g
-8a
-8g
-8b
-8dd
+8aL
+8gJ
+8bL
+8ddJ
 =3
 2.cc}
 !!LO:LB:g=esac
@@ -29,10 +30,10 @@
 4b
 =5
 4g
-8a
-8g
-8b
-8dd
+8aL
+8gJ
+8bL
+8ddJ
 =6
 2.cc}
 !!LO:LB:g=esac
@@ -42,10 +43,10 @@
 4ee
 8ee
 =8
-8ee
-8dd
-8ff#
-8aa
+8eeL
+8ddJ
+8ff#iL
+8aaJ
 =9
 4gg
 4ff}
@@ -54,21 +55,23 @@
 {8dd
 4ee
 8ee
-=
-!!UNCATEGORIZED MEASURE
-8ee
-8dd
-8ff#
-4aa
 =11
+8eeL
+8ddJ
+8ff#iL
+4aaJ
+=12
 *M2/4
 4gg
 4ff#}
 ==
 *-
+!!!RDF**kern: i = editorial accidental
 !!!ONB: inna wersja rytmiczna
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=131 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 115} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 115}
 !!!page: 115
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

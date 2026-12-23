@@ -3,67 +3,80 @@
 !!!source: DWOK18
 !!!id: 18169
 !!!signature: 1816900001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16f#
-8g
-8b
-=2
-4dd
-16dd
-16cc#
-=3
-16dd
-16ee
-8dd
-8b
-=4
-4g
-16cc
-16b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	Jaworo-
+16f#	.
+8g\	.
+8b	-we
+=2	=2
+4dd	kółka
+16dLd	.
+16ccJ#	.
+=3	=3
+16dd	dębowa
+16ee	.
+8dd	.
+8ccq	.
+8b	roz-
+=4	=4
+4g\	-wór-
+16cLc	-ka
+16b}J	.
 !!LO:LB:g=esac
-=5
-{16g
-16b
-8cc
-8a
-=6
-4dd
-16a
-16b
-=
-24g
-24a
-24b
-16cc
-16b
-16a
-16b
-=7
-8dd
-16cc
-16b
-16a
-16b}
+=5	=5
+{16g\	spo-
+16b	-doba-
+8cc	.
+8a\	-ła
+=6	=6
+4dd	mi
+16a\L	się
+16bJ	.
+=7	=7
+*Xtuplet	*
+24gL	da
+24a	.
+24b/J	i
+16ccL/	Józ-
+16b/J	.
+16aL	-wy
+16b/J	.
+=8	=8
+8dd/L	cór-
+16cc/	.
+16b/J	.
+16a\L	-ka
+16b}J	.
 !!LO:LB:g=esac
-=8
-{4g
-16b
-16dd
-=9
-8b
-16a
-16f#
-8g}
-==
-*-
+=9	=9
+{4g	da
+16b	niechcą
+16dd	.
+=10	=10
+8bm	mi
+16aL	jéj
+16f#J	.
+8g}	dać
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Jaworowe kółka
+!!dębowa rozwórka
+!!spodobała mi się
+!!da i Józwy córka
+!!da niechcą mi jéj dać
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=131 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 115} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 115}
 !!!page: 115
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

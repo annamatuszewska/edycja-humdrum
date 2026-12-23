@@ -3,61 +3,98 @@
 !!!source: DWOK18
 !!!id: 18127
 !!!signature: 1812700001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16b
-16cc
-8dd
-8dd
-=2
-16dd
-16b
-8cc
-8cc
-=3
-16b
-16g
-8a
-8a
-=4
-4g}
-8r
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Do czepin (w domu lub w karczmie) &colon;	!
+{16b	1._Niechze
+16cc	.
+8dd	będzie
+8dd	.
+=2	=2
+16dd	pochwalony
+16b	.
+8cc	.
+8cc	.
+=3	=3
+16b	Jezus
+16g	.
+8a	Krystus
+8a	.
+=4	=4
+4g}	nas.
+8r	.
 !!LO:LB:g=esac
-=5
-{16b
-16b
-8cc
-8a
-=6
-16b
-16dd
-8dd
-8cc
-=7
-16b
-16b
-8cc
-8a
-=8
-8g
-8b
-8cc
-=9
-16b
-16g
-8a
-8f#
-=10
-4g}
-8r
-==
-*-
+=5	=5
+{16b	A
+16b	juzci
+8cc	.
+8a\	nam
+=6	=6
+16b	z_panią
+16dd	.
+8dd	młoda
+8cc	.
+=7	=7
+16b	do
+16b	tanecka
+8cc	.
+8a\	.
+=8	=8
+8g	cas,
+8b	hej
+8cc	hej
+=9	=9
+16b	do
+16g	ta-
+8a\	-nec-
+8f#\	-ka
+=10	=10
+4g}	cas.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Niechze będzie pochwalony,
+!!Jezus Krystus nas!
+!!a juz ci nam z panią-młodą
+!!do tanecka cas.
+!!@VERSE:
+!!2. Juz cas zachodzi, Kasieńku,
+!!juz cas zachodzi;
+!!w wianecku'ś sie nachodziła,
+!!chłopców'eś sie nazwodziła,
+!!tak sie nie godzi.
+!!@VERSE:
+!!3. Przede wroty, kamień złoty,
+!!biała lelija —
+!!uwijze se wianek z ruty
+!!taki jak i ja.
+!!@VERSE:
+!!4. Nie dajze go na wieś chopu,
+!!bo go niegodzien,
+!!uwijze go w zapaseckę,
+!!włóz go na ogień.
+!!@VERSE:
+!!5. A weźze go z ogieniaska,
+!!niech ci nie tleje,
+!!zanieśze go do piwnicy,
+!!niech ci rumieje.
+!!@VERSE:
+!!6. Bo piwnica, kamienica,
+!!złoty dziedziniec —
+!!któz mnie do dom odprowadzi?
+!!młody młodzieniec.
+!!@@END: VERSES
+!!!role-singer: Wedding guests
+!!!role-listener: Bride
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=116 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 100} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 100}
 !!!page: 100
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

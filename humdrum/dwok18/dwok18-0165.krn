@@ -3,62 +3,84 @@
 !!!source: DWOK18
 !!!id: 18165
 !!!signature: 1816500000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16g
-8b
-8cc
-=2
-4dd
-8cc#
-=3
-16dd
-16ee
-8cc
-8a
-=4
-16b
-16a
-4g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	1._Oj
+16g	trzeba
+8b	.
+8cc	jéj
+=2	=2
+(4dd	dać
+8cc#)	.
+=3	=3
+16dd	na
+16ee	miski,
+8ccL	.
+8a\J	.
+=4	=4
+16b/L	na
+16aJ	miski,
+4g}\	.
 !!LO:LB:g=esac
-=5
-{16g
-16b
-8.dd
-16cc
-=6
-8g
-8.b
-16a
-=7
-4g}
-8r
+=5	=5
+{16g\	oj
+16b	trza
+8.dd	jéj
+16cc	dać,
+=6	=6
+8g	trza
+8.bL	jéj
+16a\J	.
+=7	=7
+4g}	dać,
+8r	.
 !!LO:LB:g=esac
-=8
-{16g
-16a
-8f#
-8e
-=9
-16d
-16d
-8f#
-8g
-=10
-8a
-4b
-=11
-4g}
-8r
-==
-*-
+=8	=8
+{16g	po-
+16a	-tłu-
+8f#	-ką
+8e	jéj
+=9	=9
+16d	to-
+16d	-warzyszki
+8f#	.
+8g	.
+=10	=10
+8a	trza
+4b/	jéj
+=11	=11
+4g}	dać.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj trzeba jéj dać
+!!na miski, na miski,
+!!oj trza jéj dać, trza jéj dać,
+!!potłuką jéj towarzyszki
+!!trza jéj dać.
+!!@VERSE:
+!!2. Oj trzeba jéj dać
+!!na przetaki, na przetaki,
+!!oj trza jéj dać, trza jéj dać,
+!!potłuką jéj dzieciaki,
+!!trza jéj dać.
+!!@VERSE:
+!!3. Oj trzeba jéj dać
+!!na garki, na garki,
+!!oj trza jéj dać, trza jéj dać,
+!!potłuką jéj kucharki,
+!!trza jéj dać.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=130 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 114} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 114}
 !!!page: 114
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

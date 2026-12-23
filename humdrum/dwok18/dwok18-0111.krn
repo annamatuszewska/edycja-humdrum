@@ -3,71 +3,87 @@
 !!!source: DWOK18
 !!!id: 18111
 !!!signature: 1811100000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8dd
-8cc#
-=2
-8ee
-4dd
-=3
-8ee
-8ee
-8cc
-=4
-8a
-4g}
+**kern	**text
+*clefG2	*
+*k[]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Na dobranoc &colon;	!
+{8dd	1._Juz
+8dd	na
+8cc#	do-
+=2	=2
+8ee	-branoc
+4dd	.
+=3	=3
+8ee	moja
+8ee	.
+8ccn	Ka-
+=4	=4
+8a	-siuniu,
+4g}	.
 !!LO:LB:g=esac
-=5
-{8a
-8b
-8cc
-=6
-8dd
-4cc
-=7
-4.b
-=8
-8cc}
-4r
+=5	=5
+{8a\	bodajześ
+8b	.
+8cc	.
+=6	=6
+8dd	zdrowa
+4cc	.
+=7	=7
+4.b;	spa-
+=8	=8
+8cc}	-ła,
+4r	.
 !!LO:LB:g=esac
-=9
-{8d
-8g
-8e
-=10
-8g
-4a
-=11
-8b
-8e
-8g
-=12
-8a
-4b}
+=9	=9
+{8d\	przeprośze
+8g	.
+8e	.
+=10	=10
+8g	przeproś
+4a	.
+=11	=11
+8b	twego
+8e	Woj-
+8g	.
+=12	=12
+8a\	-tysia,
+4b}	.
 !!LO:LB:g=esac
-=13
-{8dd
-8cc
-8dd
-=14
-8ee
-4cc
-=15
-4.b
-=16
-8cc}
-4r
-==
-*-
+=13	=13
+{8dd	coś
+8cc	go
+8dd	se
+=14	=14
+8ee	rozgnie-
+4cc	.
+=15	=15
+4.b;	-wa-
+=16	=16
+8cc}	-ła.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Juz na dobranoc moja Kasiuniu,
+!!bodajześ zdrowa spała,
+!!przeprośze przeproś twego Wojtysia,
+!!coś go se rozgniewała.
+!!@VERSE:
+!!2. Juz na dobranoc, Kasiuniu moja,
+!!a między twoje progi,
+!!kady chodziły, kady brodziły
+!!twoje bieluśkie nogi.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Girl
 !!!ONB: Na dobranoc
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=110 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 94} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 94}
 !!!page: 94
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

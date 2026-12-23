@@ -3,51 +3,80 @@
 !!!source: DWOK18
 !!!id: 18155
 !!!signature: 1815500000
-**kern
-*clefG2
-*k[]
-*C:
-*M3/8
-=1
-{8ff
-8dd
-8dd
-=2
-16ee
-16cc
-8b
-8g
-=3
-16b
-16dd
-8ee
-8b
-=4
-8cc
-4g}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Przed obiadem&colon;	!
+{8ffM	Oj
+8dd	Jasień-
+8dd	.
+=2	=2
+16ee	-ku
+16cc	Jasieńku
+8b	.
+8g	.
+=3	=3
+16b	marne
+16dd	.
+8eeL/	twoje
+8b/J	.
+=4	=4
+8cc	zycie,
+4g}	.
 !!LO:LB:g=esac
-=5
-{8f
-8g
-8b
-=6
-16cc
-16dd
-8ee
-8g
-=7
-16b
-16dd
-8cc
-8b
-=8
-8cc
-4g}
-==
-*-
-!!!ONB: Przed obiadem, zakodować od G
+=5	=5
+{8f	da
+8g	zeby
+8b	.
+=6	=6
+16cc	nie
+16dd	Marysia,
+8ee	.
+8g	.
+=7	=7
+16b	porąba-
+16dd	.
+8cc	.
+8b	-li-
+=8	=8
+8cc	-by
+4g}	cię.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj Jasieńku Jasieńku
+!!marne twoje zycie,
+!!da zeby nie Marysia,
+!!porąbali-by cię.
+!!@VERSE:
+!!2. Da porąbali Jasia
+!!u koni na łące,
+!!da i Marysia płace,
+!!załamuje ręce.
+!!@VERSE:
+!!3. Oj nie płac Maryś, nie płac,
+!!wytrzyj sobie ocka,
+!!da bo ty nie wypłaces
+!!na Jasiu wiánecka.
+!!@VERSE:
+!!4. On: Oj nie płac Maryś, nie płac,
+!!wiánecka nie załuj,
+!!uwijes (ty) sobie insy,
+!!a ten mnie podaruj.
+!!@VERSE:
+!!5. Oj nie płac Maryś, nie płac,
+!!nie ozmyślaj sobie,
+!!da będzie Pán Jezus i já
+!!pamiętał o tobie.
+!!@@END: VERSES
+!!!role-singer: Many characters, Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=126 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 110} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 110}
 !!!page: 110
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

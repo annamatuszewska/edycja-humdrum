@@ -3,51 +3,86 @@
 !!!source: DWOK18
 !!!id: 18159
 !!!signature: 1815900000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16b
-16dd
-8dd
-8b
-=2
-8ee
-4dd
-=3
-16b
-16dd
-8b
-8cc
-=4
-4a
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16b	Oj
+16dd	za-
+8dd	-lu
+8b	mój
+=2	=2
+8ee	za-
+4dd	-lu
+=3	=3
+16b	nie
+16dd	wy-
+8b	-za-
+8cc	-ło-
+=4	=4
+4a\	-wa-
+8g}	-ny.
 !!LO:LB:g=esac
-=5
-{16b
-16dd
-8dd
-8b
-=6
-8ee
-8dd
-8g
-=7
-16b
-16dd
-8b
-16cc
-16g
-=8
-8a
-8f#
-8g}
-==
-*-
+=5	=5
+{16b	kej-
+16dd	-ześ
+8dd	mi
+8b	sie
+=6	=6
+8ee	podział
+8dd/L	.
+8gJ	.
+=7	=7
+16b	wiánecku
+16dd	.
+8b	.
+16c/Lc	.
+16gJ	.
+=8	=8
+8aL	zielony?
+8f#J	.
+8g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj zalu mój zalu
+!!nie wyzałowany.
+!!kejześ mi sie podział
+!!wiánecku zielony?
+!!@VERSE:
+!!2. Posła ja po wodę,
+!!schylić sie nie mogła,
+!!jak'em sie schyliła,
+!!wiánek upuściła.
+!!@VERSE:
+!!3. Sięgajze go, sięgaj
+!!moja panno do dna,
+!!jeśli go dostanies,
+!!toś go panno godna.
+!!@VERSE:
+!!4. Dostałam, dostałam,
+!!ale juz nie cały,
+!!bo mi dwa kwiatecki
+!!ź niego wyleciały.
+!!@VERSE:
+!!5. Na Sycowskiem polu
+!!modrzuśki kwiatecek,
+!!będzies jesce miała
+!!da świéży wiánecek.
+!!@VERSE:
+!!6. Z jednego kwiatecka
+!!nie będzie wiánecka;
+!!trzeba na wiánecek
+!!siedmiu gałązecek.
+!!@@END: VERSES
+!!!role-singer: Girl, Narrator
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=127 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 111} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 111}
 !!!page: 111
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

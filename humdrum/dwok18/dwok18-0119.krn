@@ -3,53 +3,114 @@
 !!!source: DWOK18
 !!!id: 18119
 !!!signature: 1811900000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8b
-4dd
-8dd
-=2
-8dd
-8dd
-8cc
-8cc
-=3
-8b
-4b
-16a
-16g
-=4
-8dd
-8dd
-8cc
-8cc}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Tańcują &colon;	!
+{8b	A
+4dd	z_gó-
+8dd	-ry
+=2	=2
+8dd`	mi
+(8dd^	za-
+8cc`)	.
+(8cc^	-grajcie,
+=3	=3
+8b`)	da
+4b	bom
+16a\L	się
+16g\J	.
+=4	=4
+8dd/L	za-
+8dd/J	-du-
+8cc/L`>	-ma-
+8cc}/J	-ła,
 !!LO:LB:g=esac
-=5
-{8b
-4dd
-8dd
-=6
-8dd
-8dd
-8cc
-8cc
-=7
-8b
-4b
-8b
-=8
-8f#
-8a
-8a
-8g}
-==
-*-
+=5	=5
+{8b	oj
+4dd	go-
+8dd	-dzi-
+=6	=6
+8dd`	-nec-
+8dd^	-kę
+8cc`	śpiewam,
+8cc^	.
+=7	=7
+8b	da
+4b/	dru-
+8b/	-gą
+=8	=8
+8f#\	za-
+8a\	-pła-
+8a\	-ka-
+8g}\	-ła.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A z góry mi zagrajcie,
+!!da bom się zadumała,
+!!oj godzineckę śpiewam,
+!!da drugą zapłakała.
+!!@VERSE:
+!!2. Z góry koniu stąpaj,
+!!da powoli na gaci, —
+!!oj sama se dziewcyna
+!!da od ślubu zapłaci.
+!!@VERSE:
+!!3. A we środku je rutka,
+!!da po krajach goździki;
+!!oj zaprzęgaj-ze Jasiu
+!!da cisawe koniki.
+!!@VERSE:
+!!4. A jakze je zaprzęgać,
+!!da kiedy się motają;
+!!oj ciezki zal dziewcynie,
+!!da kiedy jéj ślub dają.
+!!@VERSE:
+!!5. A kiedy da dziewcynie
+!!da wianek odbierali,
+!!oj świece jéj swiecili,
+!!da w organy jéj grali.
+!!@VERSE:
+!!6. A kiedy da dziewcyna
+!!da wianecka płakała,
+!!oj słonecko się ćmiło,
+!!da ziemia zapadała.
+!!@VERSE:
+!!7. A ciesą-ze sie ciesą,
+!!da moje przyjaciele,
+!!oj ze ja se odesła
+!!da wianecka w kościele.
+!!@VERSE:
+!!8. A nie ciescie się wiele
+!!da moje przyjaciele,
+!!oj bo mój mi wianecek
+!!da nie zginie w kościele.
+!!@VERSE:
+!!9. A świadczę ja się tobą
+!!da panie organista,
+!!oj iz'em do kościoła
+!!da we wianecku przysła.
+!!@VERSE:
+!!10. A świadczę ja się tobą
+!!da panie bakałarzu,
+!!oj iz'em we wianecku
+!!da klękła przy ółtarzu.
+!!@VERSE:
+!!11. A wianecku, warkocku,
+!!da moje długie włosy,
+!!oj uzywałyście wy téz
+!!da u matki roskosy.
+!!@@END: VERSES
+!!!role-singer: Narrator, Many characters
+!!!RDF**kern: >= above
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=114 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 98} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 98}
 !!!page: 98
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

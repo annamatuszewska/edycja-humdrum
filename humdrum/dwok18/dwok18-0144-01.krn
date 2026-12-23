@@ -3,64 +3,76 @@
 !!!source: DWOK18
 !!!id: 18144
 !!!signature: 1814400001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16d
-16f#
-8.a
-16f#
-=2
-4.g
-=3
-16b
-16cc#
-8.dd
-16ee
-=4
-4.dd
-=5
-16b
-16cc#
-8.dd
-16ee
-=6
-4.dd}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16d	Juz
+16f#	ci
+8.a	sie
+16f#	go-
+=2	=2
+4.g	-dzi,
+=3	=3
+16b	juz
+16cc#	cas
+8.dd	nadcho-
+16ee	.
+=4	=4
+4.dd	-dzi,
+8aq	.
+=5	=5
+16b	juz
+16cc#	cas
+8.dd	nadcho-
+16ee	.
+=6	=6
+4.dd/	-dzi,
+8aq}	.
 !!LO:LB:g=esac
-=7
-{16b
-16cc#
-8dd
-8dd
-=8
-8dd
-8a
-8b
-=9
-16b
-16a
-8g
-8b}
+=7	=7
+{16b	w_wia-
+16cc#	-necku
+8dd	.
+8dd	sie
+=8	=8
+8dd	na-
+8a\	-chodzi-
+8b	-ła
+=9	=9
+16b	i
+16a\	chłopców
+8g	.
+8b}	sie
 !!LO:LB:g=esac
-=10
-{16a
-16a
-8f#
-8d
-=11
-16d
-16d
-8.dd
-16a
-=12
-4.g}
-==
-*-
+=10	=10
+{16a\	nazwo-
+16a\	.
+8f#	-dziła,
+8d	.
+=11	=11
+16d\	w_cypcu
+16d\	.
+8.dd	sie
+16a	go-
+=12	=12
+4.g}	-dzi.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Juz ci sie godzi,
+!!juz cas nadchodzi,
+!!w wianecku sie nachodziła
+!!i chłopców sie nazwodziła,
+!!w cypcu sie godzi.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=123 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 107} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 107}
 !!!page: 107
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

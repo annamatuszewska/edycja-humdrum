@@ -3,48 +3,91 @@
 !!!source: DWOK18
 !!!id: 18113
 !!!signature: 1811300000
-**kern
-*clefG2
-*k[]
-*a:
-*M2/4
-=1
-{4cc
-8cc
-8cc
-=2
-4ee
-16dd
-16cc
-16b
-16a
-=3
-8cc
-4ee
-8cc
-=4
-4b
-4a}
+**kern	**text	**text
+*clefG2	*	*
+*k[]	*	*
+*a:	*	*
+*M2/4	*	*
+=1	=1	=1
+!LO:TX:a:t=Przez drogę do ślubu, druchny &colon;	!	!
+{4cc	Błogosław	i
+8cc	.	wy
+8cc	.	ma-
+=2	=2	=2
+4ee	ze	.
+16ddL	nam	-tusiu,
+16cc	.	.
+16b	.	.
+16a\J	.	.
+=3	=3	=3
+8cc	Panie	i
+4ee	.	wy
+8cc	Je-	ta-
+=4	=4	=4
+4b	-zusie,	-tusiu,
+4a}	.	.
 !!LO:LB:g=esac
-=5
-{4cc
-8ee
-8ee
-=6
-8dd
-4.ee
-=7
-[4dd
-8dd]
-16cc
-16b
-=8
-4a}
-4r
-==
-*-
+=5	=5	=5
+{4cc	juz	wsyćka
+8ee	idziemy	.
+8ee	.	ro-
+=6	=6	=6
+8dd	do	-dzina
+4.ee	ko-	.
+=7	=7	=7
+[4dd	-ścio-	mo-
+8dd]L	.	.
+16cc	.	.
+16bJ	.	.
+=8	=8	=8
+4a}	-ła;	-ja.
+4r	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Błogosław-ze nam Panie Jezusie,
+!!juz idziemy do kościoła;
+!!i wy matusiu, i wy tatusiu,
+!!wsyćka rodzina moja.
+!!@VERSE:
+!!2. A matusie mam, tatusia nimam,
+!!któz mi wesele sprawi?
+!!Proś Pana Jezusa i Matki Boskiéj
+!!to cię pobłogosławi.
+!!@VERSE:
+!!3. Wybieraj-ze się moja dziewcyno
+!!do ludzi, do ludzi;
+!!a niechze ci się sajowa spódnica(1)
+!!nie brudzi, nie brudzi.
+!!@VERSE:
+!!4. Juz ci ja się, moja matusiu,
+!!do ludzi wybrała;
+!!juz ci mi się sajowa spódnica
+!!zbrukała, zbrukała.
+!!@VERSE:
+!!5. A cóz tam widać? Bozy dom,
+!!a w tym domie Chrystus Pán;
+!!Najświętsa Panna Maryja,
+!!i święty Józef — lelija.
+!!@VERSE:
+!!6. A juz idziemy, juz wychodziemy,
+!!z nami Kasińka nie chce;
+!!i wy matusiu, i wy tatusiu,
+!!bogosławcie mnie jesce.
+!!@VERSE:
+!!7. Rozmyślać se było, nadobna Kasiu,
+!!boś ty nie małe dziécie;
+!!boć to nie na rok, boć to nie na dwa,
+!!bo to na całe życie.
+!!@@END: VERSES
+!!@@BEGIN:
+!!@COMMENTARY: (1) Wyzyscy postrojeni. W okolicy Proszowic pan-młody ,,aż trzy suknie ma na sobie".
+!!@@END:
+!!!role-singer: Many characters
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=112 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 96} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 96}
 !!!page: 96
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

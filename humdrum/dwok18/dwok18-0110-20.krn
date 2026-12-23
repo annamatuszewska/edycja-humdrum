@@ -9,35 +9,35 @@
 *G:
 *M3/8
 =1
-{8d
+{8dL
 8e
-8f#
+8f#J
 =2
-8f#
+8f#L
 8g
-8a
+8aJ
 =3
-8b
-8g
-8f#
+8bL
+8g\
+8f#J\
 =4
-8d
-4d}
+8d\
+4d}\
 !!LO:LB:g=esac
 =5
-{8d
+{8dL
 8e
-8f#
+8f#J
 =6
-8f#
+8f#L
 8g
-8a
+8aJ
 =7
-16b
-16cc
-8dd
-16cc
-16f#
+16b/L
+16cc/
+8dd/J
+16aL
+16f#J
 =8
 8g
 4g}
@@ -48,3 +48,5 @@
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=110 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 94} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 94}
 !!!page: 94
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

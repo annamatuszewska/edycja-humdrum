@@ -3,57 +3,76 @@
 !!!source: DWOK18
 !!!id: 18115
 !!!signature: 1811500000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{4a
-8a
-8a
-=2
-8b
-4cc
-8a
-=3
-4.b
-8a
-=4
-4g}
-4r
+**kern	**text
+*clefG2	*
+*k[]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Po ślubie śpiewają(1) &colon;	!
+{4a\	1._A
+8a\	lub
+8a\	ci
+=2	=2
+8b	biéda
+4cc	.
+8a\	lub
+=3	=3
+(4.b	nę-
+8\a	.
+=4	=4
+4g}	-dza,
+4r	.
 !!LO:LB:g=esac
-=5
-{8b
-8cc
-8dd
-8b
-=6
-8dd
-4.ee
-=7
-4.dd
-8g}
+=5	=5
+{8b	lub
+8cc	ci
+8dd	biéda
+8b	.
+=6	=6
+8dd	lub
+4.ee	nę-
+=7	=7
+(4.dd	-dza,
+8g)}	.
 !!LO:LB:g=esac
-=8
-{4dd
-8dd
-8dd
-=9
-8b
-4cc
-8a
-=10
-4.b
-8a
-=11
-4g}
-4r
-==
-*-
+=8	=8
+{4dd	idzie
+8dd	.
+8dd	dziew-
+=9	=9
+8b	-cyna
+4cc	.
+8a	od
+=10	=10
+(>4.b/	księ-
+8a)	.
+=11	=11
+4g}	-dza.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A lub ci biéda lub nędza,
+!!lub ci biéda lub nędza,
+!!idzie dziewcyna od księdza.
+!!@VERSE:
+!!2. A i od księdza plebana,
+!!juz ci dziewcyna ślub wziena.
+!!@VERSE:
+!!3. A lub ci bieda, lub, lub, lub,
+!!juz ci dziewcyna wziena ślub.
+!!@@END: VERSES
+!!@@BEGIN:
+!!@COMMENTARY: Po ślubie kwestują baby dla panny-młodéj, poprzebierane za dziadów z torbami (workami) na plecach, z różańcami (z ziemniaków) w ręku i t. d. (Proszowice.)
+!!@@END:
+!!!role-singer: Group
+!!!RDF**kern: >= above
 !!!ONB: Po ślubie
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=113 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 97} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 97}
 !!!page: 97
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

@@ -3,49 +3,65 @@
 !!!source: DWOK18
 !!!id: 18149
 !!!signature: 1814900001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{4a
-4a
-4g
-=2
-8cc
-8a
-2a
-=3
-8g
-8b
-4cc
-8a
-8f#
-=4
-8f#
-8d
-2d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+=1	=1
+{4a	Oj
+(4a	do-
+4g)	.
+=2	=2
+8ccL	-bra-
+8a\J	.
+2a	-noc
+=3	=3
+8g\L	moja
+8bJ	.
+4cc	.
+8a\L	Ma-
+8f#\J	.
+=4	=4
+8f#L\	-ry-
+8d\J	.
+2d}	-siu,
 !!LO:LB:g=esac
-=5
-{8f#
-8g
-8a
-8g
-8b
-8a
-=6
-8g
-8b
-4cc
-8b
-8g
-=7
-2.g}
-==
-*-
+=5	=5
+{8fL#\	bo-
+8g\	.
+8a\	.
+8g\J	.
+8bL	-daj
+8a\J	.
+=6	=6
+8gL	zdro-
+8b/J	.
+4cc	-wa
+8bL	spa-
+8g\J	.
+=7	=7
+2.g}	-ła,
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj dobranoc, moja Marysiu,
+!!bodaj zdrowa spała,
+!!przebierałaś ty w sokolikach,
+!!sowa ci się dostała.
+!!@VERSE:
+!!2. Oj to sowisko, to brzyćkie ptacysko
+!!siada lada kady (v. kędy),
+!!a kiedy to ptasek, mały krogulasek,
+!!ten se suka (szuka) grzędy.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=124 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 108} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 108}
 !!!page: 108
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

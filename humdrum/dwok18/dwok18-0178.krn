@@ -3,53 +3,76 @@
 !!!source: DWOK18
 !!!id: 18178
 !!!signature: 1817800000
-**kern
-*clefG2
-*k[]
-*C:
-*M3/8
-=1
-{16g
-16b
-8cc
-8cc
-=2
-16dd
-16b
-8a
-8g
-=3
-8b
-8dd
-8ff
-=4
-16gg
-16ee
-4dd}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M3/8	*
+=1	=1
+{16g	Za-
+16b	-ku-
+8cc	-ka-
+8cc	-ła
+=2	=2
+16dd	ku-
+16b	-ku-
+8a	-lecka
+8g	.
+=3	=3
+8b	za
+8dd/L	dworem,
+8ff/J	.
+=4	=4
+16gg/L	za
+16ee/J	dworem,
+4dd}/	.
 !!LO:LB:g=esac
-=5
-{16g
-16b
-8cc
-8ee
-=6
-16dd
-16b
-8a
-8g
-=7
-8b
-8dd
-8b
-=8
-16cc
-16a
-4g}
-==
-*-
-!!!ONB: Zakodować od G
+=5	=5
+{16g	zapłakała
+16b	.
+8cc/L	.
+8ee/J	.
+=6	=6
+16dd	pani-
+16b	.
+8a	-młoda
+8g	.
+=7	=7
+8b	za
+8dd	stołem,
+8b	.
+=8	=8
+16ccL	za
+16a\J	stołem.
+4g}\	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Zakukała kukułecka
+!!za dworem, [:]
+!!zapłakała pani-młoda
+!!za stołem. [:]
+!!@VERSE:
+!!2. Druchny moje, druchny moje
+!!cemu nie śpiwacie?
+!!cyście dzisiaj nic nie jadły,
+!!cy nuty niémacie.
+!!@VERSE:
+!!3. A my sobie dziś podjadły,
+!!my i nutę mamy,
+!!ino nám dziś skrzypki grajcie,
+!!to wám zaśpiwamy.
+!!@VERSE:
+!!4. A daliście nám dziś wódki,
+!!daliście nám chleba,
+!!bo się téz wám i Marysia
+!!dosyć narobiła.
+!!@@END: VERSES
+!!!role-singer: Members of the wedding
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=133 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 117} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 117}
 !!!page: 117
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

@@ -3,56 +3,76 @@
 !!!source: DWOK18
 !!!id: 18146
 !!!signature: 1814600000
-**kern
-*clefG2
-*k[]
-*C:
-*M3/4
-=1
-{8cc
-8ee
-8gg
-8gg
-8aa
-8gg
-=2
-8ff#
-8gg
-8ff
-8ff
-8dd
-8cc
-=3
-8ee
-8gg
-8ff
-8ff
-8dd
-8cc}
+**kern	**text	**text
+*clefG2	*	*
+*k[]	*	*
+*C:	*	*
+*M3/4	*	*
+=1	=1	=1
+!LO:TX:a:t=Starzy tańcują dokoła&colon;	!	!
+{8cc	Wele	Nie
+8ee	.	kochajze
+8gg	ogródecka,	.
+8gg	.	.
+8aa	.	Kaśka
+8gg	.	.
+=2	=2	=2
+8ff#	biją	zadne-
+8gg	.	.
+8ff	źró-	-go
+8ff	-de-	dwo-
+8dd	-łecka,	-raśka,
+8cc	.	.
+=3	=3	=3
+8ee	biją	zadnego
+8gg	.	.
+8ff	źró-	.
+8ff	-de-	dwo-
+8dd	-łecka,	-raśka,
+8cc}	.	.
 !!LO:LB:g=esac
-=4
-{8.dd
-16b
-2g
-=5
-4f
-8a
-8b
-4cc
-=6
-8.dd
-16b
-2g
-=7
-4f
-8a
-8b
-4g}
-==
-*-
-!!!ONB: Zakodować od G
+=4	=4	=4
+{8.dd	bije	ino
+16b	.	.
+2g	dwie,	mnie,
+=5	=5	=5
+4f	bije	ino
+8aL	.	.
+8b/J	.	.
+4cc	dwie,	mnie,
+8eeq	.	.
+=6	=6	=6
+8.dd	bije	ino
+16b	.	.
+2g	dwie,	mnie,
+=7	=7	=7
+4f	bije	ino
+8aL	.	.
+8b/J	.	.
+4g};	dwie.	mnie.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Wele ogródecka, biją źródełecka,
+!!biją źródełecka,
+!!bije dwie, bije dwie,
+!!bije dwie, bije dwie.
+!!@VERSE:
+!!2. Nie kochajze Kaśka zadnego dworaśka,
+!!zadnego dworaśka,
+!!ino mnie, ino mnie,
+!!ino mnie, ino mnie.
+!!@@END: VERSES
+!!@@BEGIN:
+!!@COMMENTARY: Niektórzy taniec ten nazywają Drobnym Polinozem
+!!@@END:
+!!!role-singer: Enamoured
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=123 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 107} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 107}
 !!!page: 107
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

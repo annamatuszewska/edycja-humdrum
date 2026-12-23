@@ -3,72 +3,107 @@
 !!!source: DWOK18
 !!!id: 18129
 !!!signature: 1812900000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{8ee
-8ee
-8ee
-=2
-16dd#
-16ee
-16ff#
-16dd#
-8ee
-=3
-8ee
-8ee
-8ee
-=4
-16dd#
-16cc
-16b
-16a
-8ee}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+{8ee	Oj
+8ee	w_po-
+8ee	-lu
+=2	=2
+16dd#	ogró-
+16ee	.
+16ff#L	-de-
+16dd#J	.
+8ee;	-cek,
+=3	=3
+8ee	oj
+8ee	cierniem
+8ee	.
+=4	=4
+!LO:TX:a:t=♮	!
+16dd#	o-
+16cc	-grodzo-
+16bL	.
+16a\J	.
+8ee};	-ny.
 !!LO:LB:g=esac
-=5
-{16ee
-16ee
-8dd
-8cc
-=6
-8b
-4a
-=7
-16cc
-16cc
-8dd
-8cc
-=8
-16b
-16a
-4b}
+=5	=5
+{16ee	Któż
+16ee	mi
+8dd	go
+8cc	o-
+=6	=6
+8b	-gro-
+4a	-dził?
+=7	=7
+16cc	Bra-
+16cc	-ciszek
+8dd	.
+8cc	ro-
+=8	=8
+16bL	-dzo-
+16a\J	.
+4b}	-ny.
 !!LO:LB:g=esac
-=9
-{16ee
-16ee
-8dd
-8cc
-=10
-16b
-16cc
-4a
-=11
-16ee
-16cc
-8dd
-8cc
-=12
-16b
-16a
-4b}
-==
-*-
+=9	=9
+{16ee	Któż
+16ee	mi
+8dd	go
+8cc	o-
+=10	=10
+16b/L	-gro-
+16cc/J	.
+4a	-dził?
+=11	=11
+16ee/L	Bra-
+16cc/J	-ciszek
+8dd	.
+8cc	ro-
+=12	=12
+16bL	-dzo-
+16a\J	.
+4b}	-ny.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj w polu ogródecek,
+!!oj cierniem ogrodzony.
+!!Któż mi go ogrodził?
+!!Braciszek rodzony.
+!!@VERSE:
+!!2. Oj rozumiałem Kasiu,
+!!oj ze w polu gorzało,
+!!a óno u ciebie
+!!ziółko rozkwitało.
+!!@VERSE:
+!!3. Oj rozumiałem Kasiu
+!!oj ze w polu sadecek,
+!!a óno u ciebie
+!!ziółka ogródecek.
+!!@VERSE:
+!!4. Oj nasiałam, nasiałam,
+!!da jaréj rutki grzędę,
+!!bo ja rozumiała:
+!!oj długo panną będę.
+!!@VERSE:
+!!5. Oj przezegnaj matusiu
+!!da prawą rącką na krzyz,
+!!bo juz ostatni raz
+!!da na mój wianek patrzys.
+!!@VERSE:
+!!6. Oj przezegnaj, przezegnaj,
+!!da do trzeciego razu,
+!!bo mnie juz w wianecku
+!!da nie ujźrys i razu.
+!!@@END: VERSES
+!!!role-singer: Many characters
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=117 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 101} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 101}
 !!!page: 101
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22
