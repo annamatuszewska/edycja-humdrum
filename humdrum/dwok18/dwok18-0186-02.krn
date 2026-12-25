@@ -5,64 +5,66 @@
 !!!signature: 1818600002
 **kern
 *clefG2
-*k[f#]
+*k[]
 *e:
 *M3/4
 =1
 4r
+!LO:TX:a:t=Waryant.
 {4e
-4ee
+4eem
 =2
-8dd#
-8ee
+8dd#L
+8eeJ
 4ff#
-4ee}
+4ee};
 !!LO:LB:g=esac
 =3
-{8ee
-16dd
-16cc
-8a
-8b
-16dd
-16cc
-8b
+{8ee/L
+16dd/
+16cc/J
+8a\L
+8bJ
+16dL/d
+16cc/
+8b/J
 =4
 4dd
-8dd
-8ff#
-16dd
-16cc
-8b
+8ddL
+8ff#J
+16dLd/
+16cc/
+8b/J
 =5
-4a
-8b
-8cc
+4a\
+8bL
+8ccJ
 4dd#
 =6
-8a
+8a\L
 8b
 8cc
-8a
-4b}
+8a\J
+4b};
 !!LO:LB:g=esac
 =7
-{8e
-8ff#
+!LO:TX:t=P:problem=mixed beam
+{8eL/
+8ff#J\
 4ee
-8dd#
-8b
+8dd#L
+8bJ
 =8
 4a
-8b
-8cc
+8bL
+8ccJ
 4dd#
 =9
-8a
+8a\L
 8b
 8cc
-8a
-4b}
+8a\J
+4b};
 ==
 *-
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
@@ -70,3 +72,5 @@
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=135 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 119} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 119}
 !!!page: 119
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

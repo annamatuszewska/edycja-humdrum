@@ -3,59 +3,74 @@
 !!!source: DWOK18
 !!!id: 18224
 !!!signature: 1822400000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{16a
-16b
-8cc
-8cc
-=2
-16dd
-16cc
-8b
-8a
-=3
-16cc
-16dd
-8ee
-8ee
-=4
-16gg
-16ff
-8dd
-8cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+{16a\	1._Brzdęcały
+16b	.
+8cc	.
+8cc	mi
+=2	=2
+16dd	podkówe-
+16cc	.
+8b	.
+8a\	-cki,
+=3	=3
+16cc	jak'em
+16dd	.
+8ee	jechał
+8ee	.
+=4	=4
+16gg	do
+16ff	dziewecki,
+8dd	.
+8cc}	.
 !!LO:LB:g=esac
-=5
-{8ee
-8ee
-8dd
-=6
-4b
-8b
-=7
-16g
-16b
-4dd}
+=5	=5
+{8ee	O
+8ee	juz
+8dd	mi
+=6	=6
+4b	te-
+8b	-raz
+=7	=7
+16g	nie
+16b	bę-
+4dd}	-dą,
 !!LO:LB:g=esac
-=8
-{8ee
-8ee
-8dd
-=9
-4b
-8b
-=10
-16a
-16cc
-4a}
-==
-*-
+=8	=8
+{8ee	bo
+8ee	juz
+8dd	tam
+=9	=9
+4b	wię-
+8b	-cy
+=10	=10
+16a\	nie
+16cc	pój-
+4a}\	-dą.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Brzdęcały mi podkówecki,
+!!jak'em jechał do dziewecki,
+!!O juz mi teraz nie będą,
+!!bo juz tam więcy nie pójdą.
+!!@VERSE:
+!!2. Wsadzili mnie do więzienia,
+!!do mojego pociesenia;
+!!oj do mojéj Marysie,
+!!co mi dała gębusie.
+!!@@END: VERSES
+!!!role-singer: Lover
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=150 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 134} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 134}
 !!!page: 134
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

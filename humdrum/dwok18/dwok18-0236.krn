@@ -3,53 +3,68 @@
 !!!source: DWOK18
 !!!id: 18236
 !!!signature: 1823600000
-**kern
-*clefG2
-*k[]
-*C:
-*M3/4
-=1
-{8g
-8b
-8g
-8b
-8cc
-8cc
-=2
-8g
-8b
-8g
-8b
-8cc
-8cc}
+**kern	**text	**text
+*clefG2	*	*
+*k[]	*	*
+*C:	*	*
+*M3/4	*	*
+=1	=1	=1
+{8g	A	Serce
+8b	tę-	.
+8g	-skno	mi
+8b	mi,	się
+8cc	tęskno,	kraje,
+8cc	.	.
+=2	=2	=2
+8g	żytko	płacz
+8b	.	mi
+8g	mi	się
+8b	nie	na-
+8cc	ze-	-da-
+8cc}	-szło,	-je
 !!LO:LB:g=esac
-=3
-{8g
-8b
-4cc
-4g
-=4
-8cc
-8ee
-2gg
-=5
-8ff
-8dd
-2g}
+=3	=3	=3
+{8g	na	po
+8b	téj	téj
+4cc	no-	mo-
+4g	-wéj	-jéj
+=4	=4	=4
+8cc	no-	dziewcy-
+8ee	-wi-	.
+2gg	-nie,	-nie,
+=5	=5	=5
+8ff	no-	dziewcy-
+8dd	-wi-	.
+2g}	-nie,	-nie,
 !!LO:LB:g=esac
-=6
-{8g
-8b
-8dd
-8dd
-8dd
-8ee
-=7
-2.cc}
-==
-*-
+=6	=6	=6
+{8g	na	po
+8b	téj	téj
+8dd	no-	mo-
+8dd	-wéj	-jéj
+8dd	no-	dziewcy-
+8ee	-wi-	.
+=7	=7	=7
+2.cc}	-nie.	-nie.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. A tęskno mi, tęskno,
+!!żytko mi nie zeszło,
+!!na téj nowéj nowinie, nowinie,
+!!na téj nowéj nowinie.
+!!@VERSE:
+!!2. Serce mi się kraje,
+!!płacz mi się nadaje
+!!po téj mojéj dziewcynie, dziewcynie,
+!!po téj mojéj dziewcynie.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=156 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 140} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 140}
 !!!page: 140
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

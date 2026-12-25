@@ -3,58 +3,70 @@
 !!!source: DWOK18
 !!!id: 18190
 !!!signature: 1819000000
-**kern
-*clefG2
-*k[]
-*a:
-*M2/4
-=1
-{8g#
-8a
-8cc
-8dd
-=2
-2ee
-=3
-8ff
-8b
-8dd
-8b
-=4
-2a}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M2/4	*
+=1	=1
+{8g#L	W_polu
+8aJ	.
+8ccL	wierzbi-
+8ddJ	.
+=2	=2
+2ee	-na,
+=3	=3
+8ffL	w_środku
+8b	.
+8dd	topo-
+8bJ	.
+=4	=4
+2a}	-la,
 !!LO:LB:g=esac
-=5
-{8cc#
-8ee
-8ee
-8dd
-=6
-8b
-8a
-8b
-8b
-=7
-8cc#
-8ee
-8ee
-8dd
-=8
-8b
-8a
-8b
-8g#
-=9
-8a
-8b
-8dd
-16cc
-16b
-=10
-2a}
-==
-*-
+=5	=5
+{8ciLc#	ozeńze
+8ee	.
+8ee	sie
+8ddJ	.
+=6	=6
+8bL	mój
+8a\	Jasieńku
+8b	.
+8bJ	.
+=7	=7
+8cc#iL	kie
+8ee	ci
+8ee	niewo-
+8ddJ	.
+=8	=8
+8bL	-la
+8a\	niewola
+8b	.
+8g#\J	.
+=9	=9
+8a\L	kie
+8bJ	ci
+8ddL	niewo-
+16cc	.
+16bJ	.
+=10	=10
+2a}	-la.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!W polu wierzbina,
+!!w środku topola,
+!!ozeńze sie mój Jasieńku
+!!kie ci niewola niewola
+!!kie ci niewola.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Single Boy
+!!!RDF**kern: i = editorial accidental
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=136 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 120} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 120}
 !!!page: 120
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

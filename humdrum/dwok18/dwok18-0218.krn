@@ -3,65 +3,90 @@
 !!!source: DWOK18
 !!!id: 18218
 !!!signature: 1821800000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{8dd
-4dd
-8b
-8cc
-8a
-=2
-8g
-8g
-8a
-8cc
-4b
-=3
-8dd
-4dd
-8ee
-8cc
-8a
-=4
-8g
-8g
-8a
-8f#
-4g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+=1	=1
+!LO:TX:a:t=Weselna, do tańca.	!
+{8dd	Oj
+4dd	le-
+8b	-cie,
+8cc	le-
+8a	-cie
+=2	=2
+8g	słońce
+8g	.
+8aL	go-
+8cc/J	-rą-
+4b/	-ce.
+=3	=3
+8dd	pasła
+4dd/	.
+8ee/	dziewcyna
+8cc/	.
+8a	.
+=4	=4
+8g	wołki
+8g	.
+8a\	na
+8f#\	łące.
+4g}\	.
 !!LO:LB:g=esac
-=5
-{8a
-4a
-8cc
-8dd
-8g
-=6
-8a
-4a
-8cc
-8b
-8g
-=7
-8dd
-4dd
-8ee
-8cc
-8a
-=8
-8g
-8g
-8a
-8f#
-4g}
-==
-*-
+=5	=5
+{8a	Przyle-
+4a	.
+8cc	-ciał
+8dd	do
+8g	nij
+=6	=6
+8a	pan
+(4a	.
+8cc)	mło-
+8b	.
+8g\	-dy,
+=7	=7
+8dd	zajmij
+4dd	.
+8ee	dziewcy-
+8cc	.
+8a	-no
+=8	=8
+8g	wołki
+8g	.
+8a	do
+8f#	wody.
+4g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj lecie, lecie
+!!słońce gorące,
+!!pasła dziewcyna
+!!wołki na łące.
+!!@VERSE:
+!!2. Przyleciał do nij
+!!konno pan-młody:
+!!zajmij dziewcyno
+!!wołki do wody.
+!!@VERSE:
+!!3. Bo się orosę,
+!!waćpana prosę,
+!!zajmij-ze wasan
+!!byśki do wody.
+!!@VERSE:
+!!4. Przyjechał stary
+!!na biáły śkapie,
+!!chustka w kieseni,
+!!z nosa mu kapie.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Weselna, do tańca
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=148 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 132} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 132}
 !!!page: 132
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

@@ -3,50 +3,89 @@
 !!!source: DWOK18
 !!!id: 18232a
 !!!signature: 18232a0000
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8g
-4.cc
-=2
-8b
-8cc
-8dd
-8cc
-=3
-8g
-4.cc
-=4
-8b
-8cc
-8dd
-8cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+{8g	I-
+4.cc	-dzie
+=2	=2
+8b	woda
+8cc	.
+8dd	idzie
+8cc	.
+=3	=3
+8g	wedle
+4.cc	.
+=4	=4
+8b	mego
+8cc	.
+8dd	domu
+8cc}	.
 !!LO:LB:g=esac
-=5
-{8dd
-8ee
-8ff
-8ee
-=6
-8dd
-8cc
-4ee
-=7
-8dd
-8cc
-8b
-8a
-=8
-8a
-4.g}
-==
-*-
-!!!ONB: zakodować od G?
+=5	=5
+{8dd	którego
+8ee	.
+8ff	.
+8ee	ja
+=6	=6
+8ddL	kocham
+8ccJ	.
+4ee	.
+=7	=7
+8dd	nie
+8ccM	powiem
+8b	.
+8a	ni-
+=8	=8
+8a	-komu.
+4.g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Idzie woda, idzie,
+!!wedle mego domu —
+!!którego ja kocham
+!!nie powiem nikomu.
+!!@VERSE:
+!!2. Idzie desc, idzie desc,
+!!drobno pokrapuje —
+!!mój synecek idzie,
+!!rącki załamuje.
+!!@VERSE:
+!!3. Jedzie Jaś mój, jedzie,
+!!co go ja poznałach;
+!!wywija chustecką
+!!co ja mu ją dałach.
+!!@VERSE:
+!!4. Jedzie Jaś mój, jedzie,
+!!jużci jest na moście;
+!!wiezie mi korali
+!!nitecek dwanaście.
+!!@VERSE:
+!!5. Jedzie Jaś mój, jedzie,
+!!jużci jest na piaskach;
+!!nie wiezie podusek,
+!!będzie spał na trzaskach.
+!!@VERSE:
+!!6. Jasiu bałamucie,
+!!nie chodź mi po rucie,
+!!ostre podkówki mas,
+!!rutę mi pościnas.
+!!@VERSE:
+!!7. Ja rutki nie sieję,
+!!sama mi się rodzi,
+!!— do ciebie nie chodzę
+!!bo mi się nie godzi.
+!!@@END: VERSES
+!!!role-singer: Mistress
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=154 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 138} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 138}
 !!!page: 138
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

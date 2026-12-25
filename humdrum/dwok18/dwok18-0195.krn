@@ -3,73 +3,88 @@
 !!!source: DWOK18
 !!!id: 18195
 !!!signature: 1819500000
-**kern
-*clefG2
-*k[]
-*a:
-*M2/4
-=1
-{8e
-8a
-8a
-8b
-=2
-4a
-4g#
-=3
-8e
-8a
-8a
-8b
-=4
-4a
-8g#
-8e}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M2/4	*
+=1	=1
+{8e	A
+8a\	siadajze
+8a\	.
+8b	.
+=2	=2
+4a\	na
+4g#\	wóz
+=3	=3
+8e	warkocki
+8a\	.
+8a\	.
+8b	se
+=4	=4
+4a\	za-
+8g#L	-łóz,
+8e}J	.
 !!LO:LB:g=esac
-=5
-{8a
-8b
-8cc
-8dd
-=6
-4ee
-8dd
-8b
-=7
-2a}
+=5	=5
+{8a\	bo
+8b	ja
+8cc	po
+8dd	cie
+=6	=6
+4ee	przyje-
+8ddL	.
+8bJ	.
+=7	=7
+2a}	-chał
 !!LO:LB:g=esac
-=8
-{8ee
-8ee
-8ee
-8ee
-=9
-4dd
-4b
-=10
-8a
-8cc
-8b
-8a
-=11
-4g#
-4g#}
+=8	=8
+{8ee	cy
+8ee	cie
+8ee	główka
+8ee	.
+=9	=9
+4dd	bo-
+4b	-li,
+=10	=10
+8a\	cy
+8cc	ci
+8b	nie
+8a\	po
+=11	=11
+4g#	wo-
+4g#\}	-li,
 !!LO:LB:g=esac
-=12
-{8a
-8b
-8cc
-8dd
-=13
-4ee
-8dd
-8b
-=14
-2a}
-==
-*-
+=12	=12
+{8a\	cy
+8b	ci
+8cc	ojca
+8dd	.
+=13	=13
+4ee	matki
+8ddL	.
+8bJ	.
+=14	=14
+2a}	zal.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A siadajze na wóz warkocki se załóz,
+!!bo ja po cie przyjechał
+!!cy cie główka boli, cy ci nie po woli,
+!!cy ci ojca matki zal.
+!!@VERSE:
+!!2. Nie zalci mi ojca — nie zalci mi matki
+!!ani zadnéj rodziny,
+!!ino mi wianka zal, — ino mi wianka zal
+!!bo był piękny zielony.
+!!@@END: VERSES
+!!!role-singer: Groom, Bride
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=137 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 121} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 121}
 !!!page: 121
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

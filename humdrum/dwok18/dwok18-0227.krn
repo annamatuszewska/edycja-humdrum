@@ -3,66 +3,113 @@
 !!!source: DWOK18
 !!!id: 18227
 !!!signature: 1822700000
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8ee
-8gg
-8ff
-8ee
-=2
-8dd
-4.cc
-=3
-8ee
-8ff
-8.ee
-16dd
-=4
-8b
-4.g}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+{8ee	U-
+8gg	-wią-
+8ff	-zał
+8ee	ko-
+=2	=2
+8dd	-ni-
+4.cc	-sia
+=3	=3
+8ee	w_lesie
+8ff	.
+8.ee	u
+16dd	ja-
+=4	=4
+8b	-wo-
+4.g}	-ra,
 !!LO:LB:g=esac
-=5
-{8.cc
-16dd
-8ee
-8ff
-=6
-8gg
-4.gg
-=7
-8ee
-8gg
-8.dd
-16b
-=8
-8cc
-4.cc}
+=5	=5
+{8.cc	po-
+16dd	-sed
+8ee	sie
+8ff	za-
+=6	=6
+8gg	-licać
+4.gg	.
+=7	=7
+8ee	Ha-
+8gg	-nu-
+8.dd	-si
+16b	do
+=8	=8
+8cc	dwora.
+4.cc}	.
 !!LO:LB:g=esac
-=9
-{8.ee
-16dd
-8ee
-8ff
-=10
-8gg
-4.gg
-=11
-16ee
-16ff
-8gg
-8.dd
-16b
-=12
-8cc
-4.cc}
-==
-*-
+=9	=9
+{8ffq	.
+8.ee/L	po-
+16dd/J	-sed
+8ee	sie
+8ff	za-
+=10	=10
+8gg	-licać
+4.gg	.
+=11	=11
+16eeL/	Ha-
+16ff/	.
+8gg/J	-nu-
+8.dd	-si
+16b	do
+=12	=12
+8cc	dwora.
+4.cc}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Uwiązał konisia
+!!w lesie u jawora;
+!!posed się zalicać
+!!Hanusi do dwora.
+!!@VERSE:
+!!(2. v. Uwiązał koniká
+!!w lesie u chojaka,
+!!posed sie zalicać
+!!do swojego swaka).
+!!@VERSE:
+!!3. Hanuś, moja Hanus(ia),
+!!juześ nie Hanusia,
+!!boś mi nie podała
+!!rącki na konisia.
+!!@VERSE:
+!!4. Jak ci ja pojadę
+!!nie widać mnie będzie,
+!!ta moja Hanusia
+!!wyglądać mnie będzie.
+!!@VERSE:
+!!5. Ty moja Hanusiu,
+!!ostańze tu z Bogiem,
+!!jéno mi nie bijcie
+!!Hanusi batogiem.
+!!@VERSE:
+!!6. A bijcie ją, bijcie,
+!!a bijcie ją pasem,
+!!będe ja tu bywał
+!!za niedługim casem.
+!!@VERSE:
+!!7. Jaworek się pali,
+!!popiołek się tocy;
+!!spodobały mi się
+!!u Hanusi ocy.
+!!@VERSE:
+!!8. Piękny jaworecek,
+!!piękna i sośnina, —
+!!że się w tobie kocham,
+!!ocu twych przycyna.
+!!@@END: VERSES
+!!!role-singer: Narrator, Lover
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=151 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 135} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 135}
 !!!page: 135
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

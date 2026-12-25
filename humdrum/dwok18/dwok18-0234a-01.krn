@@ -3,84 +3,107 @@
 !!!source: DWOK18
 !!!id: 18234a
 !!!signature: 18234a0001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{8b
-8cc
-4dd
-4b
-=2
-8dd
-8dd
-8ee
-8dd
-8cc
-8b
-=3
-8a
-8a
-4cc
-4a
-=4
-8.dd
-16dd
-2b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+=1	=1
+{8b	1._Kie-
+8cc	-dy
+4dd	ja
+4b	stał
+=2	=2
+8dd	u
+8dd	swo-
+8ee	-ji
+8dd	ko-
+8cc	-chanki
+8b	.
+=3	=3
+8a\	miesiąc
+8a\	.
+4cc	świecił
+4a\	.
+=4	=4
+8.dd	wy-
+16dd	-so-
+2b}	-ko.
 !!LO:LB:g=esac
-=5
-{8a
-8a
-4cc
-4d
-=6
-8g
-8g
-8g
-8b
-16dd
-16b
-8g
-=7
-8a
-8a
-4cc
-4a
-=8
-8dd
-8dd
-2b}
+=5	=5
+{8a\	O-
+8a\	-na
+4cc	za
+4d	mną
+=6	=6
+8g	oknem
+8g	.
+8g	wyglą-
+8b	.
+16dLd	-da-
+16bJ	.
+8g	-ła,
+=7	=7
+8a	cy
+8a	ja
+4cc	u-
+4a\	-sedł
+=8	=8
+8dd	da-
+8dd	-le-
+2b}	-ko.
 !!LO:LB:g=esac
-=9
-{8cc
-8b
-4cc
-4d
-=10
-8g
-8g
-8g
-8b
-16dd
-16b
-8g
-=11
-8a
-8a
-4cc
-16a
-16cc
-8b
-=12
-8dd
-8dd
-2b}
-==
-*-
+=9	=9
+{8cL/c	O-
+8b/J	-na
+4cc	za
+4d	mną
+=10	=10
+8g	oknem
+8g	.
+8g	wyglą-
+8b	.
+16ddL	-da-
+16bJ	.
+8g	-ła,
+=11	=11
+8a	cy
+8a	ja
+4cc	u-
+16aL	-sedł
+16cc/	.
+8b/J	.
+=12	=12
+8dd	da-
+8dd	-le-
+2b}	-ko.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Kiedy ja stał u swoji kochanki
+!!miesiąc świecił wysoko.
+!!Ona za mną oknem wyglądała,
+!!cy ja usedł daleko.
+!!@VERSE:
+!!2. Cy ty ocka zawiązane miała,
+!!cy mnie poznać nie mozes?
+!!Dyć ja tobie scérze deklaruje,
+!!twoje sérce do siebie przytulę,
+!!ze ty moją być mozes.
+!!@VERSE:
+!!3. Jak pojedzies Jasinecku przez wieś,
+!!wstąp do mnie, pociesenie.
+!!Bom cię Jasiu wiernie pokochała,
+!!za co ja cię Jasiu rozgniéwała,
+!!cego ja docekała?
+!!@@END: VERSES
+!!!role-singer: Enamoured, Mistress
+!!!role-listener: Enamoured, Mistress
+!!!singer-sex: Male, Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=155 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 139} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 139}
 !!!page: 139
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

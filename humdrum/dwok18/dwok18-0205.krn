@@ -9,23 +9,23 @@
 *a:
 *M3/8
 =1
-{8a
-8a
+{8a\
+8a\
 8b
 =2
 8a
 4g#
 =3
-16a
+16a\
 16cc
 8b
-8a
+8a\
 =4
 8a
 4g#}
 !!LO:LB:g=esac
 =5
-{16a
+{16\a
 16b
 8cc
 8b
@@ -33,7 +33,7 @@
 8cc
 4dd
 =7
-4.ee}
+4.ee;}
 !!LO:LB:g=esac
 =8
 {16cc
@@ -47,26 +47,67 @@
 16b
 16cc
 8b
-8a
+8a\
 =11
+8bq
 8a
 4g#}
 !!LO:LB:g=esac
 =12
-{16a
+{16\a
 16b
 8cc
 8dd
 =13
 8ee
-8.b
-16g#
+8.bL
+16g#\J
 =14
-4.a}
+4.a\};
 ==
 *-
+!!@@BEGIN: VERSES
+!!1. Dziękuję wam już
+!!moja pani matko,
+!!dziękuję wam na stokroć,
+!!i wam panie ojcze,
+!!i wam panie ojcze
+!!bo już idę precz od was.
+!!@VERSE:
+!!2. Widzę braciszka,
+!!widzę siostrzyczkę,
+!!widzę wszystkich przyjaciół,
+!!ale ja nie widzę
+!!swojej pani matki,
+!!gdzież mi się podzieli.
+!!@VERSE:
+!!3. Choćby mi grała
+!!wszelaka muzyka,
+!!moi mili trębacze,
+!!jak ja se przypomnę
+!!mojej matki słowa,
+!!samo serce zapłacze.
+!!@VERSE:
+!!4. Oj płacze, płacze,
+!!oj płacze, płacze,
+!!oj zawsze płakać będzie,
+!!a któż mnie też
+!!w moim frasunku,
+!!teraz doradzać będzie.
+!!@VERSE:
+!!5. A pójdę-ć ja pójdę,
+!!oj na ich grobek,
+!!gdzie ich pochowali,
+!!jak ja se przypomnę
+!!gdzie mój rodzic leży,
+!!zaleję się łzami.
+!!@@END: VERSES
+!!!role-singer: Bride
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=140 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 124} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 124}
 !!!page: 124
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

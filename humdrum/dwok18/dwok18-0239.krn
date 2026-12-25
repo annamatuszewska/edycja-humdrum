@@ -3,49 +3,91 @@
 !!!source: DWOK18
 !!!id: 18239
 !!!signature: 1823900000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{16a
-16cc
-8ee
-16ee
-16cc
-=2
-8a
-4a
-=3
-16b
-16dd
-8ee
-8gg
-=4
-8ee
-4dd}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+{16a\	Ty
+16cc	mo-
+8ee	-ja
+16eeL	dziew-
+16ccJ	.
+=2	=2
+8a\	-cy-
+4a\	-no,
+=3	=3
+8aq	.
+16b	zal
+16dd	mi
+8ee	cię
+8gg	nie
+=4	=4
+8ee	ma-
+4dd}	-ły,
 !!LO:LB:g=esac
-=5
-{8ff
-8dd
-8dd
-=6
-8g
-8g
-8g
-=7
-16a
-16a
-8cc
-8ee
-=8
-8cc
-4a}
-==
-*-
+=5	=5
+{8ff	cy
+8dd	mi
+8dd	cię
+=6	=6
+8g	Pan
+8g\	Bóg
+8g\	dał,
+=7	=7
+16a	cy
+16a	cię
+8cc	o-
+8ee	-bie-
+=8	=8
+8cc	-ca-
+4a}	-li.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Ty moja dziewcyno,
+!!zal mi cię nie mały,
+!!cy mi cię Pan Bóg dał,
+!!cy cię obiecali.
+!!@VERSE:
+!!2. Nawróć-ze się, nawróć,
+!!albo nie nawracaj,
+!!albo mi chustecki
+!!do jednéj powracaj.
+!!@VERSE:
+!!3. A wiela-ześ mi ich
+!!dziewcyno nadała?
+!!cości mi je sobie
+!!powracać kazała.
+!!@VERSE:
+!!4. Dała-ch ci jednę
+!!z pasami, z pasami,
+!!wysywałach ci ją
+!!z bratami, z bratami.
+!!@VERSE:
+!!5. Dałach ci drugą
+!!z kropkami, z kropkami,
+!!wysywałach ci ją
+!!z siostrami, z siostrami.
+!!@VERSE:
+!!6. Dała-ch ci trzecią
+!!z leliją, z leliją,
+!!a to ja cię prosę,
+!!daj mi ją, daj mi ją.
+!!@VERSE:
+!!7. Chustecki já nie dam,
+!!pod siodło podścielę,
+!!a z ciebie się dziewcho
+!!naśmieję, naśmieję.
+!!@@END: VERSES
+!!!role-singer: Mistress, Enamoured
+!!!role-listener: Mistress, Enamoured
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=157 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 141} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 141}
 !!!page: 141
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

@@ -3,74 +3,85 @@
 !!!source: DWOK18
 !!!id: 18234b
 !!!signature: 18234b0010
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{8g
-8b
-4dd
-4b
-=2
-8dd
-8ee
-8dd
-8cc
-8b
-8a
-=3
-16g
-16a
-8b
-4cc
-4d
-=4
-8f#
-8a
-4g}
-4r
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+=1	=1
+{8g\	Kiedym
+8b	.
+4dd	ja
+4b	sed
+=2	=2
+8dd	do
+8ee	swoji
+8dd	.
+8cc	Maryny
+8b/	.
+8a	.
+=3	=3
+16gL	świe-
+16aJ	.
+8b	-cił
+4cc	księżyc
+4d	.
+=4	=4
+8f#	wysoko.
+8a	.
+4g}	.
+4r	.
 !!LO:LB:g=esac
-=5
-{8g
-8b
-4g
-4g
-=6
-8a
-8b
-8a
-8g
-8f#
-8d
-=7
-8e
-8e
-8g
-8f#
-4d
-=8
-8g
-8f#
-2d}
+=5	=5
+{8g\	O-
+8b	-na
+4g	za
+4g	mną
+=6	=6
+8a\	oknem
+8b	.
+8a	wyglądała,
+8g	.
+8f#	.
+8d	.
+=7	=7
+8e\	cy
+8e\	ja
+8g\L	u-
+8f#\J	.
+4d\	-sed
+=8	=8
+8g	dale-
+8f#	.
+2d}	-ko,
 !!LO:LB:g=esac
-=9
-{16g
-16a
-8b
-8g
-8f#
-4d
-=10
-8f#
-8a
-4g}
-4r
-==
-*-
+=9	=9
+{16gL	cy
+16aJ	.
+8b	ja
+8gL	u-
+8f#J	.
+4d	-sed
+=10	=10
+8f#	da-
+8a	-le-
+4g}	-ko.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Kiedym ja sed do swoji Maryny
+!!świecił księżyc wysoko.
+!!Ona za mną oknem wyglądała,
+!!cy ja used daleko,
+!!cy ja used daleko.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=155 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 139} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 139}
 !!!page: 139
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

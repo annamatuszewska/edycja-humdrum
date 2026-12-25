@@ -3,62 +3,103 @@
 !!!source: DWOK18
 !!!id: 18223a
 !!!signature: 18223a0000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{8a
-8cc
-8ee
-8ee
-8dd
-8dd
-=2
-16dd
-16ee
-8dd
-8cc
-8ee
-8gg
-8dd}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+=1	=1
+{8a\	Matko
+8cc	.
+8ee	o-
+8ee	-ze-
+8dd	-nie
+8dd	się.
+=2	=2
+16ddL/	Sy-
+16ee/	.
+8dd/J	-nu
+8cc/L	nie
+8ee/J	naglej
+8gg/L	.
+8dd}/J	się.
 !!LO:LB:g=esac
-=3
-{8a
-8cc
-16ee
-16cc
-8ee
-8dd
-8dd
-=4
-8dd
-8dd
-8cc
-8f#
-8g
-8d}
+=3	=3
+{8a\	Sy-
+8cc	-nu
+16eeL/	u-
+16cc/	.
+8ee/J	-bo-
+8dd	-ga
+8dd	jest.
+=4	=4
+8dd	Matko,
+8dd	.
+8cc	bo
+8f#\	ładna
+8g\	.
+8d}\	jest.
 !!LO:LB:g=esac
-=5
-{8d
-8f#
-8a
-8a
-8b
-8g
-=6
-8d
-8f#
-16a
-16f#
-8a
-8g
-8d}
-==
-*-
+=5	=5
+{8dL	.
+8f#J	.
+8a\L	.
+8a\J	.
+8b/L	.
+8gJ	.
+=6	=6
+8dL	.
+8f#J	.
+16aL	.
+16f#	.
+8aJ	.
+8g\L	.
+8d}\J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Matko ozenie się.
+!!Synu nie naglej się.
+!!Synu uboga jest.
+!!Matko, bo ładna jest.
+!!@VERSE:
+!!2. Jechał-by ja do nij,
+!!konicek mi stroni,
+!!ojciec, matka woła:
+!!ki-ści kaduk po nij?
+!!@VERSE:
+!!3. A jadem ja, jadem (jadę)
+!!na koniku gniadem,
+!!cekaj mnie, dziewcyno
+!!pod zielonym sadem.
+!!@VERSE:
+!!4. Wsyćkiego dosyć mám,
+!!nic mi nie brakuje,
+!!tylko mi dziewcyna
+!!moje serce psuje.
+!!@VERSE:
+!!5. Wsyćkiego dosyć mám,
+!!dobrze płuzek orze,
+!!wsyćko mi sie dzieje
+!!dobrze z woli Bożéj.
+!!@VERSE:
+!!6. Mám parę koników,
+!!mám i ćtyry wołki,
+!!grochu, bobu, owsa
+!!pełne trzy stodółki.
+!!@VERSE:
+!!7. Co weźnamy do rąk,
+!!wsyćko ogniem pali,
+!!i pán i ksiądz i zyd,
+!!i kázdy nas chwali.
+!!@@END: VERSES
+!!!role-singer: Son, Mother
+!!!role-listener: Son, Mother
+!!!singer-sex: Male, Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=149 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 133} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 133}
 !!!page: 133
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

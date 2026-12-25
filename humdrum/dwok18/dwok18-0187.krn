@@ -3,62 +3,71 @@
 !!!source: DWOK18
 !!!id: 18187
 !!!signature: 1818700000
-**kern
-*clefG2
-*k[]
-*C:
-*M3/8
-=1
-{16cc
-16dd
-8ee
-8ee
-=2
-4ff
-8dd
-=3
-8ee
-4g}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M3/8	*
+=1	=1
+{16cc	Przypatrzcie
+16dd	.
+8ee	.
+8ee	sie
+=2	=2
+4ff	wsyścy
+8dd	.
+=3	=3
+8ee	ludzie,
+4g}	.
 !!LO:LB:g=esac
-=4
-{16b
-16dd
-8dd
-8b
-=5
-4cc
-8dd
-=6
-8b
-4g}
+=4	=4
+{16b	cy
+16dd	Mary-
+8dd	.
+8b	-si
+=5	=5
+4cc	pięknie
+8dd	.
+=6	=6
+8b	będzie,
+4g}	.
 !!LO:LB:g=esac
-=7
-{16cc
-16ee
-8ee
-8ee
-=8
-4ff
-8gg
-=9
-8ee
-4g}
+=7	=7
+{16cc	cy
+16ee	w_wianecku,
+8ee	.
+8ee	.
+=8	=8
+4ff/	cy
+8gg/	w_cy-
+=9	=9
+8ee	-pe-
+4g}	-cku,
 !!LO:LB:g=esac
-=10
-{16b
-16dd
-8dd
-8b
-=11
-4cc
-8dd
-=12
-8b
-4g}
-==
-*-
+=10	=10
+{16b	cy
+16dd	z_Jasińkiem
+8dd	.
+8b	.
+=11	=11
+4cc	na
+8dd	łó-
+=12	=12
+8b	-ze-
+4g}	-cku.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Przypatrzcie sie wsyścy ludzie,
+!!cy Marysi pięknie będzie,
+!!cy w wianecku, cy w cypecku,
+!!cy z Jasińkiem na łózecku.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=135 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 119} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 119}
 !!!page: 119
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

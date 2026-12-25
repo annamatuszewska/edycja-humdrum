@@ -3,58 +3,69 @@
 !!!source: DWOK18
 !!!id: 18233
 !!!signature: 1823300000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{8g
-8b
-4.dd
-8b
-=2
-8cc
-8ee
-8gg
-8ee
-8dd
-8b
-=3
-8ee
-8ee
-8gg
-8ee
-8dd
-8b}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#]	*	*
+*G:	*	*
+*M3/4	*	*
+=1	=1	=1
+{8g	Kiedy	A
+8b	.	wyźryj-
+4.dd	ja	.
+8b	był	-ze
+=2	=2	=2
+8cc	u	moje
+8ee	swo-	.
+8gg	-ji	lu-
+8ee	malu-	-be
+8dd	.	serce,
+8b	-śkij,	.
+=3	=3	=3
+8ee/L	u	moje
+8ee/J	swo-	.
+8gg	-ji	lu-
+8ee	malu-	-be
+8dd	.	serce
+8b}	-śkij,	.
 !!LO:LB:g=esac
-=4
-{8a
-8a
-4cc
-4d
-=5
-8g
-8b
-8dd
-8dd
-8b
-8g
-=6
-16a
-16f#
-8a
-4cc
-4d
-=7
-8g
-8b
-4g}
-4r
-==
-*-
+=4	=4	=4
+{8a\	świe-	cy
+8a\	-cił	już
+4cc	miesiąc	u-
+4d	.	-sed
+=5	=5	=5
+8g	wy-	da-
+8b	-soko,	-leko,
+8ddL/	wysoko.	daleko.
+8dd/	.	.
+8b/	.	.
+8gJ	.	.
+=6	=6	=6
+16aL	świe-	cy
+16f#	.	.
+8aJ	-cił	już
+4cc	miesiąc	u-
+4d	.	-sed
+=7	=7	=7
+8g	wy-	da-
+8b	-soko,	-leko.
+4g}\	.	.
+4r	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Kiedy ja był u swoji maluśkij,
+!!świecił miesiąc wysoko, wysoko.
+!!@VERSE:
+!!2. A wyźryjze moje lube serce,
+!!cy już used daleko, daleko.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=154 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 138} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 138}
 !!!page: 138
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

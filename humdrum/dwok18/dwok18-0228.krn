@@ -3,52 +3,92 @@
 !!!source: DWOK18
 !!!id: 18228
 !!!signature: 1822800000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16b
-16b
-8.ee
-16dd
-=2
-16cc#
-16dd
-8.ee
-16dd
-=3
-16cc#
-16dd
-8a
-8b
-=4
-4g}
-8r
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16b	Siedzi
+16b	.
+8.ee	panna
+16dd	.
+=2	=2
+16cc#	w_o-
+16dd	-kie-
+8.ee	-necku
+16dd	.
+=3	=3
+16cc#	jak
+16dd	ró-
+8a\	-żo-
+8ccq	.
+8b	-wy
+=4	=4
+4g}	kwiat,
+8r	.
 !!LO:LB:g=esac
-=5
-{16dd
-16ff#
-8.gg
-16ff#
-=6
-16dd
-16b
-8.ee
-16dd
-=7
-16cc#
-16dd
-8a
-8cc
-=8
-4b}
-8r
-==
-*-
+=5	=5
+{16dd	za-
+16ff#	-płaka-
+8.gg	.
+16ff#	-ła
+=6	=6
+16dd	car-
+16b	-ne
+8.ee	o-
+16dd	-cki
+=7	=7
+16cc#	zmienił
+16dd	.
+8a\	jéj
+8cc	się
+=8	=8
+4b}	świat.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Siedzi panna w okienecku
+!!jak różowy kwiat,
+!!zapłakała carne ocki
+!!zmienił jéj się świat.
+!!@VERSE:
+!!2. A cegóż ty panno płaces,
+!!cy ty mnie nie chces?
+!!wojewoda cię nie weźmie,
+!!tylko mą będzies.
+!!@VERSE:
+!!3. — Ja bo za cię téz nie pójdę
+!!bo ty w karty gras.
+!!A ja ciebie téz nie weznę
+!!brudne nogi mas.
+!!@VERSE:
+!!4. A ja pójdę do dunaju
+!!umyję nogi,
+!!a ty przegrał sto cerwonych
+!!będzies ubogi.
+!!@VERSE:
+!!5. Choć ja przegrał sto cerwonych
+!!jesce nie wiele,
+!!a tyś głowy nie cesała
+!!ctéry niedziele.
+!!@VERSE:
+!!6. Kaduk tobie do méj głowy,
+!!sukaj sobie wdowy;
+!!a u wdowy chleb gotowy,
+!!nie każdemu zdrowy.
+!!@VERSE:
+!!7. Podoba się koniom obrok,
+!!a wołowi trawa;
+!!podoba się wdowiec wdowie,
+!!młodzieńcowi panna.
+!!@@END: VERSES
+!!!role-singer: Narrator, Many characters
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=152 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 136} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 136}
 !!!page: 136
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

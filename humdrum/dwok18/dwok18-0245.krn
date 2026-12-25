@@ -3,63 +3,100 @@
 !!!source: DWOK18
 !!!id: 18245
 !!!signature: 1824500000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/4
-=1
-{8ee
-8ff
-8ee
-8b
-8cc
-8dd
-=2
-8ee
-8ff
-8ee
-8b
-8cc
-8dd
-=3
-4ee
-4dd#
-4ee
-=4
-8cc
-8a
-4.ee
-8cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/4	*
+=1	=1
+{8ee	O
+8ff	Bo-
+8ee	-ze
+8b	mój
+8cc	Bo-
+8dd	-ze,
+=2	=2
+8ee	o
+8ff	Bo-
+8ee	-ze
+8b	mój
+8cc	Bo-
+8dd	-ze
+=3	=3
+4ee	o_Pa-
+4dd#i	-nie
+4ee	mój,
+=4	=4
+8cc	Pa-
+8a\	.
+(4.ee	-nie!
+8cc)}	.
 !!LO:LB:g=esac
-=5
-{8b
-8cc
-8b
-8g#
-8a
-8cc
-=6
-8b
-8cc
-8b
-8g#
-8a
-8cc
-=7
-8dd
-8dd
-4b
-4ee
-=8
-8b
-8cc
-4a}
-4r
-==
-*-
+=5	=5
+{8b	bądźze
+8cc	.
+8b	mi
+8g#	na-
+8a	-gro-
+8cc	-dą
+=6	=6
+8b	bądźze
+8cc	.
+8b	mi
+8g#	na-
+8a	-gro-
+8cc	-dą
+=7	=7
+8dd	za
+8dd	mo-
+4b	-je
+4ee	ko-
+=8	=8
+8b	.
+8cc	-cha-
+4a}	-nie.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. O Boze mój Boze,
+!!o Panie mój, Panie!
+!!bądźze mi nagrodą
+!!za moje kochanie.
+!!@VERSE:
+!!2. Kochałe-ch cię dziewcho
+!!nakochałe-ch cię sie,
+!!a tyś selma była,
+!!nazwodziłaś mnie sie.
+!!@VERSE:
+!!3. Pocoześ mnie Jasiu
+!!do sadecka zawiód,
+!!kiej tam niéma wiśni
+!!ani zadnych jagód.
+!!@VERSE:
+!!4. Jak'em ciebie zawiód,
+!!tak cie wyprowadzę;
+!!nie bój-ze sie dzieŭcho,
+!!ja ciebie nie zdradzę.
+!!@VERSE:
+!!5. Jakbym ja cie zdradził
+!!w rucianym wianecku,
+!!mnieby Bóg samego
+!!w mojim osiéwecku.
+!!@VERSE:
+!!6. Prowadź-ze mnie, prowadź
+!!ale nie zdradliwie;
+!!bedzie Bogu miło
+!!i moji rodzinie.
+!!@@END: VERSES
+!!!RDF**kern: i = editorial accidental
+!!!role-singer: Mistress, Enamoured
+!!!role-listener: Mistress, Enamoured
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=159 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 143} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 143}
 !!!page: 143
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

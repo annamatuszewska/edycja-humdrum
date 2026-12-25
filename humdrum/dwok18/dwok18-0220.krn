@@ -3,57 +3,72 @@
 !!!source: DWOK18
 !!!id: 18220
 !!!signature: 1822000000
-**kern
-*clefG2
-*k[f#c#g#]
-*A:
-*M3/8
-=1
-{16cc#
-16ee
-8ee
-8ee
-=2
-16ee
-16ee
-8ff#
-8dd
-=3
-16b
-16dd
-8dd
-16dd
-16cc#
-=4
-16dd
-16dd
-8ee
-8cc#}
+**kern	**text
+*clefG2	*
+*k[f#c#g#]	*
+*A:	*
+*M3/8	*
+=1	=1
+{16cc#/L	A
+16ee/J	nasieję
+8ee/L	.
+8ee/J	.
+=2	=2
+16ee/L	ja
+16ee/J	.
+8ff#/L	rutki
+8dd/J	.
+=3	=3
+16b/L	da
+16dd/J	.
+8dd/L	na
+16dd/	pu-
+16cc#J/	.
+=4	=4
+16dd/L	-stym
+16dd/J	ogrodzie,
+8ee/L	.
+8cc#/J}	.
 !!LO:LB:g=esac
-=5
-{8a
-8cc#
-16cc#
-16cc#
-=6
-8cc#
-8ee
-16dd
-16cc#
-=7
-8b
-8dd
-16b
-16a
-=8
-16g#
-16e
-8g#
-8a}
-==
-*-
+=5	=5
+{8a\	oj
+8cc#	nawiję
+16cc#	.
+16cc#	.
+=6	=6
+8cc#	ja
+8ee	wianków,
+16ddL	.
+16cc#J	.
+=7	=7
+8b	da
+8dd	i
+16bL	puscę
+16a\J	.
+=8	=8
+16g#\	po
+16e\	wodzie.
+8g#\	.
+8a}\	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A nasieję ja rutki
+!!da na pustym ogrodzie,
+!!oj nawiję ja wianków,
+!!da i puscę po wodzie.
+!!@VERSE:
+!!2. Oj jeden ku Krakowu,
+!!da drugi ku Słomnikom,
+!!oj narobię ja zalu
+!!da swoim zalotnikom.
+!!@@END: VERSES
+!!!role-singer: Young Girl
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=148 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 132} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 132}
 !!!page: 132
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

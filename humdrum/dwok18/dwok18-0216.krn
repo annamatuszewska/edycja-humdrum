@@ -3,52 +3,67 @@
 !!!source: DWOK18
 !!!id: 18216
 !!!signature: 1821600000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16b
-8dd
-8dd
-=2
-16dd
-16b
-8g
-8g
-=3
-16g
-16b
-8dd
-8b
-=4
-8cc
-4a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	1._Przyjecha-
+16b	.
+8dd	.
+8dd	-ło,
+=2	=2
+16dd	przyjecha-
+16b	.
+8g\	.
+8g\	-ło
+=3	=3
+16g\	seściu
+16b	.
+8dd	panów
+8b	.
+=4	=4
+8bq	.
+8cc	z_wojny,
+4a}	.
 !!LO:LB:g=esac
-=5
-{16f#
-16a
-8cc
-8cc
-=6
-16cc
-16cc
-8a
-8g
-=7
-16f#
-16a
-8dd
-8f#
-=8
-8a
-4g}
-==
-*-
+=5	=5
+{16f#	pyta-
+16a	.
+8cc	-li
+8cc	sie,
+=6	=6
+16cc	py-
+16cc	-ta-
+8a	-li
+8g	sie
+=7	=7
+16f#	o
+16a	nocleg
+8dd	.
+8f#	spo-
+=8	=8
+8a	-kojny.
+4g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Przyjechało, przyjechało
+!!seściu panów z wojny,
+!!pytali sie, pytali sie
+!!o nocleg spokojny.
+!!@VERSE:
+!!2. I naleźli, i naleźli
+!!— gospodę spokojną,
+!!pytali się, pytali się
+!!— o dziewcynę strojną.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=147 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 131} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 131}
 !!!page: 131
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

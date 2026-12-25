@@ -3,48 +3,68 @@
 !!!source: DWOK18
 !!!id: 18243
 !!!signature: 1824300000
-**kern
-*clefG2
-*k[]
-*C:
-*M3/8
-=1
-{16dd
-16ee
-8ff
-8dd
-=2
-4ee
-8cc
-=3
-16ee
-16dd
-8.a
-16g
-=4
-4a
-8cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M3/8	*
+=1	=1
+{16dd	Zie-
+16ee	-lo-
+8ff	-nom
+8dd	na-
+=2	=2
+4ee/	-sia-
+8cc/	-ła
+=3	=3
+16ee	a
+16dd	mo-
+8.a	-dro
+16g	mi
+=4	=4
+4a\	weszło,
+8cc}	.
 !!LO:LB:g=esac
-=5
-{16dd
-16ee
-8ff
-8dd
-=6
-8ee
-4cc
-=7
-16ee
-16dd
-8.a
-16g
-=8
-8a
-4cc}
-==
-*-
+=5	=5
+{16dd	żywo
+16ee	.
+8ff	Bogu
+8dd	.
+=6	=6
+8ee	nie
+4cc	wiem,
+=7	=7
+16ee	bez
+16dd	kogo
+8.a	.
+16g	mi
+=8	=8
+8a	teskno.
+4cc/}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Zielono'm nasiała,
+!!a modro mi weszło,
+!!żywo Bogu nie wiem,
+!!bez kogo mi teskno.
+!!@VERSE:
+!!2. A teskno mi, teskno
+!!bez Jasia mojego,
+!!zeby nie o ludzi
+!!biegłabym do niego.
+!!@VERSE:
+!!3. Zeby nie o ludzi,
+!!nie o rodzineckę,
+!!biegłabym do niego
+!!w kazdą godzineckę.
+!!@@END: VERSES
+!!!role-singer: Girl in love
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=158 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 142} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 142}
 !!!page: 142
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

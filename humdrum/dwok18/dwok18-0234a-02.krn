@@ -3,53 +3,77 @@
 !!!source: DWOK18
 !!!id: 18234a
 !!!signature: 18234a0002
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{8.b
-16cc
-4dd
-8b
-8g
-=2
-8b
-8cc
-8dd
-8ee
-8ff#
-8ee
-=3
-8.dd
-16cc#
-4dd
-8b
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+=1	=1
+!LO:TX:a:i:t=alias &colon;	!
+{8.bL	Kiedy
+16ccJ	.
+4dd	ja
+8b/L	stał
+8gJ	.
+=2	=2
+8bL	u
+8cc	swojéj
+8dd	.
+8ee	kochanki
+8ff#	.
+8eeJ	.
+=3	=3
+8.ddL	świecił
+16cc#J	.
+4dd	miesiąc
+8bL	.
+8g}\J	.
 !!LO:LB:g=esac
-=4
-{8b
-8cc
-8dd
-8ee
-8ff#
-8ee
-=5
-8.dd
-16cc#
-4dd
-8b
-8g
-=6
-8dd
-8dd
-2b}
-==
-*-
+=4	=4
+{8bL	u
+8cc	swojéj
+8dd	.
+8ee	kochanki
+8ff#	.
+8eeJ	.
+=5	=5
+8.ddL	świecił
+16cc#J	.
+4dd	miesiąc
+8bL	.
+8g\J	.
+=6	=6
+8dd	wy-
+8dd	-so-
+2b}	-ko.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Kiedy ja stał u swojéj kochanki
+!!miesiąc świecił wysoko.
+!!Ona za mną oknem wyglądała,
+!!cy ja usedł daleko.
+!!@VERSE:
+!!2. Cy ty ocka zawiązane miała,
+!!cy mnie poznać nie mozes?
+!!Dyć ja tobie scérze deklaruje,
+!!twoje sérce do siebie przytulę,
+!!ze ty moją być mozes.
+!!@VERSE:
+!!3. Jak pojedzies Jasinecku przez wieś,
+!!wstąp do mnie, pociesenie.
+!!Bom cię Jasiu wiernie pokochała,
+!!za co ja cię Jasiu rozgniéwała,
+!!cego ja docekała?
+!!@@END: VERSES
+!!!role-singer:
+!!!role-listener:
+!!!singer-sex:
 !!!ONB: Inna wersja metryczno-rytmiczna
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=155 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 139} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 139}
 !!!page: 139
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

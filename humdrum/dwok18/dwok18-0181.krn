@@ -3,56 +3,69 @@
 !!!source: DWOK18
 !!!id: 18181
 !!!signature: 1818100000
-**kern
-*clefG2
-*k[f#]
-*e:
-*M3/4
-=1
-{8g
-4b
-8g
-8f#
-8d#
-=2
-8f#
-8a
-2e
-=3
-8g
-4b
-8g
-8f#
-8d#
-=4
-8f#
-8a
-2e}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#]	*	*
+*e:	*	*
+*M3/4	*	*
+=1	=1	=1
+!LO:TX:a:t=Waryant.	!	!
+{8g	Gorza-	.
+4b/	.	.
+8g	-ła	.
+8f#	lip-	.
+8d#	-ka	.
+=2	=2	=2
+8f#	i	.
+8a	ja-	.
+2e	-wór,	.
+=3	=3	=3
+8g	gdzieześ	.
+4b/	.	.
+8g	sie	.
+8f#	Ja-	.
+8d#	-siu	.
+=4	=4	=4
+8f#	zaba-	.
+8a	.	.
+2e}	-wił?	.
 !!LO:LB:g=esac
-=5
-{8g
-4b
-8b
-8b
-8g
-=6
-8cc
-8ee
-2b
-=7
-8g
-4b
-8g
-8f#
-8d#
-=8
-8f#
-8a
-2e}
-==
-*-
+=5	=5	=5
+{8g	Za-	A
+4b	-ba-	Ja-
+8b	-wiłem	-sińko-
+8b	.	.
+8g	sie	-wi
+=6	=6	=6
+8cc	u	by-
+8ee	Zo-	-ło
+2b	-sie,	zal,
+=7	=7	=7
+8g	pasła	wzioł
+4b	.	su-
+8g	koni-	-kie-
+8f#	.	-nec-
+8d#	-ki	-ki,
+=8	=8	=8
+8f#	na	przyo-
+8a	ro-	.
+2e}	-sie.	-dział.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Gorzała lipka i jawór,
+!!gdzieześ sie Jasiu zabawił?
+!!Zabawiłem sie u Zosie,
+!!pasła koniki na rosie.
+!!@VERSE:
+!!2. A Jasińkowi było zal,
+!!wzioł sukienecki,przyodział.
+!!@@END: VERSES
+!!!role-singer: Narrator, Boy
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=134 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 118} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 118}
 !!!page: 118
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

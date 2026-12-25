@@ -3,52 +3,72 @@
 !!!source: DWOK18
 !!!id: 18240
 !!!signature: 1824000000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16f#
-16a
-8cc
-8cc
-=2
-8b
-8dd
-8ee
-=3
-16cc
-16a
-8cc
-8b
-=4
-8g
-8e
-8d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16f#	Nie
+16a	dajze
+8cc	.
+8cc	mi
+=2	=2
+8b/	Bo-
+8dd/L	-ze
+8ee/J	.
+=3	=3
+16cc/L	da
+16aJ	te-
+8cc	-go
+8b	com
+=4	=4
+8g	kochała,
+8e	.
+8d}	.
 !!LO:LB:g=esac
-=5
-{16f#
-16a
-8cc
-8cc
-=6
-8b
-8g
-8e
-=7
-16f#
-16a
-8cc
-8b
-=8
-8g
-8e
-8d}
-==
-*-
+=5	=5
+{16f#	oj
+16a	bo
+8cc	ja
+8cc	się
+=6	=6
+8b	na
+8g\L	nim
+8e\J	.
+=7	=7
+16f#\	niescerości
+16a\	.
+8cc	.
+8b	.
+=8	=8
+8g	doznała.
+8e	.
+8d}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Nie dajze mi Boze
+!!da tego com kochała,
+!!oj bo ja się na nim
+!!niescerości doznała.
+!!@VERSE:
+!!2. Doznałam, doznałam,
+!!i jesce doznaję,
+!!skarz go Boże na honorze
+!!i niech mu nie łaję.
+!!@VERSE:
+!!3. Kiedy kochas, — kochaj raźnie,
+!!kiej nie kochas, — przestań błaźnie!
+!!nie zadawaj sercu rany,
+!!idź do diabła, mój kochany!
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=157 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 141} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 141}
 !!!page: 141
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

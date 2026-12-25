@@ -3,53 +3,70 @@
 !!!source: DWOK18
 !!!id: 18221
 !!!signature: 1822100000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16dd
-16ee
-8dd
-8cc#
-=2
-8dd
-8a
-8cc
-=3
-16cc
-16b
-4g
-=4
-16g
-16a
-8f#
-8d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16dd/L	Za-
+16ee/J	-le-
+8dd/L	-ca-
+8cc#/J	-li
+=2	=2
+8dd/	mi
+(>8aL	.
+8cc/J)	się
+=3	=3
+16ccL	a
+16bJ	.
+4g	ja
+=4	=4
+16g	nie
+16a	wiedziała,
+8f#	.
+8d}	.
 !!LO:LB:g=esac
-=5
-{16d
-16f#
-8g
-8f#
-=6
-8g
-8a
-8a
-=
-24b
-24cc
-24b
-4b
-=7
-16g
-16a
-8f#
-8d}
-==
-*-
+=5	=5
+{16d\	niescęśliwa
+16f#\	.
+8g\	.
+8f#\	.
+=6	=6
+8g\	matka,
+8a\L	.
+8a\J	.
+=7	=7
+*Xtuplet	*
+24b/L	co
+24cc/	.
+24b/J	.
+4b	mnie
+=8	=8
+16g	powiedziała.
+16a	.
+8f#	.
+8d}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Zalecali mi się
+!!a ja nie wiedziała,
+!!niescęśliwa matka,
+!!co mnie powiedziała.
+!!@VERSE:
+!!2. Zalecali mi się,
+!!nie po mojéj woli,
+!!smarkaci, wargaci,
+!!az mnie głowa boli.
+!!@@END: VERSES
+!!!role-singer: Girl
+!!!singer-sex: Female
+!!!RDF**kern: >= above
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=149 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 133} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 133}
 !!!page: 133
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24
