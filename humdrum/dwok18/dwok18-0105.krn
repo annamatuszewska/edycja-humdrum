@@ -3,50 +3,66 @@
 !!!source: DWOK18
 !!!id: 18105
 !!!signature: 1810500000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16b
-16cc
-8dd
-8dd
-=2
-16dd
-16ee
-8dd
-8dd
-=3
-8dd
-8dd
-8cc
-=4
-8b}
-4r
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Po obiedzie gdy druchny w taniec idą &colon;	!
+{16b	1._A
+16cc	wynidź-
+8dd/L	.
+8dd/J	-ze
+=2	=2
+16dd/L	pan-
+16ee/J	-no
+8dd/L	młoda
+8dd/J	.
+=3	=3
+8dd/	z
+8dd/L	zasto-
+8cc/J	.
+=4	=4
+8b}	-la,
+4r	.
 !!LO:LB:g=esac
-=5
-{16b
-16cc
-8dd
-8a
-=6
-16b
-16cc
-8dd
-8a
-=7
-8a
-4dd
-=8
-16b
-16g}
-4r
-==
-*-
+=5	=5
+{16b	podziękuj-
+16cc	.
+8dd	.
+8a\	-ze
+=6	=6
+16b	do-
+16cc	-brym
+8dd	ludziom
+8a\	.
+=7	=7
+8a\	z_we-
+4dd	-se-
+=8	=8
+16b/L	-la.
+16g}J	.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A wynidźze panno młoda z zastola,
+!!podziękujze dobrym ludziom z wesela.
+!!@VERSE:
+!!2. Nie będę ja dobrym ludziom — dziękować,
+!!nie chcieli mi na weselu — statkować.
+!!@VERSE:
+!!3. Ino jednéj starościnie — dziękuję,
+!!bo mi dała na wesele — krasulę (krowę).
+!!@@END: VERSES
+!!!role-singer: Bridesmaids, Bride
+!!!role-listener: Bride
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=108 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 92} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 92}
 !!!page: 92
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

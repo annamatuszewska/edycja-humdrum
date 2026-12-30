@@ -3,64 +3,85 @@
 !!!source: DWOK18
 !!!id: 18107
 !!!signature: 1810700000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8cc#
-8dd
-=2
-8ee
-4dd
-=3
-8cc
-4b
-=4
-8f#
-4g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Gdy wianek roztoczą, przystępując do czepin &colon;	!
+{8dd	1._Mo-
+8cc#	-je
+8dd	wstą-
+=2	=2
+8ee	-zecki
+4dd	.
+=3	=3
+8ccn	zwijaj-
+4b	.
+=4	=4
+8f#	-cie
+4g}	się
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8ee
-=6
-8ee
-4dd
-=7
-8cc
-4b
-=8
-8f#
-4g}
+=5	=5
+{8dd/L	mo-
+8dd/	-ja
+8ee/J	Ka-
+=6	=6
+8ee	-siu-
+4dd	-niu
+=7	=7
+8ccn	ocep-
+4b	.
+=8	=8
+8f#	-ze
+4g}	się.
 !!LO:LB:g=esac
-=9
-{8a
-8g
-8a
-=10
-8cc
-4cc
-=11
-8dd
-4cc}
+=9	=9
+{8a	Kołem
+8g	.
+8a	wia-
+=10	=10
+8cc	-necku
+4cc	.
+=11	=11
+8dd	kołem,
+4cc}	.
 !!LO:LB:g=esac
-=12
-{8cc
-8b
-8a
-=13
-8cc
-4b
-=14
-8f#
-4g}
-==
-*-
+=12	=12
+{8cc	nad
+8b	Kasi-
+8a\	.
+=13	=13
+8cc	-niném
+4b	.
+=14	=14
+8f#	cołem.
+4g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Moje wstązecki — zwijajcie się,
+!!moja Kasiuniu, — ocep-ze się.
+!!Kołem wianecku, kołem!
+!!nad Kasininem cołem.
+!!@VERSE:
+!!2. Moje wstązecki, — spać pod ławę,
+!!a mój cépecku, — wléź na głowę.
+!!Kołem cépecku, kołem!
+!!nad Kasininem cołem.
+!!@VERSE:
+!!3. Posła Kasińka ku ogródkowi,
+!!kopać dołecek swemu wiankowi.
+!!Kopie, kopie, upłakuje,
+!!dołecek się zasypuje.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Bride
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=109 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 93} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 93}
 !!!page: 93
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

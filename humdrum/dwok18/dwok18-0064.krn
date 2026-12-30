@@ -3,75 +3,86 @@
 !!!source: DWOK18
 !!!id: 18064
 !!!signature: 1806400000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8g
-4b
-=2
-4g
-8g
-=3
-16a
-16b
-8cc
-8b
-=4
-8dd
-4cc}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Przed karczmą&colon;	!
+{8g	O
+4b	hela
+=2	=2
+4g	ino
+8g	.
+=3	=3
+16a\	starości-
+16b	.
+8cc	.
+8b	-cu
+=4	=4
+8dd	panie,
+4cc}	.
 !!LO:LB:g=esac
-=5
-{8g
-4b
-=6
-4g
-8g
-=7
-16b
-16a
-8f#
-8a
-=8
-8a
-4g}
+=5	=5
+{8g	kędyz
+4b	.
+=6	=6
+4g	nasa
+8g	.
+=7	=7
+16b/	chorągiewka
+16a	.
+8f#	.
+8a	.
+=8	=8
+8a	stanie?
+4g}	.
 !!LO:LB:g=esac
-=9
-{8g
-4b
-=10
-4g
-8g
-=11
-16a
-16b
-8cc
-8b
-=12
-8dd
-4cc}
+=9	=9
+{8g	cy
+4b	w_Kra-
+=10	=10
+4g	-kowie
+8g	.
+=11	=11
+16a\	cy
+16b	na
+8cc	Białéj
+8b	.
+=12	=12
+8dd	Rusi?
+4cc}	.
 !!LO:LB:g=esac
-=13
-{8g
-4b
-=14
-4g
-8g
-=15
-16b
-16a
-8f#
-8a
-=16
-8a
-4g}
-==
-*-
+=13	=13
+{8g	W_tém
+4b	karc-
+=14	=14
+4g	-misku
+8g	.
+=15	=15
+16b/	stanowić
+16a	.
+8f#	.
+8a	się
+=16	=16
+8a	musi.
+4g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!O hela ino starościcu panie,
+!!kędyz nasa chorągiewka stanie?
+!!cy w Krakowie cy na Białéj Rusi?
+!!W tém karcmisku stanowić się musi.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Best Man
 !!!ONB: Przed karczmą
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=98 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 82} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 82}
 !!!page: 82
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

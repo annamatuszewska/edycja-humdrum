@@ -3,51 +3,80 @@
 !!!source: DWOK18
 !!!id: 18055
 !!!signature: 1805500000
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8g
-4cc
-8cc
-=2
-8ee
-8dd
-4dd
-=3
-8cc
-4ee
-8gg
-=4
-8gg
-8ff
-4ff}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+{8g	Da
+4cc	ja-
+8cc	-dą
+=2	=2
+8ee	pa-
+8dd	-no-
+4dd	-wie,
+=3	=3
+8cc	da
+4ee	ja
+8gg	woł-
+=4	=4
+8gg	-ki
+8ff	pa-
+4ff}	-sę,
 !!LO:LB:g=esac
-=5
-{8ee
-4gg
-16ff
-16ee
-=6
-8ee
-8dd
-4dd
-=7
-16dd
-16ee
-4ff
-16ee
-16dd
-=8
-8dd
-8cc
-4cc}
-==
-*-
+=5	=5
+{8ee	da
+4gg	przywie-
+16ffL	.
+16eeJ	.
+=6	=6
+8ffq	.
+8ee	-źli
+8dd	o-
+8eeq	.
+4dd	-ni
+=7	=7
+16ddL	go-
+16eeJ	.
+4ff	-rza-
+16eeL	-łe-
+16ddJ	.
+=8	=8
+8eeq	.
+8dd	-cki
+8cc	fla-
+4cc}	-sę.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Da jadą panowie,
+!!da ja wołki pasę,
+!!da przywieźli oni
+!!gorzałecki flasę.
+!!@VERSE:
+!!2. Panowie, cóz wam dać
+!!za podarunecek?
+!!Jedwabną chusteckę,
+!!ruciany wianecek.
+!!@VERSE:
+!!3. Panowie, panowie,
+!!nie róbcie mi tego,
+!!bo niémam matusie,
+!!ojca ubogiego.
+!!@VERSE:
+!!4. Idźze se dziewcyno,
+!!niech cię Bóg prowadzi;
+!!umies sie tłomacyć,
+!!juz cię nikt nie zdradzi.
+!!@@END: VERSES
+!!!role-singer: Girl, Group of men
+!!!role-listener: Girl, Group of men
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=95 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 79-80} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, pp. 79-80}
 !!!page: 79-80
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

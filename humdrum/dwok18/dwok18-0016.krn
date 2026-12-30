@@ -3,66 +3,89 @@
 !!!source: DWOK18
 !!!id: 18016
 !!!signature: 1801600000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8g
-8a
-8b
-8cc
-=2
-4dd
-4ee
-=3
-2dd}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+{8g	1._W_ogró-
+8a	.
+8b	-decku
+8cc	.
+=2	=2
+4dd	leli-
+4ee	.
+=3	=3
+2dd}	-ja,
 !!LO:LB:g=esac
-=4
-{8g
-8a
-8b
-8cc
-=5
-4dd
-8ee
-8cc#
-=6
-2dd}
+=4	=4
+{8g	pod
+8a	le-
+8b	-li-
+8cc	-ją
+=5	=5
+4dd	szałwi-
+8ee/L	.
+8cc#/J	.
+=6	=6
+2dd}	-ja,
 !!LO:LB:g=esac
-=7
-{8b
-8dd
-8dd
-8cc
-=8
-4b
-8b
-8a
-=9
-8b
-8dd
-8dd
-8cc
-=10
-4b
-8b
-8a}
+=7	=7
+{8b	tam
+8dd	panienki
+8dd	.
+8cc	.
+=8	=8
+4b	siadały
+8b	.
+8a\	.
+=9	=9
+8b	tam
+8dd	wianecki
+8dd	.
+8cc	.
+=10	=10
+4b	wija-
+8b	.
+8a}\	-ły,
 !!LO:LB:g=esac
-=11
-{4b
-8b
-8cc
-=12
-4b
-4a
-=13
-2g}
-==
-*-
+=11	=11
+{4b	toć
+8b	pewnie,
+8cc	.
+=12	=12
+4b	toć
+4a\	pe-
+=13	=13
+2g}	-wnie.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. 1. W ogródecku lelija,
+!!pod leliją szałwija,
+!!tam panienki siadały
+!!tam wianecki wijały,
+!!toć pewnie, toć pewnie.
+!!@VERSE:
+!!2. Przysed do nij dziád stary,
+!!prosiułci ij o dary.
+!!Uboga ja dziéwecka
+!!nimám dla cie wiánecka,
+!!toć pewnie.
+!!@VERSE:
+!!3. Przysed do nij młodzieniec
+!!i prosiuł ją o wieniec.
+!!A mámci wieńców seść,
+!!weźze sobie który chces,
+!!toć pewnie.
+!!@@END: VERSES
+!!!role-singer: Bridesmaids
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=81 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 65} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 65}
 !!!page: 65
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

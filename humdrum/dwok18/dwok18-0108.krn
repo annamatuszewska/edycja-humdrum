@@ -3,81 +3,91 @@
 !!!source: DWOK18
 !!!id: 18108
 !!!signature: 1810800000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8dd
-8ee
-=2
-8ee
-4dd
-=3
-16dd
-16ee
-8dd
-16a
-16g
-=4
-4.a}
+**kern	**text
+*clefG2	*
+*k[]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8dd	Żebyś
+8dd	.
+8ee	ty
+=2	=2
+8ee	chmie-
+4dd	-lu
+=3	=3
+16dd	na
+16ee	tyki
+8dd	.
+16aL	nie
+16gJ	.
+=4	=4
+4.a}	laz,
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8ee
-=6
-16ee
-16dd
-4dd
-=7
-16dd
-16ee
-8dd
-16a
-16g
-=8
-4.a}
+=5	=5
+{8dd	nie
+8dd	robił-
+8ee	.
+=6	=6
+16ee/L	-byś
+16dd/J	.
+4dd	ty
+=7	=7
+16dd	z_dziwecek
+16ee	.
+8dd	.
+16aL	nie-
+16gJ	.
+=8	=8
+4.a}	-wiast.
 !!LO:LB:g=esac
-=9
-{8a
-8g
-8a
-=10
-16cc
-16cc
-8dd
-8cc
-=11
-16a
-16a
-8g
-8a
-=12
-16cc
-16cc
-8dd
-8cc}
+=9	=9
+{8a	O
+8g	chmielu,
+8a	.
+=10	=10
+16cc	o
+16cc	nieboze,
+8dd	.
+8cc	.
+=11	=11
+16a	co
+16a	na
+8g	dole
+8a\	.
+=12	=12
+16cc	to
+16cc	ku
+8dd	górze
+8cc}	.
 !!LO:LB:g=esac
-=13
-{16a
-16g
-8a
-8cc#
-=14
-8dd
-16cc
-16b
-16a
-16b
-=15
-4.a}
-==
-*-
+=13	=13
+{16a	niech
+16g	ci
+8a	Pan
+8cc#	Bóg
+=14	=14
+8dd	do-
+16cnLc	-po-
+16bJ	.
+16a\L	-mo-
+16bJ	.
+=15	=15
+4.a}	-ze.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Żebyś ty chmielu na tyki nie laz,
+!!nie robiłbyś ty z dziwecek niewiast.
+!!O chmielu, o nieboze,
+!!co na dole to ku górze
+!!niech ci Pan Bóg dopomoze.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=109 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 93} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 93}
 !!!page: 93
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

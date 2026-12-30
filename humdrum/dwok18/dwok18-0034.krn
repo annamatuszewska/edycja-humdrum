@@ -3,50 +3,96 @@
 !!!source: DWOK18
 !!!id: 18034
 !!!signature: 1803400000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8f#
-4a
-=2
-8cc
-8b
-8g
-=3
-8ee
-4dd
-=4
-8b
-8dd
-8a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8f#	Na
+4a	bo-
+=2	=2
+8cc	-ru
+8b	sosna,
+8g	.
+=3	=3
+8ee	pod
+4dd	nią
+=4	=4
+8b	topola,
+8dd	.
+8a}\	.
 !!LO:LB:g=esac
-=5
-{8ee
-4dd
-=6
-8b
-4dd
-=7
-8cc
-4a
-=8
-8f#
-4d}
+=5	=5
+{8ee	ozeń-
+4dd	.
+=6	=6
+8b	-że
+4dd	się
+=7	=7
+8cc	mój
+4a	Ja-
+=8	=8
+(8f#	-siu
+4d)}	.
 !!LO:LB:g=esac
-=9
-{8f#
-4a
-=10
-8cc
-8b
-8g}
-==
-*-
+=9	=9
+{8f#	kiej
+4a	ci
+=10	=10
+8cc	niewola.
+8b	.
+8g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Na boru sosna,
+!!pod nią topola,
+!!ozeńże się mój Jasiu
+!!kiej ci niewola.
+!!@VERSE:
+!!2. Niewola była,
+!!cegoz potrzeba?
+!!z tobą ci się moja panno
+!!dorabiać chleba.
+!!@VERSE:
+!!3. Powiedz-ze mi tez,
+!!cy mi rąckę das,
+!!i ten wianek lawendowy
+!!co na głowie mas?
+!!@VERSE:
+!!4. Pódźmy do kościoła.
+!!weźmy ślub po msy,
+!!my na kobiercu oboje
+!!będziemy płakać.
+!!@VERSE:
+!!5. Nie będe ja cekać,
+!!weznę chustecki,
+!!weznę, pójdę do dziewcyny,
+!!otrę jéj ocki.
+!!@VERSE:
+!!6. Ja jéj ucieram,
+!!a ona płace,
+!!dla ciebie to mój Jasiuniu
+!!swój wianek tracę.
+!!@VERSE:
+!!7. Za mojim wieńcem,
+!!rzucą cerwieńcem,
+!!a za twoją zielenizną
+!!krakają wrońce.
+!!@VERSE:
+!!8. Za mojim wieńcem
+!!winikrat (veni creator) grają,
+!!a za twoją zielenizną
+!!psięta scekają.
+!!@@END: VERSES
+!!!role-singer: Young Girl, Young Boy
+!!!role-listener: Young Boy, Young Girl
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=90 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 74} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 74}
 !!!page: 74
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-12

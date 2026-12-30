@@ -3,54 +3,63 @@
 !!!source: DWOK18
 !!!id: 18024
 !!!signature: 1802400001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{8a
-8cc#
-4dd
-4ee
-=2
-4ee
-2dd
-=3
-8cc#
-8a
-4g
-4b
-=4
-2.a}
+**kern	**text
+*clefG2	*
+*k[]	*
+*G:	*
+*M3/4	*
+=1	=1
+{8aL	A
+8cc#J/	.
+4dd	mój
+4ee	wia-
+=2	=2
+4ee	-ne-
+2dd	-cku
+=3	=3
+8cc#L	po-
+8a\J	.
+4g	-toc-
+4b/T	-ze
+=4	=4
+2.a}	sie,
 !!LO:LB:g=esac
-=5
-{8g
-8f#
-4g
-4a
-=6
-4cc
-4b
-4dd
-=7
-2.cc#}
+=5	=5
+{8g\	a
+8f#\	moja
+4g\	.
+4a\	.
+=6	=6
+4ccn	Ma-
+(4b	-ry-
+4dd)	.
+=7	=7
+2.cc#}t	-siu,
 !!LO:LB:g=esac
-=8
-{8g
-8f#
-4g
-4a
-=9
-4cc#
-4g
-4b
-=10
-2.a}
-==
-*-
+=8	=8
+{8g	a
+8f#	o-
+4g	-cep
+4a	sie,
+=9	=9
+4cc#	o-
+(4g	-cep
+4b)	.
+=10	=10
+2.aT}	sie.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!A mój wianecku potoc-ze sie,
+!!a moja Marysiu, a ocep sie, ocep sie.
+!!@@END: VERSES
+!!!role-singer: Mistress of ceremonies (oczepiny)
+!!!role-listener: Bride
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=85 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 69} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 69}
 !!!page: 69
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

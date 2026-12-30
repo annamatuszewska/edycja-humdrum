@@ -3,132 +3,148 @@
 !!!source: DWOK18
 !!!id: 18045
 !!!signature: 1804500000
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8dd
-8dd
-4dd
-=2
-8cc
-4cc
-8cc
-=3
-8.b
-16b
-8a
-8b
-=4
-8cc
-4cc}
-8r
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Do oczepin (w Kotuszowie)&colon;	!
+{8dd	A
+8dd	moja
+4dd	.
+=2	=2
+8cc	dziewcyno
+4cc	.
+8cc	.
+=3	=3
+8.b	przestań
+16b	.
+8a\	się
+8b	śpi-
+=4	=4
+8cc	-lować;
+4cc}	.
+8r	.
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-4dd
-=6
-8cc
-4ee
-8gg
-=7
-8gg
-8gg
-8ff
-8b
-=8
-8cc
-4cc}
-8r
+=5	=5
+{8dd	śpilecki,
+8dd	.
+4dd	.
+=6	=6
+8cc/	wstązecki
+4ee/	.
+8gg/	.
+=7	=7
+8gg/L	daj
+8gg/J	matusi
+8ffL/	.
+8b/J	.
+=8	=8
+8cc	schować.
+4cc}	.
+8r	.
 !!LO:LB:g=esac
-=9
-{8dd
-8dd
-4dd
-=10
-8gg
-4gg
-8gg
-=11
-8.ff#
-16ff#
-8ee
-8ff#
-=12
-8gg
-[8aa
-16aa]
-16gg
-16ff#
-16ff}
+=9	=9
+{8dd	A
+8dd	moja
+4dd	.
+=10	=10
+8gg	matu-
+4gg	.
+8gg	-lu
+=11	=11
+8.ff#	schowajciez
+16ff#	.
+8ee	.
+8ff#	je
+=12	=12
+8gg	sa-
+[8aaL	.
+16aa]	.
+16gg	-mi,
+16ff#	.
+16ff}J	.
 !!LO:LB:g=esac
-=13
-{8dd
-[8dd
-16dd]
-16cc
-16dd
-16ee
-=14
-8ff
-4ee
-8gg
-=15
-8gg
-8gg
-8.ff
-16b
-=16
-8cc
-4cc}
-8r
+=13	=13
+{8dd	bo
+[8dd	mi
+16dd]L/	Jó-
+16cc/	.
+16dd/	.
+16ee/J	.
+=14	=14
+8ff/	-zio
+4ee/	kupi
+8gg	.
+=15	=15
+8gg	cepek
+8gg	.
+8.ff	ze
+16b	wstąz-
+=16	=16
+8cc	-kami.
+4cc}	.
+8r	.
 !!LO:LB:g=esac
-=17
-{8dd
-8dd
-4dd
-=18
-8gg
-4gg
-8gg
-=19
-8.ff#
-16ff#
-8ee
-8ff#
-=20
-8gg
-[8aa
-16aa]
-16gg
-16ff#
-16ff}
+=17	=17
+{8dd	A
+8dd	moja
+4dd	.
+=18	=18
+8gg	matu-
+4gg	.
+8gg	-lu
+=19	=19
+8.ff#	schowajciez
+16ff#	.
+8ee	.
+8ff#	je
+=20	=20
+8gg	sa-
+[8aaL	.
+16aa]	.
+16gg	-mi,
+16ff#	.
+16ff}J	.
 !!LO:LB:g=esac
-=21
-{8dd
-8dd
-4dd
-=22
-8cc
-4ee
-8gg
-=23
-8gg
-8gg
-8.ff
-16b
-=24
-8cc
-4cc}
-8r
-==
-*-
+=21	=21
+{8dd	bo
+8dd	mi
+4dd	Jó-
+=22	=22
+8cc	-zio
+4ee	kupi
+8gg	.
+=23	=23
+8gg	cepek
+8gg	.
+8.ff	ze
+16b	wstąz-
+=24	=24
+8cc	-kami.
+4cc}	.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!A moja dziewcyno
+!!przestań się śpilować;
+!!śpilecki, wstązecki
+!!daj matusi schować.
+!!A moja matulu
+!!schowajciez je sami,
+!!bo mi Józio kupi
+!!cepek ze wstązkami.
+!!@@END: VERSES
+!!!role-singer: Mother, Daughter
+!!!role-listener: Daughter, Mother
+!!!singer-sex: Female
 !!!ONB: Do oczepin
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=93 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 77} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 77}
 !!!page: 77
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

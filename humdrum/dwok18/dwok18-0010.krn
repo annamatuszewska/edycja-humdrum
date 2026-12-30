@@ -3,60 +3,70 @@
 !!!source: DWOK18
 !!!id: 18010
 !!!signature: 1801000000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16b
-8dd
-8dd
-=2
-16cc
-16ee
-16ee
-16dd
-8dd
-=3
-16g
-16b
-8dd
-8dd
-=4
-16cc
-16a
-16f#
-16a
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16gL	Bodaj
+16b/J	.
+8dd/L	zdro-
+8dd/J	-wi
+=2	=2
+16cc/L	poży-
+16ee/J	.
+16eeL/	-wa-
+16dd/	.
+8dd/J	-li,
+=3	=3
+16g	a
+16b	za
+8dd	rok
+8dd	żąć
+=4	=4
+16cc	do-
+16a	-ce-
+16f#L	-ka-
+16aJ	.
+8g}	-li.
 !!LO:LB:g=esac
-=5
-{16g
-16b
-16b
-16a
-8b
-=6
-16cc
-16a
-8f#
-8d
-=7
-16g
-16b
-8dd
-8dd
-=8
-16cc
-16a
-16f#
-16a
-8g}
-==
-*-
+=5	=5
+{16g\	Do-
+16b	-ce-
+16bL	-ka-
+16a\J	.
+8b	-li
+=6	=6
+16cc	i
+16a\	do-
+8f#\	-zy-
+8d\	-li,
+=7	=7
+16g	a
+16b	my
+8dd	im
+8dd	znów
+=8	=8
+16cc	zbo-
+16a	-za
+16fL#	żę-
+16aJ	.
+8g}	-li.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Bodaj zdrowi pożywali,
+!!a za rok żąć docekali.
+!!@VERSE:
+!!2. Docekali i dozyli,
+!!a my im znów zboza żęli.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=74 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 58} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 58}
 !!!page: 58
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

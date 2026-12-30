@@ -3,77 +3,97 @@
 !!!source: DWOK18
 !!!id: 18025
 !!!signature: 1802500000
-**kern
-*clefG2
-*k[b-]
-*d:
-*M3/8
-=1
-{8dd
-8dd
-8ff
-=2
-8ee
-4dd
-=3
-8cc
-8cc
-8g
-=4
-8b-
-4a}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*d:	*
+*M3/8	*
+=1	=1
+{8dd	A
+8dd	zebyś
+8ff	ty
+=2	=2
+8ee	chmielu
+4dd	.
+=3	=3
+8cc	na
+8cc	tycki
+8g	.
+=4	=4
+8b-	nie
+4a}\	laz,
 !!LO:LB:g=esac
-=5
-{8dd
-16dd
-16cc
-16dd
-16ff
-=6
-8ee
-4dd
-=7
-8cc
-8cc
-8g
-=8
-8b-
-4a}
+=5	=5
+{8dd	nie
+16dd/L	zrobiłbyś
+16cc/	.
+16dd/	.
+16ff/J	.
+=6	=6
+8ee	chmielu
+4dd	.
+=7	=7
+8cc	z
+8cc	panienek
+8g	.
+=8	=8
+8b-	niewiast.
+4a}\	.
 !!LO:LB:g=esac
-=9
-{8cc
-16a
-16g
-16a
-16b-
-=10
-16cc
-16cc
-8a
-8g
-=11
-8cc
-16a
-16g
-16a
-16b-
-=12
-16cc
-16cc
-8a
-8g}
+=9	=9
+{8cc	Oj
+16aL	chmielu,
+16gJ	.
+16aL	.
+16b-J/	.
+=10	=10
+16cc	oj
+16cc	nieboze,
+8a	.
+8g	.
+=11	=11
+8cc	niech
+16aL	ci
+16gJ	Pan
+16aL	Bóg
+16b-/J	.
+=12	=12
+16cc	dopomoze,
+16cc	.
+8a	.
+8g}	.
 !!LO:LB:g=esac
-=13
-{4cc
-8g
-=14
-8b-
-4a}
-==
-*-
-!!!ONB: zakodować od G
+=13	=13
+{(4cc	oj
+8g)	.
+=14	=14
+8b-	chmielu
+4a}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A żebyś ty chmielu na tycki nie laz,
+!!nie zrobiłbyś chmielu z panienek niewiast.
+!!Oj chmielu! oj nieboze!
+!!niech ci Pan Bóg dopomoże,
+!!oj chmielu!
+!!@VERSE:
+!!2. Chodziły tsy dziéwki po zielonéj łące,
+!!i zbierały chmiel sobie na piwo wrzące.
+!!Oj chmielu! oj nieboze i t. d.
+!!@VERSE:
+!!3. Oj chmielu! chmielu! ty bujne ziele,
+!!psez cię nie bedzie żadne wesiele,
+!!Oj chmielu! oj nieboze! i t. d.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!@@BEGIN:
+!!@COMMENTARY: W podobny niemal sposób śpiewają ją w Ilminie, w Bogucicach i w Sędziejowicach, na nutę, którą tu przytaczamy.
+!!@@END:
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=85 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 69} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 69}
 !!!page: 69
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

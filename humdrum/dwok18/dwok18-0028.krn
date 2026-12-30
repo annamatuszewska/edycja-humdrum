@@ -3,76 +3,87 @@
 !!!source: DWOK18
 !!!id: 18028
 !!!signature: 1802800000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{4dd
-8ee
-8b
-8cc
-8a
-=2
-8b
-8b
-8a
-8a
-8g
-8g
-=3
-4a
-8b
-8b
-8cc
-8cc
-=4
-8b
-8b
-8a
-8a
-8g
-8g
-=5
-4a
-8b
-8b
-8cc
-8cc
-=6
-8b
-8b
-8a
-8a
-8g
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+=1	=1
+{4dd	Niech
+8ee	będzie
+8b	.
+8cc	Jezus
+8a\	.
+=2	=2
+8b	Chrystus
+8b	.
+8a	pochwalony,
+8a	.
+8g	.
+8g	.
+=3	=3
+4a	powiedz
+8b	.
+8b	dziewcyno
+8cc	.
+8cc	.
+=4	=4
+8b	cy
+8b	mam
+8a	być
+8a	wzgar-
+8g	-dzony,
+8g	.
+=5	=5
+4a	powiedz
+8b	.
+8b	dziew-
+8cc	-cyno
+8cc	.
+=6	=6
+8b	cy
+8b	mam
+8a	być
+8a	wzgar-
+8g	-dzony,
+8g}	.
 !!LO:LB:g=esac
-=7
-{4a
-8b
-8b
-8cc
-8cc
-=8
-8dd
-8dd
-2ee
-=9
-4dd
-8ee
-8cc
-8b
-8g
-=10
-8a
-8a
-4g}
-4r
-==
-*-
+=7	=7
+{4a	powiedz
+8b	.
+8b	dziew-
+8cc	-cyno
+8cc	.
+=8	=8
+8dd	co
+8dd	mozes,
+2ee	.
+=9	=9
+4dd	jeśli
+8ee	.
+8cc	się
+8b	kochać
+8g\	.
+=10	=10
+8a	nie
+8a	kazes.
+4g}	.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Niech będzie Jezus Chrystus pochwalony,
+!!powiedz dziewcyno cy mam być wzgardzony,
+!!powiedz dziewcyno co mozes,
+!!jeśli się kochać nie kazes.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=87 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 71} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 71}
 !!!page: 71
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

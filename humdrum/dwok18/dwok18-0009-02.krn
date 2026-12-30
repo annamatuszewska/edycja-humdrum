@@ -3,58 +3,92 @@
 !!!source: DWOK18
 !!!id: 18009
 !!!signature: 1800900002
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16a
-8b
-8cc
-=2
-8dd
-4ee
-=3
-4dd
-8b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	1._A
+16a	ty
+8b	stróżu
+8cc	.
+=2	=2
+8dd	nie
+4ee	daj
+=3	=3
+(4dd	psa,
+8b)}	.
 !!LO:LB:g=esac
-=4
-{8dd
-8dd
-8cc
-=5
-8b
-8cc
-8g
-=6
-8a
-16a
-16cc
-16b
-16f#
-=7
-4.g}
+=4	=4
+{8dd/L	bo
+8dd/	nas
+8cc/J	z_po-
+=5	=5
+8b	-dwórza
+8cc/L	.
+8gJ	.
+=6	=6
+8aL	wy-
+16a	.
+16cc/	.
+16b/	ganać
+16f#J	.
+=7	=7
+4.g}	chcą.
 !!LO:LB:g=esac
-=8
-{16g
-16a
-8b
-8cc
-=9
-4.dd
-=10
-16b
-16cc
-8a
-8f#
-=11
-4.g}
-==
-*-
+=8	=8
+{16g	Plon
+16a	niesie-
+8b	.
+8cc	-my
+=9	=9
+4.dd	plon
+=10	=10
+16b	a
+16cc	w_cisa-
+8a	.
+8f#	-wy
+=11	=11
+4.g}	dwór.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A ty stróżu nie daj psa,
+!!bo nas z podwórza wygnać chcą.
+!!Plon niesiemy plon
+!!a w cisawy dwór.
+!!@VERSE:
+!!2. Oni pszeniczki nie żęli
+!!sami-by radzi wypili.
+!!(mowa o ludziach dworskich)
+!!@VERSE:
+!!3. A ty stróżu otworz wrota,
+!!bo idzie pańska hołota.
+!!@VERSE:
+!!4. A ty rzońca otwórz sieni,
+!!bośmy panu dobrze żeni (żęli).
+!!@VERSE:
+!!1. Plon niesiemy, plon
+!!a w cisawy dwór.
+!!@VERSE:
+!!2. Bodaj zdrowa plonowała,
+!!kazda kopeńka sto korcy dała!
+!!@VERSE:
+!!3. Wyjdźiéj panie na ganecek,
+!!przyjm od dziewcyny wianecek.
+!!@VERSE:
+!!4. Bodaj zdrowi pożywali,
+!!a za rok żąć docekali.
+!!Plon niesiemy, plon
+!!a w cisawy dwór.
+!!@@END: VERSES
+!!!role-singer: Group
+!!!role-listener: Landlord
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=74 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 58} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 58}
 !!!page: 58
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-11

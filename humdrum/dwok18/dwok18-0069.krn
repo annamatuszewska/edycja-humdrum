@@ -3,81 +3,101 @@
 !!!source: DWOK18
 !!!id: 18069
 !!!signature: 1806900000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8g
-8a
-8b
-8cc
-=2
-8dd
-8ee
-8dd
-16cc
-16b
-=3
-8dd
-8ee
-8dd
-16cc
-16b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Do chleba &colon;	!
+{8g	A
+8a	wi-
+8b	-taj-
+8cc	-ze
+=2	=2
+8dd	sta-
+8ee	-wi-
+8dd	-no-
+16ccL	-ga,
+16bJ	.
+=3	=3
+8dd	sta-
+8ee	-wi-
+8dd	-no-
+16ccL	-ga,
+16b}J	.
 !!LO:LB:g=esac
-=4
-{4.dd
-16cc
-16b
-=5
-8a
-4.g
-=6
-8a
-4cc
-8b}
+=4	=4
+{(4.dd	cie-
+16ccL	-bie
+16bJ)	.
+=5	=5
+8a	nam
+4.g	tez
+=6	=6
+8a\	trze-
+(4cc	-ba,
+8b)}	.
 !!LO:LB:g=esac
-=7
-{4.dd
-16cc
-16b
-=8
-8a
-4.g
-=9
-8a
-4cc
-8b}
+=7	=7
+{4.dd	cie-
+16ccL	-bie
+16bJ	.
+=8	=8
+8a	nam
+4.g	tez
+=9	=9
+8a\	trzeba.
+4cc	.
+8b}	.
 !!LO:LB:g=esac
-=10
-{4.dd
-16cc
-16b
-=11
-8a
-4.g
-=12
-8a
-4cc
-8b}
+=10	=10
+{(4.dd	a
+16ccL	co
+16bJ)	.
+=11	=11
+8a	nam
+4.g	cię
+=12	=12
+8a\	przeznacył
+(4cc	.
+8b)}	.
 !!LO:LB:g=esac
-=13
-{4.dd
-16cc
-16b
-=14
-8a
-4.g
-=15
-8a
-4cc
-8b}
-==
-*-
+=13	=13
+{4.dd	sam
+16ccL	Pan
+16bJ	.
+=14	=14
+8a	Jezus
+4.g	.
+=15	=15
+8a\	z_nieba.
+4cc	.
+8b}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A witajze stawinoga, stawinoga,
+!!ciebie nam tez trzeba,
+!!a co nam cię przeznacył
+!!sam Pan Jezus z nieba.
+!!@VERSE:
+!!2. Kapusta się nam zrodziła,
+!!nima do nij miąska;
+!!świnie kupcy zakupili,
+!!pognali do Śląska.
+!!@VERSE:
+!!3. Proso nam się urodziło,
+!!puścilim do Gdańska —
+!!szkuta nam sie rozbiła,
+!!nima i selązka.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Do chleba
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=99 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 83} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 83}
 !!!page: 83
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

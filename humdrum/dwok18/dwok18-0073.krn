@@ -3,50 +3,57 @@
 !!!source: DWOK18
 !!!id: 18073
 !!!signature: 1807300000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8b
-4dd
-=2
-4b
-8g
-=3
-16b
-16dd
-8ee
-8dd
-=4
-8cc
-4b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8b	Podzię-
+4dd	.
+=2	=2
+4b	-kuj-
+8g	-my
+=3	=3
+16b	najprzód
+16dd	.
+8ee	Pa-
+8dd	-nu
+=4	=4
+8cc	Bo-
+4b}	-gu
 !!LO:LB:g=esac
-=5
-{8b
-8dd
-8dd
-=6
-8cc
-8b
-8g
-=7
-8b
-4dd
-=8
-4cc
-8b
-=9
-8dd
-4b
-=10
-4g}
-8r
-==
-*-
+=5	=5
+{8b	i
+8dd	sta-
+8dd	-ro-
+=6	=6
+8cc	-ścinej,
+8b/L	.
+8gJ	.
+=7	=7
+8b	i
+4dd	sta-
+=8	=8
+4cc	-ro-
+8b	-ście
+=9	=9
+8dd	za
+4b	ob-
+=10	=10
+4g}	-jad.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Podziękujmy najprzód Panu Bogu
+!!i starościnej, i staroście za objad.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=100 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 84} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 84}
 !!!page: 84
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

@@ -3,66 +3,91 @@
 !!!source: DWOK18
 !!!id: 18044
 !!!signature: 1804400001
-**kern
-*clefG2
-*k[b-]
-*d:
-*M3/8
-=1
-{8dd
-4dd
-=2
-8ee
-4dd
-=3
-8cc
-4g
-=4
-8b-
-4a}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*d:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Do oczepin (w Potoku)&colon;	!
+{8dd	A
+4dd	mój
+=2	=2
+8ee	wia-
+4dd	-necku
+=3	=3
+8cc	z_trojga
+4g\	.
+=4	=4
+8b-	ziela,
+4a}	.
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8ff
-=6
-8ee
-4dd
-=7
-8cc
-4cc
-=8
-8b-
-4a}
+=5	=5
+{8dd	A
+8dd/L	mój
+8ff/J	wia-
+=6	=6
+8ee	-necku
+4dd	.
+=7	=7
+8cc/	z_trojga
+4cc/	.
+=8	=8
+8b-	ziela,
+4a}	.
 !!LO:LB:g=esac
-=9
-{16g
-16g
-8a
-8b-
-=10
-8cc
-4b
-=11
-8dd
-4cc}
+=9	=9
+{16g\	od
+16g\	we-
+8a\	-se-
+8b-	-la
+=10	=10
+8cc	do
+4b	nie-
+=11	=11
+8dd	-dziele,
+4cc}	.
 !!LO:LB:g=esac
-=12
-{16g
-16g
-8a
-8b-
-=13
-8cc
-4g
-=14
-8b-
-4a}
-==
-*-
-!!!ONB: zakodować od G?
+=12	=12
+{16\g	aż
+16g\	się
+8a\	zja-
+8b-	-dą
+=13	=13
+8cc	przyja-
+4g\	.
+=14	=14
+8b-	ciele.
+4a}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A mój wianecku z trojga ziela,
+!!oj służyłeś mi do wesela.
+!!Od wesela do niedziele,
+!!az się zjadą przyjaciele.
+!!@VERSE:
+!!2. Przyjaciele się zjechali,
+!!mój wianecek staksowali,
+!!nie na tysiąc ani na seść;
+!!nie płacz panno, nie płacz waseć.
+!!@VERSE:
+!!3. Posła dziewcyna ku ogrodowi
+!!kopać dołecka swemu wiankowi.
+!!Kołem wianecku, kołem,
+!!nad mojim slicném cołem.
+!!@VERSE:
+!!4. Wedle ogroda — roście łoboda,
+!!roście bez,
+!!sanuj mnie, sanuj — mój ty Jasińku
+!!niżli chces.
+!!@@END: VERSES
+!!!role-singer: Bride
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=92 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 76} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 76}
 !!!page: 76
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-18

@@ -3,74 +3,87 @@
 !!!source: DWOK18
 !!!id: 18085
 !!!signature: 1808500000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8b
-8cc#
-4dd
-=2
-8dd
-8b
-16b
-16a
-8g
-=3
-8g
-8b
-8b
-8cc#
-=4
-4dd
-16b
-16a
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Na zalotach &colon;	!
+{8b	Ko-
+8cc#	-nik
+4dd	zmok
+=2	=2
+8dd	i
+8b	ja
+16b/L	zmok(ł),
+16a	.
+8gJ	.
+=3	=3
+8g	fe-
+8b	-rezy-
+8b	.
+8cc#	-ja
+=4	=4
+4dd	zmo-
+16b/L	.
+16a	-kła,
+8g}J	.
 !!LO:LB:g=esac
-=5
-{8g
-8b
-8b
-8cc#
-=6
-4dd
-4ee
-=7
-8ff#
-8cc#
-16cc#
-16b
-8cc#
-=8
-4dd
-16b
-16a
-8g}
+=5	=5
+{8g	dla
+8b	ciebie
+8b	.
+8cc#	Ka-
+=6	=6
+4dd	-sieniu
+4ee	.
+=7	=7
+8ff#	sto-
+8cc#	-ją-
+8ddq	.
+16ccL#	-cy
+16b	.
+8cc#J	u
+=8	=8
+4dd	o-
+16b/L	-kna
+16a	.
+8g}J	.
 !!LO:LB:g=esac
-=9
-{8g
-8b
-8b
-8b
-=10
-4cc
-4a
-=11
-8g
-8b
-8b
-8b
-=12
-4cc
-8a
-8g}
-==
-*-
+=9	=9
+{8gL	.
+8b/J	.
+8bL	.
+8bJ	.
+=10	=10
+4ccn	.
+4a\	.
+=11	=11
+8gL	.
+8b/J	.
+8bL	.
+8bJ	.
+=12	=12
+4ccn	.
+8aL	.
+8g}J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Konik zmok i ja zmok(ł),
+!!ferezyja zmokła,
+!!dla ciebie Kasieniu
+!!stojący u okna
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!ONB: Na zalotach
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=103 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 87} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 87}
 !!!page: 87
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

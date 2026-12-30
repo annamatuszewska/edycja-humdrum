@@ -3,61 +3,77 @@
 !!!source: DWOK18
 !!!id: 18093
 !!!signature: 1809300002
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8dd
-8dd
-=2
-8b
-4cc
-=3
-8dd
-8dd
-8dd
-=4
-8ee
-8dd
-8b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8dd	1._A
+8dd	równaj-
+8dd	.
+=2	=2
+8b	-cie
+4cc	się
+=3	=3
+8dd	gó-
+8dd	-ry
+8dd	pa-
+=4	=4
+8ee/	-do-
+8dd/L	-ły
+8b}/J	.
 !!LO:LB:g=esac
-=5
-{8cc
-4a
-=6
-4g
-8r
-=7
-8g
-8g
-8d
-=8
-8g
-4g}
+=5	=5
+{8cc/	równaj-
+4a	.
+=6	=6
+4g	-cie,
+8r	.
+=7	=7
+8g	a
+8g\L	zjezdzaj-
+8d\J	.
+=8	=8
+8g	-cie
+4g}	się
 !!LO:LB:g=esac
-=9
-{16b
-16a
-8b
-8cc
-=10
-8dd
-8dd
-8b
-=11
-8cc
-8a
-8d
-=12
-4g}
-8r
-==
-*-
+=9	=9
+{16b	mo-
+16a\	-ji
+8b	przyja-
+8cc	.
+=10	=10
+8dd	-cie-
+8ddL/	-le
+8b/J	.
+=11	=11
+8cc	zjezdzaj-
+8aL	.
+8dJ	.
+=12	=12
+4g}	-cie.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A równajcie się góry padoły równajcie,
+!!a zjezdzajcie się moji przyjaciele zjezdzajcie.
+!!@VERSE:
+!!2. A juz się góry, juz się padoły zrównały,
+!!a juz się, juz się nasi przyjaciele zjechali.
+!!@VERSE:
+!!3. A jakci pójdzies — bez kościół,
+!!zadrzy na tobie — wsyciek strój.
+!!@VERSE:
+!!4. Zadrzy na tobie — rąbecek,
+!!i ten ruciany — kwiatecek (v. wianecek).
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=105 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 89} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 89}
 !!!page: 89
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20
