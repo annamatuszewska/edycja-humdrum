@@ -8,35 +8,37 @@
 *k[]
 *C:
 *M3/8
-=
-{8ee
-16gg
-16ff#
-24dd
-24ee
-24dd
 =1
-16cc
-16b
-8g
-8gg
-=
-8ee
+{8eeL
 16gg
-16ff#
-24dd
+16ff#J
+*Xtuplet
+24ddL
 24ee
-24dd
+24ddJ
 =2
-16cc
-16b
-8g
-8cc}
+16ccL
+16bJ
+8g\L
+8ggJ
+=3
+8eeL
+16gg
+16ffJ#
+24ddL
+24ee
+24ddJ
+=4
+16ccL
+16bJ
+8gL
+8cc/J}
 ==
 *-
-!!!ONB: Część instrumentalna, fragment w C
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=269 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 255} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 255}
 !!!page: 255
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-10

@@ -5,49 +5,49 @@
 !!!signature: 0443100020
 **kern
 *clefG2
-*k[f#c#]
+*k[f#]
 *D:
 *M3/8
 =1
-{16d
-16f#
-8a
-8a
+{16dL
+16f#J
+8aL
+8aJ
 =2
-16b
+16b/L
 16g
-8f#
-16a
-16A
+8f#J
+16aL
+16AJ
 =3
-16d
-16f#
-8a
-8a
+16dL
+16f#J
+8aL
+8aJ
 =4
-16b
-16g
-8.a
-16f#}
+16b/L
+16gJ
+8.aL
+16f#J}
 !!LO:LB:g=esac
 =5
-{16A
-16c#
-8e
+{16AL
+16c#J
+8eL
 16d
-16f#
+16fJ#
 =6
-8a
-16b
-16g
-16f#
-16a
+8aL
+16b/
+16gJ
+16f#L
+16aJ
 =7
-16A
+16AL
 16c#
-8e
-16d
-16f#
+8eJ
+16dL
+16f#J
 =8
 8e
 4d}
@@ -58,3 +58,5 @@
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=263 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 249} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 249}
 !!!page: 249
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-09

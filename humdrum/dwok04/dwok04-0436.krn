@@ -3,60 +3,73 @@
 !!!source: DWOK04
 !!!id: K0436
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16b
-8dd
-8dd
-=2
-16dd
-16cc
-8a
-8cc
-=
-16dd
-16b
-8g
-24e
-24f#
-24g
-=3
-16a
-16f#
-8d
-8d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	Podkóweczki
+16b/	.
+8dd	.
+8dd	.
+=2	=2
+16dd	jak
+16cc	.
+8a	talirze,
+8cc	.
+=3	=3
+16dd	do
+16b	dziewuli
+8g	.
+*Xtuplet	*
+24eL	.
+24f#	.
+24gJ	.
+=4	=4
+16a	nie
+16f#	zali-
+8d	.
+8d}	-zę.
 !!LO:LB:g=esac
-=4
-{16d
-16a
-8b
-8g
-=5
-16a
-16f#
-8d
-8cc
-=
-8a
-16b
-16g
-24e
-24f#
-24g
-=6
-16a
-16f#
-8d
-8d}
-==
-*-
+=5	=5
+{16d	Sama
+16a	.
+8b	ó-
+8g	-na
+=6	=6
+16a	do
+16f#	mnie
+8d	przyńdzie
+8cc	.
+=7	=7
+8a	jeno
+16b/	.
+16g	onej
+*tuplet	*
+(>24eL	.
+24f#	.
+24g)J	.
+=8	=8
+16a	czasu
+16f#	.
+8d	zbędzie.
+8d}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Podkóweczki jak talirze,
+!!do dziewuli nie zalizę.
+!!Sama óna do mnie przyńdzie
+!!jeno onej czasu zbędzie.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
+!!!RDF**kern: >= above
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=266 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 252} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 252}
 !!!page: 252
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-09

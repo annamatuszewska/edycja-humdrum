@@ -3,99 +3,109 @@
 !!!source: DWOK04
 !!!id: K0445
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M3/8
-=1
-{16a
-16cc
-8dd
-8dd
-=2
-8.cc
-16a
-16b-
-16dd
-=3
-16a
-16cc
-8dd
-8dd
-=4
-8.cc
-16a
-16b-
-16g}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M3/8	*
+=1	=1
+{16a	Na
+16cc	kapuście
+8dd	.
+8dd	.
+=2	=2
+8.cc	zwię-
+16a	-dły
+16b-/	liście,
+16dd	.
+=3	=3
+16a	pomalut-
+16cc	.
+8dd	.
+8dd	-ku
+=4	=4
+8.cc	do
+16a	mnie
+16b-/	liźcie.
+16g}	.
 !!LO:LB:g=esac
-=5
-{16f
-16a
-8a
-8g
-=6
-8.f
-16g
-16b-
-16dd
-=7
-16f
-16a
-8a
-8g
-=8
-8.f
-16a
-16b-
-16g}
+=5	=5
+{16f	Pomalutku,
+16a	.
+8a	.
+8g	.
+=6	=6
+8.f	bo
+16g	ja
+16b-	staro,
+16dd	.
+=7	=7
+16f	żeby
+16a	.
+8a	my
+8g	się
+=8	=8
+8.f	co
+16a	nie
+16b-/	stało.
+16g}	.
 !!LO:LB:g=esac
-=9
-{8.cc
-16ee
-16ff
-16dd
-=10
-8ff
-16ff
-16ee
-16ff
-16dd
-=11
-8.cc
-16ee
-16ff
-16dd
-=12
-8.cc
-16a
-16b-
-16g}
+=9	=9
+{8.ccL	.
+16eeJ	.
+16ffL	.
+16ddJ	.
+=10	=10
+8ffL	.
+16ff	.
+16eeJ	.
+16ffL	.
+16ddJ	.
+=11	=11
+8.ccL	.
+16eeJ	.
+16ffL	.
+16ddJ	.
+=12	=12
+8.ccL	.
+16a\J	.
+16b-/L	.
+16g}J	.
 !!LO:LB:g=esac
-=13
-{16f
-16a
-8a
-8g
-=14
-8.f
-16ff
-16dd
-16b-
-=15
-16f
-16a
-8a
-8g
-=16
-8.f
-16a
-16b-
-16g}
-==
-*-
+=13	=13
+{16fL	.
+16aJ	.
+8aL	.
+8gJ	.
+=14	=14
+!LO:TX:t=P:problem=mixed beam	!
+8.fL	.
+16ffJ	.
+16ddL	.
+16b-J	.
+=15	=15
+16fL	.
+16aJ	.
+8aL	.
+8gJ	.
+=16	=16
+8.fL	.
+16aJ	.
+16b-/L	.
+16g}J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Na kapuście zwiędły liście,
+!!pomalutku do mnie liźcie.
+!!Pomalutku, bo ja staro,
+!!żeby my się co nie stało.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=271 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 257} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 257}
 !!!page: 257
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-10

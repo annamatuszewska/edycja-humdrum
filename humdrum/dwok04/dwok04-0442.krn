@@ -3,172 +3,185 @@
 !!!source: DWOK04
 !!!id: K0442
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-{8g
-8b
-8ee
-8dd
-12cc
-12b
-12g
-=
-!!UNCATEGORIZED MEASURE
-12dd
-12ee
-12cc
-4a
-8a
-8f#
-=
-!!UNCATEGORIZED MEASURE
-8g
-8b
-8ee
-8dd
-12cc
-12b
-12cc
-=
-!!UNCATEGORIZED MEASURE
-8a
-8g
-4a
-12a
-12g
-12f#}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+{8gL	.
+8b/J	.
+8eeL	.
+8ddJ	.
+*Xtuplet	*
+12ccL	.
+12b	.
+12g\J	.
+=1	=1
+12ddL	.
+12ee	.
+12ccJ	.
+4a	.
+8aL	.
+8f#J	.
+=2	=2
+8g\L	.
+8bJ	.
+8eeL	.
+8ddJ	.
+12ccL	.
+12b	.
+12ccJ	.
+=3	=3
+8aL	.
+8gJ	.
+4a	.
+12a\L	.
+12g\	.
+12f#\J}	.
 !!LO:LB:g=esac
-=
-!!UNCATEGORIZED MEASURE
-{8d
-8f#
-8b
-8a
-12g
-12f#
-12g
-=
-!!UNCATEGORIZED MEASURE
-12a
-12b
-12a
-4e
-8e
-8c#
-=
-!!UNCATEGORIZED MEASURE
-8d
-8f#
-8b
-8a
-12g
-12f#
-12d
-=1
-*M3/4
-8e
-8d
-4e
-8e
-8d}
+=4	=4
+{8dL	.
+8f#J	.
+8b/L	.
+8aJ	.
+12gL	.
+12f#	.
+12gJ	.
+=5	=5
+12aL	.
+12b/	.
+12aJ	.
+4e	.
+8eL	.
+8c#J	.
+=6	=6
+8dL	.
+8f#J	.
+8b/L	.
+8aJ	.
+12gL	.
+12f#	.
+12dJ	.
+=7	=7
+8eL	.
+8dJ	.
+4e	.
+8eL	.
+8d}J	.
 !!LO:LB:g=esac
-=2
-*M3/8
-{16f#
-16a
-8.dd
-16b
-=3
-16a
-16cc
-8b
-8g
-=4
-16f#
-16a
-8dd
-8b
-=5
-16g
-16e
-8e
-16e
-16d}
+=8	=8
+*M3/8	*
+{16f#	Czy-
+16a	-liś
+8.dd	pan-
+16b	-na
+=9	=9
+16a\	czy-
+16cc	-li
+8b	wdo-
+8g\	-wa,
+=10	=10
+16f#	sia-
+16a	-daj
+8dd	ze
+8b	mną
+=11	=11
+16g	do
+16e	Kaczo-
+8e	.
+16eL	-wa.
+16d}J	.
 !!LO:LB:g=esac
-=6
-{16f#
-16g
-8.a
-16a
-=7
-16b
-16g
-8cc
-8a
-=8
-16f#
-16g
-8.a
-16a
-=9
-16b
-16g
-8e
-16e
-16d}
+=12	=12
+{16f#	Nie
+16g	będziesz
+8.a	.
+16a	my
+=13	=13
+(8ccq	.
+16b)	łóż-
+16g	-ka
+8cc	sła-
+8a\	-ła,
+=14	=14
+16f#	bo-
+16g	-byś
+8.a	my
+16a	się
+=15	=15
+16b	prze-
+16g	-ło-
+8e	-ma-
+16e\L	-ła.
+16d}\J	.
 !!LO:LB:g=esac
-=10
-{16f#
-16a
-8.dd
-16b
-=11
-16a
-16dd
-8b
-16g
-16e
-=12
-16f#
-16a
-8dd
-16b
-16g
-=13
-16g
-16e
-8e
-16e
-16d}
+=16	=16
+{16f#	Nie
+16a	bę-
+8.dd	-dziesz
+16b	my
+=17	=17
+16aL	jeść
+16dd/J	go-
+8b	-to-
+16gL	-wać,
+16eJ	.
+=18	=18
+16f#	bę-
+16a	-dziesz
+8dd	so-
+16b/L	-bie
+16gJ	dziew-
+=19	=19
+16g	-cze
+16e	cho-
+8e	-wać;
+16eL	.
+16d}J	.
 !!LO:LB:g=esac
-=14
-{16f#
-16g
-8.a
-16a
-=15
-16b
-16g
-8cc
-16a
-16d
-=16
-16f#
-16g
-8.a
-16a
-=17
-16b
-16g
-8e
-16f#
-16d}
-==
-*-
+=20	=20
+{16f#	nie
+16g	bę-
+8.a	-dziesz
+16a	mieć
+=21	=21
+(8ccq	.
+16b)	ża-
+16g	-dnej
+8cc	krzyw-
+16aL	-dy,
+16dJ	.
+=22	=22
+16f#	nie
+16g	u-
+8.a	-su-
+16a	-szysz
+=23	=23
+16b	ocz-
+16g	-ków
+8e	nig-
+16f#L	-dy.
+16d}J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Czyliś panna czyli wdowa,
+!!siadaj ze mną do Kaczowa.
+!!Nie będziesz my łóżka słała,
+!!bobyś my się przełomała.
+!!@VERSE:
+!!2. Nie będziesz my jeść gotować,
+!!będziesz sobie dziewcze chować;
+!!nie będziesz mieć żadnej krzywdy,
+!!nie ususzysz oczków nigdy.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Woman
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
-!!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
+!!!URL: https://kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=269 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 255} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 255}
 !!!page: 255
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-10
