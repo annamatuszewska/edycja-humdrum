@@ -3,77 +3,92 @@
 !!!source: DWOK18
 !!!id: 18230a
 !!!signature: 18230a0000
-**kern
-*clefG2
-*k[f#c#]
-*D:
-*M2/4
-=1
-{8.d
-16e
-8f#
-8g
-=2
-8a
-8a
-8a
-8a}
+**kern	**text
+*clefG2	*
+*k[f#c#]	*
+*D:	*
+*M2/4	*
+=1	=1
+{8.d	A
+16e	już
+8f#	ja
+8g	cię
+=2	=2
+8a\	dziewcho
+8a\	.
+8a	nie
+8a}	chcę,
 !!LO:LB:g=esac
-=3
-{8.dd
-16cc#
-8dd
-8ee
-=4
-2ff#
-=5
-8.dd
-16cc#
-8dd
-8ee
-=6
-2ff#}
+=3	=3
+{8.dd	carne
+16cc#	.
+8dd	no-
+8ee	-gi
+=4	=4
+2ff#	mas,
+=5	=5
+8.dd	carne
+16cc#	.
+8dd	no-
+8ee	-gi
+=6	=6
+2ff#}	mas
 !!LO:LB:g=esac
-=7
-{8g
-8b
-8a
-8g
-=8
-8f#
-8dd
-8a
-8f#
-=9
-8f#
-8e
-8f#
-8e
-=10
-2a}
+=7	=7
+{8g	a
+8b/	i
+8a	ja
+8g	cię
+=8	=8
+8f#	chłopię
+8dd	.
+8a	nie
+8f#	chcę
+=9	=9
+8f#L	rad
+8e	w_karcmie
+8f#	.
+8eJ	sia-
+=10	=10
+2a}\	-das
 !!LO:LB:g=esac
-=11
-{8g
-8b
-8a
-8g
-=12
-8f#
-8dd
-8a
-8f#
-=13
-8e
-8e
-8f#
-8g
-=14
-4a
-4d}
-==
-*-
+=11	=11
+{8g	a
+8b/	i
+8a	ja
+8g	cię
+=12	=12
+8f#	chłopię
+8dd	.
+8a	nie
+8f#	chcę
+=13	=13
+8e\	rad
+8e\	w_karcmie
+8f#\	.
+8g\	sia-
+=14	=14
+2d}	-das.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A już ja cię dziewcho nie chcę,
+!!carne nogi mas,
+!!a i ja cię chłopię nie chcę
+!!rad w karcmie siadas.
+!!@VERSE:
+!!2. Ja do wdowy nie pojadę
+!!miły poddańcze,
+!!pierwse było me kochanie
+!!w tobie rakarce.
+!!@@END: VERSES
+!!!role-singer: Boy, Girl
+!!!role-listener: Girl, Boy
+!!!singer-sex: Male, Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=152 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 136-137} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, pp. 136-137}
 !!!page: 136-137
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

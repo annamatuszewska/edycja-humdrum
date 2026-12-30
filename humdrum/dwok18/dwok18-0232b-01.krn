@@ -3,47 +3,61 @@
 !!!source: DWOK18
 !!!id: 18232b
 !!!signature: 18232b0001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8b
-8b
-8dd
-8cc#
-=2
-8dd
-8ee
-8dd
-8cc#
-=3
-8a
-8g
-8a
-8b
-=4
-8cc
-8dd
-8a
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Weselna.	!
+{8b	Jedzie
+8b	.
+8ddL	Jaś,
+8cc#J	.
+=2	=2
+8dd	jedzie
+8ee	.
+8ddL	Jaś,
+8cc#J	.
+=3	=3
+8a	bo
+8g	ja
+8a	go
+8b	po-
+=4	=4
+8ccL	-zna-
+8ddJ	.
+8aL	-ła,
+8g}J	.
 !!LO:LB:g=esac
-=5
-{8f#
-8g
-8a
-8b
-=6
-8cc
-8b
-8g
-8a}
-==
-*-
+=5	=5
+*	*^
+*	*	*
+{8f#	bo	i.
+8g	ja	t.
+8a\	go	d.
+8b	po-	(jak
+=6	=6	=6
+8ccL	-zna-	nr
+8bJ	.	232
+8gL	-ła	a.)
+8a}J	.	.
+*	*	*X
+*	*v	*v
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Jedzie Jaś, jedzie Jaś,
+!!bo ja go poznała,
+!!bo ja go poznała
+!!@@END: VERSES
+!!!role-singer: Girl
+!!!singer-sex: Female
 !!!ONB: Weselna
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=154 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 138} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 138}
 !!!page: 138
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

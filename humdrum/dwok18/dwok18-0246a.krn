@@ -3,49 +3,61 @@
 !!!source: DWOK18
 !!!id: 18246a
 !!!signature: 18246a0000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16f#
-16g
-8b
-8b
-=2
-16dd
-16cc
-4ee
-=3
-16dd
-16cc
-8b
-8g
-=4
-8a
-4d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16f#	Leć
+16g	gło-
+8b	-sie
+8b	po
+=2	=2
+16ddL/	ro-
+16cc/J	.
+4ee/	-sie,
+=3	=3
+16dLd/	daj
+16cc/	dziewcy-
+8b/J	.
+8aq	.
+8g	-nie
+=4	=4
+8a	wia-
+4d}	-dę,
 !!LO:LB:g=esac
-=5
-{16f#
-16g
-8b
-8dd
-=6
-8g
-4a
-=7
-16cc
-16dd
-8b
-8g
-=8
-8a
-4d}
-==
-*-
+=5	=5
+{16f#	niech
+16g	się
+8b/L	nie
+8dd/J	tur-
+=6	=6
+8g\	-bu-
+4a\	-je,
+=7	=7
+16cc	bo
+16dd	ja
+8b	do
+8aq	.
+8g	nij
+=8	=8
+8a	ja-
+4d}	-dę.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Leć głosie po rosie,
+!!daj dziewcynie wiadę,
+!!niech się nie turbuje,
+!!bo ja do nij jadę.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=159 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 143} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 143}
 !!!page: 143
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

@@ -3,70 +3,105 @@
 !!!source: DWOK18
 !!!id: 18242
 !!!signature: 1824200000
-**kern
-*clefG2
-*k[f#c#g#]
-*A:
-*M3/8
-=1
-{8b
-8dd
-8dd
-=2
-16b
-16dd
-8.ee
-16b
-=3
-16dd
-16cc
-8a
-8b
-=4
-4g#
-8g#}
+**kern	**text
+*clefG2	*
+*k[]	*
+*A:	*
+*M3/8	*
+=1	=1
+{8b	Pamię-
+8dd	.
+8dd	-taj
+=2	=2
+16bL	Ja-
+16ddJ	.
+8.ee	-si-
+16b	-niu
+=3	=3
+16dd	na
+16cc	wy-
+8a\	-ro-
+8b	-ki
+=4	=4
+4g#	swo-
+8g#}	-je,
 !!LO:LB:g=esac
-=5
-{16b
-16dd
-8.ee
-16b
-=6
-16g#
-16a
-8b
-8e
-=7
-16f#
-16a
-8g#
-8b
-=8
-4e
-8e}
+=5	=5
+{16Lb	coś-
+16ddJ	.
+8.eeL	-my
+16bJ	.
+=6	=6
+16g#\	se
+16a\	mó-
+8b	-wi-
+8e	-li
+=7	=7
+16f#	przed
+16a	sie-
+8g#	-nią
+8b	o-
+=8	=8
+4e	-bo-
+8e}	-je.
 !!LO:LB:g=esac
-=9
-{16b
-16dd
-8.ee
-16b
-=10
-16a
-16a
-8b
-8e
-=11
-16f#
-16a
-8g#
-8b
-=12
-4e
-8e}
-==
-*-
+=9	=9
+{16bL	coś-
+16ddJ	.
+8.eeL	-my
+16bJ	.
+=10	=10
+16aL	se
+16aJ	mó-
+8b/	-wi-
+8e	-li
+=11	=11
+16f#	przed
+16a	sie-
+8g#	-nią
+8b	o-
+=12	=12
+4e	-bo-
+8e}	-je.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Pamiętaj Jasiniu
+!!na wyroki swoje,
+!!cośmy se mówili
+!!przed sienią oboje.
+!!@VERSE:
+!!2. Cośmy se mówili
+!!i Pan Jezus z nami,
+!!jak my się wiązali
+!!swojemi słowami.
+!!@VERSE:
+!!3. Jak'em cię związała
+!!to ci i dotrzymám;
+!!ino mnie to dręczy
+!!ze majątku nimám.
+!!@VERSE:
+!!4. Choć majątku nimasz,
+!!o to się nie troszczę;
+!!choć go inne mają,
+!!to im nie zazdroszczę.
+!!@VERSE:
+!!5. Bo majątek zginie
+!!i uroda spłynie,
+!!a stoji poćciwość
+!!przy mojéj dziewczynie.
+!!@VERSE:
+!!6. Kiedy jest poćciwość
+!!mniéj majątku trzeba;
+!!ubędzie nám ziemi,
+!!przybędzie nám nieba.
+!!@@END: VERSES
+!!!role-singer: Engaged couple
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=158 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 142} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 142}
 !!!page: 142
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

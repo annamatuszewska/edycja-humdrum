@@ -3,64 +3,74 @@
 !!!source: DWOK18
 !!!id: 18180
 !!!signature: 1818000000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{8cc
-8ee
-8dd
-=2
-4ee
-8b
-=3
-16dd
-16dd
-4b}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+{8cc	Gorza-
+8ee	.
+8dd	-ła
+=2	=2
+4ee	lipka
+8b	.
+=3	=3
+16dd	i
+16dd	jawór,
+4b}	.
 !!LO:LB:g=esac
-=4
-{8cc
-8ee
-8dd
-=5
-4ee
-8b
-=6
-16cc
-16ee
-4b}
+=4	=4
+{8cc	kajześ
+8ee	.
+8dd	sie
+=5	=5
+4ee	Jasiu
+8b	.
+=6	=6
+16cc/L	zaba-
+16ee/J	.
+4b}/	-wiuł?
 !!LO:LB:g=esac
-=7
-{8e
-16g#
-16e
-8g#
-=8
-4a
-8cc
-=9
-16b
-16dd
-4ee}
+=7	=7
+{8e	Za-
+16g#L	-ba-
+16eJ	.
+8g#	-wi-
+=8	=8
+4a	-łem
+8cc/	sie
+=9	=9
+16b/L	u
+16dd/J	Zosie,
+4ee}/	.
 !!LO:LB:g=esac
-=10
-{8e
-16g#
-16e
-8g#
-=11
-4a
-8a
-=12
-16b
-16g#
-4a}
-==
-*-
+=10	=10
+{8e	pa-
+16g#L	-sła
+16eJ	.
+8g#	ko-
+=11	=11
+4a\	-ni-
+8a\	-ki
+=12	=12
+16b	na
+16g\#	rosie.
+4a}\	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Gorzała lipka i jawór,
+!!kajześ sie Jasiu zabawiuł?
+!!Zabawiłem sie u Zosie,
+!!pasła koniki na rosie.
+!!@@END: VERSES
+!!!role-singer: Boy
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=134 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 118} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 118}
 !!!page: 118
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

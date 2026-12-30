@@ -3,95 +3,132 @@
 !!!source: DWOK18
 !!!id: 18230b
 !!!signature: 18230b0000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16g
-8b
-8b
-=2
-16a
-16b
-8cc
-8cc
-=3
-16b
-16b
-8dd
-8b
-=4
-16b
-16a
-4a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	Mo-
+16g	-ja
+8b	panno
+8b	.
+=2	=2
+16a\	Mary-
+16b	.
+8cc	-jan-
+8cc	-no
+=3	=3
+16b	będzies
+16b	.
+8dd	w_kar-
+8b	-ty
+=4	=4
+16bL	gra-
+16a\J	.
+4a}\	-ła?
 !!LO:LB:g=esac
-=5
-{16g
-16g
-8b
-8b
-=6
-16a
-16b
-8cc
-8cc
-=7
-16b
-16b
-16dd
-16b
-16g
-16b
-=8
-16dd
-16cc
-4a}
+=5	=5
+{16g	Mo-
+16g	-ja
+8b	panno
+8b	.
+=6	=6
+16a\	Mary-
+16b	.
+8cc	-jan-
+8cc	-no
+=7	=7
+16b	będzies
+16b	.
+16ddL/	w_kar-
+16b/	.
+16g	.
+16b/J	-ty
+=8	=8
+16dd/L	gra-
+16cc/J	.
+4a}	-ła?
 !!LO:LB:g=esac
-=9
-{8a
-4a
-=10
-16a
-16g
-16f#
-16e
-8d
-=11
-8g
-4g
-=12
-16g
-16a
-16b
-16cc
-8dd}
+=9	=9
+{8a	Hej,
+4a	hej
+=10	=10
+16a	powiedzze
+16g	.
+16f#	.
+16e	mi
+8d	jak?
+=11	=11
+8g	Hej,
+4g	hej
+=12	=12
+16g	powiedzze
+16a	.
+16b	.
+16cc	mi
+8dd}	jak?
 !!LO:LB:g=esac
-=13
-{16b
-16b
-8.dd
-16cc
-=14
-16b
-16b
-8dd
-8g
-=15
-16b
-16a
-8cc
-8f#
-=16
-16a
-16g
-4g}
-==
-*-
+=13	=13
+{16b	A
+16b	ty
+8.dd	pa-
+16cc	-nie
+=14	=14
+16b	ka-
+16b	-pi-
+8dd	-ta-
+8g\	-nie
+=15	=15
+16b/	nie
+16a	bę-
+8cc	-dę
+8f#\	u-
+=16	=16
+16aL	-mia-
+16gJ	.
+4g}	-ła.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Moja panno Maryjanno,
+!!będzies w karty grała?
+!!A ty panie kapitanie,
+!!nie będę umiała.
+!!Hej, hej, powiedzże mi jak? [:]
+!!a ty panie kapitanie,
+!!nie będę umiała.
+!!@VERSE:
+!!2. Moja panno Maryjanno,
+!!ja nauczę ciebie.
+!!A ty panie kapitanie,
+!!ja nie proszę ciebie.
+!!Hej, hej, powiedz i t. d.
+!!@VERSE:
+!!3. Moja panno Maryjanno,
+!!będziesz się czesała?
+!!A ty panie kapitanie
+!!ja niemam grzebienia.
+!!Hej, hej, powiedzże i t. d.
+!!@VERSE:
+!!4. Moja panno Maryjanno,
+!!dam perłowy tobie.
+!!A ty panie kapitanie,
+!!jedź do wdowy sobie.
+!!Hej, hej, powiedzże mi jak?
+!!a ty panie kapitanie,
+!!nie będę umiała.
+!!@@END: VERSES
+!!!role-singer: Girl, Boy
+!!!role-listener: Girl, Boy
+!!!singer-sex: Female, Male
+!!@@BEGIN:
+!!@COMMENTARY: (Może się odnosić do jakiéj gry).
+!!@@END:
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=153 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 137} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 137}
 !!!page: 137
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

@@ -3,61 +3,78 @@
 !!!source: DWOK18
 !!!id: 18192
 !!!signature: 1819200000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8g
-8b
-8cc#
-=2
-4dd
-8a
-=3
-16g
-16b
-4a
-=4
-8g
-8b
-8cc#
-=5
-4dd
-16cc#
-16a
-=6
-16g
-16b
-4a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8g	1._Gorza-
+8b	.
+8cc#	-ła
+=2	=2
+4dd	lip-
+8a\	-ka
+=3	=3
+16g	i
+16b	jawór,
+4a	.
+=4	=4
+8g	oj
+8b	kajś
+8cc#	sie
+=5	=5
+4dd/	Ja-
+16cc/L#	-siu
+16aJ	.
+=6	=6
+16g	za-
+16b	-bawiuł.
+4a}\	.
 !!LO:LB:g=esac
-=7
-{8d
-8f#
-8g#
-=8
-4a
-8g
-=9
-16b
-16cc#
-4dd
-=10
-8cc
-8a
-8a
-=11
-4b
-8a
-=12
-16g
-16b
-4g}
-==
-*-
+=7	=7
+{8d	2._Zaba-
+8f#	.
+8g#	-wi-
+=8	=8
+4a	-łem
+8gn	sie
+=9	=9
+16b	u
+16cc#	Kasie,
+4dd	.
+=10	=10
+8ccn	pa-
+8a\	-sła
+8a\	ko-
+=11	=11
+4b	-ni-
+8a	-ki
+=12	=12
+16g	na
+16b	ro-
+4g}	-sie.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Gorzała lipka i jawór,
+!!oj kajś sie Jasiu zabawiuł.
+!!@VERSE:
+!!2. Zabawiłem sie u Kasie,
+!!pasła koniki na rosie.
+!!@VERSE:
+!!3. Gorzała lipa, gorzała,
+!!dziewczyna pod nią leżała.
+!!@VERSE:
+!!4. Iskierki na nie padały,
+!!przez fartuszek ją sparzały.
+!!@@END: VERSES
+!!!role-singer: Narrator, Single Boy
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=136 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 120} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 120}
 !!!page: 120
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

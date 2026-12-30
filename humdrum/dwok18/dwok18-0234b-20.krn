@@ -9,29 +9,30 @@
 *G:
 *M3/4
 =1
-{16g
+!LO:TX:a:t=Skrzypek.
+{16gL
 16a
-8b
-8dd
-8cc#
+8b/J
+8ddL
+8cc#J
 4d
 =2
-8f#
-8a
+8f#L
+8aJ
+8gL
 8g
-8g
 8f#
-8d
+8dJ
 =3
-16g
+16gL
 16a
-8b
-8dd
-8cc#
+8b/J
+8ddL
+8cc#J
 4d
 =4
-8f#
-8a
+8f#L
+8aJ
 2g}
 ==
 *-
@@ -40,3 +41,5 @@
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=155 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 139} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 139}
 !!!page: 139
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

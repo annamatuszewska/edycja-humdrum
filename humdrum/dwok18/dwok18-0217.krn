@@ -3,55 +3,85 @@
 !!!source: DWOK18
 !!!id: 18217
 !!!signature: 1821700000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{8a
-8cc
-8b
-=2
-16dd
-32cc
-32b
-8a
-8g#
-=3
-8a
-8cc
-8b
-=4
-16dd
-32cc
-32b
-8a
-8g#}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+{8a\	Oj
+8cc	siedmiu
+8b	.
+=2	=2
+16dd	kawa-
+32ccL	.
+32bJ	.
+8a	-lerów,
+8g#	.
+=3	=3
+8a\	da
+8cc	miała
+8b	.
+=4	=4
+16dd	ja
+32cLc	.
+32bJ	.
+8a	miała,
+8g#}	.
 !!LO:LB:g=esac
-=5
-{8a
-8cc
-8b
-=6
-16dd
-16ee
-8ff#
-8g#
-=7
-8a
-8cc
-8b
-=8
-16dd
-32cc
-32b
-8a
-8g#}
-==
-*-
+=5	=5
+{8a	oj
+8cc	kazde-
+8b	.
+=6	=6
+16dd	-mu
+16ee	kazde-
+8ff#	.
+8g#	-mu
+=7	=7
+8a	da
+8cc	poda-
+8b	.
+=8	=8
+16dd	-ru-
+32ccL	-nek
+32bJ	.
+8a	da-
+8g#}	-ła.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj siedmiu kawalerów,
+!!da miała ja miała,
+!!oj kazdemu kazdemu
+!!da podarunek dała.
+!!@VERSE:
+!!2. Oj dałam-ci jednemu
+!!da i srébny pas,
+!!oj zeby się ozenił
+!!da i bo mu cas.
+!!@VERSE:
+!!3. Oj dałam-ci drugiemu
+!!da opaloną kulę,
+!!oj dałam-ci trzeciemu
+!!da z wysyciem kosulę.
+!!@VERSE:
+!!4. Oj dałam-ci cwartemu
+!!da rokitową rózgę;
+!!oj dałamci piątemu
+!!da konika i uzdę.
+!!@VERSE:
+!!5. Oj dałam-ci sóstemu
+!!da złoty pie(r)ścionecek;
+!!oj dałam-ci siódmemu
+!!da ruciany wiánecek.
+!!@@END: VERSES
+!!!role-singer: Girl
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=147 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 131} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 131}
 !!!page: 131
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

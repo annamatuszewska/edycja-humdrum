@@ -3,49 +3,68 @@
 !!!source: DWOK18
 !!!id: 18225
 !!!signature: 1822500000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=1
-{8g
-8b
-4.dd
-8b
-=2
-8dd
-8dd
-4.dd
-8b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/4	*
+=1	=1
+{8g	Przysy-
+8b	.
+4.dd	-ła-
+8b	-ła,
+=2	=2
+8dd	przysy-
+8dd	.
+4.dd	-ła-
+8b}	-ła,
 !!LO:LB:g=esac
-=3
-{8dd
-8dd
-4cc
-8a
-8b
-=4
-8g
-8g
-8g
-8b
-8dd
-8b
-=5
-8ee
-8dd
-4cc
-8a
-8f#
-=6
-8g
-8b
-2b}
-==
-*-
+=3	=3
+{8dd	przysy-
+8dd	.
+4cc	-ła-
+8a\L	-ła
+8bJ	.
+=4	=4
+8g	na-
+8g	-dobna
+8g	dziewcyna
+8b	.
+8dd	.
+8b	.
+=5	=5
+8ee	ze-
+8dd	-by
+4cc	sie
+8aL	z_nią
+8f#J	.
+=6	=6
+8g	o-
+8b	-ze-
+2b}	-nił.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Przysyłała, przysyłała,
+!!przysyłała nadobna dziewcyna
+!!zeby sie z nią ozenił.
+!!@VERSE:
+!!2. To-ć ja bidny parobecek,
+!!na mnie przysed taki cięzki rocek,
+!!cémze bym ją wyzywił?
+!!@VERSE:
+!!3. K'sobie od siebie, dziewcyno,
+!!k'sobie, od siebie,
+!!boś ty sama do mnie przysyłała
+!!nie ja do ciebie.
+!!@@END: VERSES
+!!!role-singer: Boy
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=150 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 134} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 134}
 !!!page: 134
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-24

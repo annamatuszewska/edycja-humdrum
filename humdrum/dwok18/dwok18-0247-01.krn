@@ -3,51 +3,85 @@
 !!!source: DWOK18
 !!!id: 18247
 !!!signature: 1824700001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16a
-8b
-8cc
-=2
-16b
-16a
-8b
-8g
-=3
-16a
-16b
-8cc
-8b
-=4
-4.a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16g	A
+16a	ty
+8b	pta-
+8cc	-sku
+=2	=2
+16b	kregu-
+16a\	.
+8b	-la-
+8g\	-sku
+=3	=3
+16a\	wy-
+16b	-so-
+8cc	-ko
+8b	la-
+=4	=4
+4.a}	-tas,
 !!LO:LB:g=esac
-=5
-{16f#
-16f#
-8a
-8a
-=6
-16b
-16a
-8f#
-8d
-=7
-16f#
-16g
-8b
-8a
-=8
-4g}
-8r
-==
-*-
+=5	=5
+{16f#	a
+16f#	powiedz
+8a	.
+8a	mi
+=6	=6
+16b	no-
+16a\	-wi-
+8f#\	-ne-
+8d\	-ckę
+=7	=7
+16f#	które
+16g	.
+8b	tam
+8a\	sły-
+=8	=8
+4g}	-chał.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. A ty ptasku kregulasku
+!!wysoko latas,
+!!a powiedz mi nowineckę
+!!które tam słychał.
+!!@VERSE:
+!!2. Jeden wiedzie, drugi wiedzie,
+!!trzeciemu i zal,
+!!cwarty siedzi na róg stoła:
+!!nie będe ji miał?
+!!@VERSE:
+!!3. Piąty siedzi w okienecku:
+!!pojadę za nią,
+!!będe ji sie przypatrywał
+!!cy będzie panią.
+!!@VERSE:
+!!4. Jużci ona panią, panią,
+!!między paniami,
+!!najśliczniejsy miesiącycek
+!!między gwiezdami.
+!!@VERSE:
+!!5. Przyklęknęła do óntorza
+!!jak różowy kwiat,
+!!siwe ocka zapłakała —
+!!zawiązany świat.
+!!@VERSE:
+!!6. A ón siedzi se pod chórem
+!!między chopami,
+!!jako gawron w carnym lesie
+!!między krukami.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=159 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 143-144} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, pp. 143-144}
 !!!page: 143-144
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

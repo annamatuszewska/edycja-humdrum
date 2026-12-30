@@ -3,50 +3,66 @@
 !!!source: DWOK18
 !!!id: 18238
 !!!signature: 1823800000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16dd
-16dd
-8ee
-8dd
-=2
-16dd
-16dd
-8ee
-8dd
-=3
-16dd
-16dd
-8cc#
-8a
-=4
-4.dd}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16dLd/	1._Ctery
+16dd/J	.
+8ee/L	latka
+8dd/J	.
+=2	=2
+16dd/L	wiernie
+16dd/J	.
+8ee/L	służył
+8dd/J	.
+=3	=3
+16dd/L	gospodarzo-
+16dd/J	.
+8cc#i/L	.
+8aJ	.
+=4	=4
+4.d/d}	wi,
 !!LO:LB:g=esac
-=5
-{16g
-16g
-8f#
-8e
-=6
-16d
-16d
-8e
-8d
-=7
-16d
-16d
-8f#
-8a
-=8
-4.g}
-==
-*-
+=5	=5
+{16g\	siecke
+16g\	.
+8f#\	rzezał,
+8e\	.
+=6	=6
+16d\	nie
+16d\	wiecerzał,
+8e\	.
+8d\	.
+=7	=7
+16d\	niechze
+16d\	.
+8f#\	sam
+8a\	po-
+=8	=8
+4.g\}	-wi.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Ctery latka wiernie służył gospodarzowi,
+!!siecke rzezał, nie wiecerzał, niechze sam powi.
+!!@VERSE:
+!!2. Podusecka, pierzynecka na łózku lezy,
+!!kosulecka j-aftowana, gdyby śnig biała.
+!!(v. jak-ci nalezy).
+!!@VERSE:
+!!3. Przysed Bartos do matusi, dostał dziewcyny,
+!!a já płace, nieborácek z własny przycyny.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
+!!!RDF**kern: i = editorial accidental
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=156 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 140} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 140}
 !!!page: 140
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

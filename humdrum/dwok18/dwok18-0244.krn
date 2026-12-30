@@ -3,51 +3,67 @@
 !!!source: DWOK18
 !!!id: 18244
 !!!signature: 1824400000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8b
-8dd
-8cc#
-8ee
-=2
-8.dd
-16cc
-16b
-16a
-8g
-=3
-8b
-8dd
-8cc#
-8ee
-=4
-2dd}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+{8b	1._Je-
+8dd	-no
+8cc#	mię
+8ee	szy-
+=2	=2
+8.dd	-dzisz
+16ccn	Ja-
+16b/L	-sień-
+16aJ	.
+8g	-ko,
+=3	=3
+8b	je-
+8dd	-no
+8cc#	mię
+8ee	szy-
+=4	=4
+2dd}	-dzisz,
 !!LO:LB:g=esac
-=5
-{8dd
-8b
-8cc
-8a
-=6
-8.b
-16a
-8g
-8b
-=7
-8e
-8g
-8f#
-8a
-=8
-2g}
-==
-*-
+=5	=5
+{8dd	ej
+8b	bo
+8ccn	ty
+8a\	mię
+=6	=6
+8.b	wte-
+16a\	-dy
+8g\	ko-
+8b	-chasz,
+=7	=7
+8e	kiedy
+8g	.
+8f#	mię
+8a	wi-
+=8	=8
+2g}	-dzisz.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Jeno mię szydzisz Jasieńko,
+!!jeno mię szydzisz,
+!!ej bo ty mię wtedy kochasz,
+!!kiedy mię widzisz.
+!!@VERSE:
+!!2. Nie szydzę cię moja Zuziu,
+!!nie nie nie szydzę,
+!!boć cię zawdy kocham Zuziu
+!!choć cię nie widzę.
+!!@@END: VERSES
+!!!role-singer: Mistress, Lover
+!!!role-listener: Lover, Mistress
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=158 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 142} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 142}
 !!!page: 142
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-25

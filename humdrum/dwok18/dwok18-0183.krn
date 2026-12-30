@@ -3,56 +3,66 @@
 !!!source: DWOK18
 !!!id: 18183
 !!!signature: 1818300000
-**kern
-*clefG2
-*k[f#c#]
-*D:
-*M3/8
-=1
-{8dd
-8a
-8cc#
-=2
-16dd
-16cc#
-16a
-16a
-16cc#
-16ee
-=3
-8dd
-8a
-8b
-=4
-16g
-16f#
-8d
-8e}
+**kern	**text
+*clefG2	*
+*k[f#c#]	*
+*D:	*
+*M3/8	*
+=1	=1
+{8dd/L	Da
+8a	warkoc-
+8cc#/J	.
+=2	=2
+16dd/L	-ku
+16cc#/J	warkoc-
+16aL	.
+16a	.
+16cc/#	-ku,
+16ee/J	.
+=3	=3
+8dd	da
+8a\	drobnom
+8b	.
+=4	=4
+16g	cię
+16f#	plata-
+8d	.
+8e}	-ła,
 !!LO:LB:g=esac
-=5
-{8d
-8f#
-8g
-=6
-16g
-16b
-8a
-8cc#
-=7
-8dd
-16a
-16g
-16b
-16g
-=8
-16g
-16f#
-8d
-8e}
-==
-*-
+=5	=5
+{8d\	da
+8f#\	jak
+8g\	mi
+=6	=6
+16g\	cię
+16b	ustrzy-
+8a\	.
+8cc#	-gą,
+=7	=7
+8dd	da
+16aL	bę-
+16g	.
+16b/	-dę
+16gJ	.
+=8	=8
+16g	cię
+16f#	płaka-
+8d	.
+8e}	-ła.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Da warkocku warkocku,
+!!da drobnom cię platała,
+!!da jak mi cię ustrzygą,
+!!da będę cię płakała.
+!!@@END: VERSES
+!!!role-singer: Girl
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=134 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 118} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 118}
 !!!page: 118
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23
