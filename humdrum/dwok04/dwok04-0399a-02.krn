@@ -3,213 +3,227 @@
 !!!source: DWOK04
 !!!id: K0399a
 !!!signature: 0439900002
-**kern
-*clefG2
-*k[b-]
-*F:
-*M3/8
-=1
-{8f
-8a
-8cc
-=2
-16dd
-16b-
-8g
-8cc
-=3
-8f
-8a
-8cc
-=4
-16dd
-16b-
-8g
-8f}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M3/8	*
+=1	=1
+{8f	Oj
+8a	na
+8cc/	pij-
+=2	=2
+16dd	-my
+16b-	się
+8g	wujku,
+8cc	.
+=3	=3
+8f	da
+8a	zie-
+8cc	-le-
+=4	=4
+16dd	-ni
+16b-	się
+8g	w_pólku.
+8f}	.
 !!LO:LB:g=esac
-=5
-{8f
-8a
-8a
-=6
-16g
-16b-
-8g
-8cc
-=7
-8f
-8a
-8a
-=8
-16g
-16b-
-8g
-8f}
+=5	=5
+{8f	Oj
+8a	na
+8a	po-
+=6	=6
+16g	-lu
+16b-/	kumo-
+8g	.
+8cc	-sza,
+=7	=7
+8f	a
+8a	w_stodo-
+8a	.
+=8	=8
+16g	-le
+16b-/	i
+8g	kło-
+8f}	-s
 !!LO:LB:g=esac
-=9
-{16b-
-32dd
-32ee-
-8ff
-8ff
-=10
-16gg
-16ee-
-8cc
-8ff
-=11
-16b-
-32dd
-32ee-
-8ff
-8ff
-=12
-16gg
-16ee-
-8cc
-8a}
+=9	=9
+*k[b-e-]	*
+{16b-	.
+32dd/L	.
+32ee-/J	.
+8ffL	.
+8ffJ	.
+=10	=10
+16ggL	.
+16ee-J	.
+8ccL	.
+8ffJM	.
+=11	=11
+16b-	.
+32dd/L	.
+32ee-/J	.
+8ffL	.
+8ffJ	.
+=12	=12
+16ggL	.
+16ee-J	.
+8ccL	.
+8aJ}	.
 !!LO:LB:g=esac
-=13
-{16b-
-32dd
-32cc
-8b-
-8b-
-=14
-32a
-32b-
-32cc
-32dd
-8ff
-8cc
-=15
-32b-
-32cc
-32dd
-32cc
-8b-
-8b-
-=16
-32dd
-32ee-
-32ff
-32ee-
-8cc
-8a}
+=13	=13
+{16b-L	.
+32dd/	.
+32ccJ	.
+8b-L	.
+8b-J	.
+=14	=14
+32aL	.
+32b-/	.
+32cc/	.
+32dd/J	.
+8ffL	.
+8ccJ	.
+=15	=15
+32b-L	.
+32cc	.
+32dd	.
+32ccJ	.
+8b-L	.
+8b-J	.
+=16	=16
+32ddL	.
+32ee-	.
+32ff	.
+32ee-J	.
+8ccL	.
+8a\J}	.
 !!LO:LB:g=esac
-=17
-{16b-
-32dd
-32ee-
-8ff
-8ff
-=18
-8gg
-32ff
-32ee-
-16cc
-16gg
-32cc
-32a
-=19
-16b-
-32dd
-32ee-
-8ff
-8ff
-=20
-8gg
-8dd
-32dd
-32cc
-16a}
+=17	=17
+{16b-L	.
+32dd	.
+32ee-J	.
+8ff	.
+8ff	.
+=18	=18
+8gg;	.
+32ffL	.
+32ee-	.
+16ccJ	.
+16gg	.
+32cc/L	.
+32aJ	.
+=19	=19
+16b-L	.
+32dd	.
+32ee-J	.
+8ffL	.
+8ffJ	.
+=20	=20
+8ggL	.
+8ddJ	.
+8ee-q	.
+32ddL	.
+32cc	.
+16a}\J	.
 !!LO:LB:g=esac
-=21
-{8b-
-32b-
-32a
-16g
-16f
-16f
-=22
-8f
-32g
-32a
-16cc
-16ff
-16cc
-=
-8b-
-24b-
-24a
-24g
-16f
-16f
-=23
-16f
-16g
-16a
-16cc
-32b-
-32a
-16f}
+=21	=21
+{8b-	.
+32b-/L	.
+32a	.
+16gJ	.
+16fL	.
+16fJ	.
+=22	=22
+8f	.
+32gL	.
+32a	.
+16cc/J	.
+16ff/L	.
+16cc/J	.
+=23	=23
+8b-	.
+*Xtuplet	.
+24b-/L	.
+24a	.
+24gJ	.
+16fL	.
+16fJ	.
+=24	=24
+16fL	.
+16g	.
+16a	.
+16cc/J	.
+32b-/L	.
+32a	.
+16fJ}	.
 !!LO:LB:g=esac
-=24
-{16f
-16a
-8g
-8g
-=
-24a
-24b-
-24dd
-8dd
-8cc
-=25
-32b-
-32a
-32g
-32a
-8g
-8g
-=26
-32f
-32g
-32a
-32b-
-8f
-8f}
+=25	=25
+{16fL	.
+16aJ	.
+8gL	.
+8gJ	.
+=26	=26
+24a\L	.
+24b-	.
+24ddJ	.
+8ddL	.
+8ccJ	.
+=27	=27
+32b-/L	.
+32a	.
+32g	.
+32aJ	.
+8gL	.
+8b-q	.
+8gJ	.
+=28	=28
+32fL	.
+32g	.
+32a	.
+32b-/J	.
+8fL	.
+8fJ}	.
 !!LO:LB:g=esac
-=
-{24c
-24f
-24a
-8g
-8g
-=27
-16a
-16a
-16dd
-16cc
-8dd
-=28
-32b-
-32a
-32g
-32f
-8g
-8g
-=29
-32f
-32g
-32a
-32b-
-8f
-8f}
-==
-*-
+=29	=29
+{24cL	.
+24f	.
+24aJ	.
+8gL	.
+8gJ	.
+=30	=30
+16aL	.
+16aJ	.
+16ddL	.
+16cc	.
+8ddJ	.
+=31	=31
+32cc/L	.
+32b-/	.
+32a	.
+32fJ	.
+8gL	.
+8gJ	.
+=32	=32
+32fL	.
+32g	.
+32a	.
+32b-/J	.
+8fL	.
+8fJ}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Oj na pijmy się wujku,
+!!da zieleni się w pólku.
+!!Oj na polu kumosza,
+!!a w stodole i kłosa.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=245 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 231} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 231}
 !!!page: 231
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-04

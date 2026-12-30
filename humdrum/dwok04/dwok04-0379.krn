@@ -3,79 +3,90 @@
 !!!source: DWOK04
 !!!id: K0379
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8dd
-8dd
-8dd
-8dd
-=2
-8b
-8dd
-8dd
-8cc
-=3
-8b
-8b
-16dd
-16cc
-8b
-=4
-8b
-8g
-16g
-16f#
-8d}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+{8dd	Py-
+8dd	-ta-
+8dd	-ła
+8dd	się
+=2	=2
+8b	matka
+8dd	.
+8dd	córy:
+8cc	.
+=3	=3
+8b	nie
+8b	tańcował
+16ddL	.
+16ccJ	.
+8b	.
+=4	=4
+8b/	z_tobą
+8g	.
+16gL	któ-
+16f#J	.
+8d}	-ry?
 !!LO:LB:g=esac
-=5
-{8d
-8f#
-8g
-8a
-=6
-8d
-16b
-16a
-4g
-=7
-8b
-8dd
-8cc
-8b
-=8
-8g
-8f#
-4d}
+=5	=5
+{8dL	Tańco-
+8f#	.
+8g	-wał
+8aJ	O-
+=6	=6
+8dL	-drzykiecka,
+16b/	.
+16aJ	.
+4g	.
+=7	=7
+8b	nawracał
+8dd	.
+8cc	.
+8b	od
+=8	=8
+8g	przypiecka.
+8f#	.
+4d}	.
 !!LO:LB:g=esac
-=9
-{8d
-8f#
-8g
-8a
-=10
-8d
-16b
-16a
-4g
-=11
-16a
-16b
-8ee
-16dd
-16cc
-8b
-=12
-8g
-8f#
-4d}
-==
-*-
+=9	=9
+{8dL	.
+8f#	.
+8g	.
+8aJ	.
+=10	=10
+8dL	.
+16b/	.
+16aJ	.
+4g	.
+=11	=11
+16a\L	.
+16b	.
+8eeJ	.
+16ddL	.
+16cc	.
+8bJ	.
+=12	=12
+8gML	.
+8f#J	.
+4d}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Pytała się matka córy:
+!!nie tańcował z tobą który?
+!!Tańcował Odrzykiecka,
+!!nawracał od przypiecka.
+!!@@END: VERSES
+!!!role-singer: Narrator, Daughter
+!!!role-listener: Mother
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=235 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 221} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 221}
 !!!page: 221
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-01

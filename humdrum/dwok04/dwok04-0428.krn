@@ -3,57 +3,68 @@
 !!!source: DWOK04
 !!!id: K0428
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16cc
-16ee
-8dd
-8b
-=2
-8ff#
-8aa
-16gg
-16ee
-=3
-16cc
-16ee
-8dd
-16b
-16g
-=4
-16a
-16f#
-4g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16cc	Oj
+16ee	dziewczyno
+8ddM	.
+8b	.
+=2	=2
+8ff#	ko-
+8aa	-chana,
+16ggL	.
+16eeJ	.
+=3	=3
+16cc	z_tysiącaś
+16ee	.
+8dd	.
+16b/L	wy-
+16gJ	.
+=4	=4
+16aL	-bra-
+16f#J	.
+4g}	-na,
 !!LO:LB:g=esac
-=5
-{16cc
-16cc
-8dd
-16b
-16g
-=6
-16a
-16a
-8g
-8gg
-=7
-16ee
-16ee
-8dd
-16b
-16g
-=8
-16a
-16f#
-4g}
-==
-*-
+=5	=5
+{16cc	da
+16cc	od
+8ddM	ser-
+16b/L	-caś
+16gJ	.
+=6	=6
+16a	nie
+16a	odję-
+8g	.
+8gg	-ta,
+=7	=7
+16ee	do
+16ee	buzi
+8dd	.
+16b/L	przy-
+16gJ	.
+=8	=8
+16aL	-tknię-
+16f#J	.
+4g}	-ta.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Oj dziewczyno kochana,
+!!z tysiącaś wybrana,
+!!da od sercaś nie odjęta,
+!!do buzi przytknięta.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=261 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 247} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 247}
 !!!page: 247
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-07

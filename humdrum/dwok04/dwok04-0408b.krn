@@ -3,112 +3,129 @@
 !!!source: DWOK04
 !!!id: K0408b
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16b
-8dd
-8dd
-=
-8ee
-24dd
-24cc
-24b
-16a
-16ee
-=
-8dd
-8dd
-24cc
-24dd
-24ee
-=
-8dd
-24cc
-24b
-24a
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Odsibka	!
+{16g\L	Brząka-
+16bJ	.
+8dd	.
+8cc#q	.
+8dd	-ły
+=2	=2
+8ee	na-
+*Xtuplet	*
+24ddL	-leszni-
+24cc	.
+24bJ	.
+16a	.
+16ee	-ki
+=3	=3
+8dd	brząka-
+8cc#q	.
+8dd	.
+24ccL	-ły
+24dd	.
+24eeJ	.
+=4	=4
+8dd	i
+24ccL	cu-
+24b	.
+24a\J	.
+8g}\	-gle,
 !!LO:LB:g=esac
-=2
-{16d
-16g
-8b
-16dd
-16a
-=3
-16g
-16b
-8dd
-8a
-=4
-16d
-16g
-8b
-16dd
-16a
-=5
-8.g
-16b
-16a
-16f#}
+=5	=5
+{16d	Zalica-
+16g	.
+8b/	.
+16dd	-łem
+16a\	się
+=6	=6
+16g	cztéry
+16b	.
+8dd	latka
+8a\	.
+=7	=7
+16d	wszystko
+16g	.
+8b	o-
+16dLd	-błu-
+16a\J	.
+=8	=8
+8.g	-dnie,
+16b/	obłudnie.
+16a	.
+16f#}	.
 !!LO:LB:g=esac
-=
-{16d
-16g
-8b
-24dd
-24cc
-24a
-=6
-16b
-8dd
-16ee
-16a
-16f#
-=7
-16e
-16cc
-8a
-16f#
-16d
-=8
-16b
-8dd
-16ee
-16a
-16f#
-=9
-16ee
-16cc
-8a
-16f#
-16d}
+=9	=9
+{16dL	.
+16gJ	.
+8bL	.
+24dd	.
+24cc	.
+24a\J	.
+=10	=10
+16bL	.
+8dd	.
+16eeJ	.
+16aL	.
+16f#J	.
+=11	=11
+16eL	.
+16cc/J	.
+8aL	.
+16f#	.
+16dJ	.
+=12	=12
+16bL	.
+8dd	.
+16eeJ	.
+16aL	.
+16f#J	.
+=13	=13
+16eL	.
+16cc/J	.
+8aL	.
+16f#	.
+16dJ}	.
 !!LO:LB:g=esac
-=10
-{8.g
-16b
-16a
-16f#
-=
-24e
-24f#
-24a
-8b
-16f#
-16d
-=11
-8.g
-16a
-16b
-16g}
-==
-*-
+=14	=14
+{8.gL	.
+16b/J	.
+16aL	.
+16f#J	.
+=15	=15
+24eL	.
+24f#	.
+24aJ	.
+8b/L	.
+16f#	.
+16dJ	.
+=16	=16
+8.gL	.
+16aJ	.
+16b/L	.
+16g}J	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Brząkały naleszniki
+!!brząkały i cugle,
+!!Zalicałem się cztéry latka
+!!wszystko obłudnie, obłudnie(1).
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!singer-sex: Male
+!!@@BEGIN:
+!!@COMMENTARY: (1) 	łudząc się
+!!@@END:
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=251 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 237} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 237}
 !!!page: 237
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-05

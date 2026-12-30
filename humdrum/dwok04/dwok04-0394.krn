@@ -3,176 +3,194 @@
 !!!source: DWOK04
 !!!id: K0394
 !!!signature:
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8cc
-8b
-8cc
-8dd
-=2
-4ee
-8dd
-8cc
-=3
-8cc
-8gg
-8ff#
-8aa
-=4
-8gg
-4g}
-8r
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Weselna.	!
+{8cc	Si-
+8b	-wy
+8cc	ko-
+8dd	-nik
+=2	=2
+4ee	si-
+8ddL	-wy,
+8ccJ	.
+=3	=3
+8cc	juz-
+8gg	-dec-
+8ff#	-ka
+8aa	dru-
+=4	=4
+8gg	-to-
+4g}	-wa,
+8r	.
 !!LO:LB:g=esac
-=5
-{8cc
-8b
-8cc
-8dd
-=6
-8ee
-8ee
-8dd
-8b
-=7
-8cc
-8b
-8a
-8ff
-=8
-4dd
-8b
-8g}
+=5	=5
+{8cc	któr-
+8b	-na
+8cc	dziwka
+8dd	.
+=6	=6
+8ee	naj-
+8ee	-ła-
+8dd	-dniej-
+8b	-sa,
+=7	=7
+8cc	to
+8b	ta
+8a\	du-
+8ff	-bel-
+=8	=8
+4dd	-to-
+8b/L	-wa,
+8g}J	.
 !!LO:LB:g=esac
-=9
-{8cc
-8b
-8cc
-8dd
-=10
-8ee
-8ee
-8dd
-8b
-=11
-8a
-8b
-8a
-8ff
-=12
-4dd
-8b
-8g}
+=9	=9
+{8cc	któr-
+8b	-na
+8cc	dziw-
+8dd	-ka
+=10	=10
+8ee	naj-
+8ee	-ła-
+8dd	-dniej-
+8b	-sa,
+=11	=11
+8a\	sel-
+8b	-ma
+8a\	du-
+8ff	-bel-
+=12	=12
+4dd	-to-
+8b/L	-wa.
+8g}J	.
 !!LO:LB:g=esac
-=13
-{8cc
-8b
-8cc
-8dd
-=14
-8ee
-8ee
-8dd
-8cc
-=15
-8gg
-8gg
-8ff#
-8aa
-=16
-8gg
-4g}
-8r
+=13	=13
+{8cc	Si-
+8b	-wy
+8cc	ko-
+8dd	-nik
+=14	=14
+8ee/L	si-
+8ee/J	.
+8ddL	-wy,
+8ccJ	.
+=15	=15
+8gg/L	juz-
+8gg/J	-dec-
+8ff#	-ka
+8aa	dru-
+=16	=16
+8gg	-to-
+4g}	-wa,
+8r	.
 !!LO:LB:g=esac
-=17
-{8cc
-8b
-8cc
-8dd
-=18
-8ee
-8ee
-8dd
-8b
-=19
-8cc
-8b
-8a
-8ff
-=20
-4dd
-16cc
-16b
-16a
-16g}
+=17	=17
+{8cc	któr-
+8b	-na
+8cc	dziwka
+8dd	.
+=18	=18
+8ee	naj-
+8ee	-ła-
+8dd	-dniej-
+8b	-sa,
+=19	=19
+8cc	to
+8b	ta
+8a\	du-
+8ff	-bel-
+=20	=20
+4dd	-to-
+16cLc	-wa,
+16b	.
+16a\	.
+16g}\J	.
 !!LO:LB:g=esac
-=21
-{8cc
-8b
-8cc
-8dd
-=22
-8ee
-8ee
-8dd
-8b
-=23
-16cc
-16a
-8b
-8a
-8ff
-=24
-4dd
-8b
-8g}
+=21	=21
+{8cc	któr-
+8b	-na
+8cc	dziw-
+8dd	-ka
+=22	=22
+8ee	naj-
+8ee	-ła-
+8dd	-dniej-
+8b	-sa,
+=23	=23
+16cc/L	sel-
+16aJ	.
+8b	-ma
+8a\	du-
+8ff	-bel-
+=24	=24
+4dd	-to-
+8b/L	-wa.
+8g}J	.
 !!LO:LB:g=esac
-=25
-{8cc
-8b
-8cc
-8dd
-=26
-2ee
-=27
-8a
-8ff
-8dd
-16b
-16g
-=28
-4gg
-16gg
-16ff
-16ee
-16dd}
+=25	=25
+{8ccL	.
+8b	.
+8cc	.
+8ddJ	.
+=26	=26
+2ee	.
+=27	=27
+8a\L	.
+8ffJ	.
+8dd	.
+16b/L	.
+16gJ	.
+=28	=28
+4gg	.
+16ggL	.
+16ff	.
+16ee	.
+16dd}J	.
 !!LO:LB:g=esac
-=29
-{8cc
-8b
-8cc
-8dd
-=30
-8ee
-8ff
-8ee
-8dd
-=31
-8g
-8ff
-8dd
-16b
-16g
-=32
-4cc}
-4r
-==
-*-
+=29	=29
+{8ccL	.
+8b	.
+8cc	.
+8ddJ	.
+=30	=30
+8eeL	.
+8ff	.
+8ee	.
+8ddJ	.
+=31	=31
+8g\L	.
+8ffJ	.
+8dd	.
+16b/L	.
+16gJ	.
+=32	=32
+4cc}	.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Siwy konik siwy,
+!!juzdecka drutowa,
+!!którna dziwka najładniejsa,
+!!to ta dubeltowa,
+!!którna dziwka najładniejsa,
+!!selma dubeltowa.
+!!Siwy konik siwy,
+!!juzdecka drutowa,
+!!którna dziwka najładniejsa,
+!!to ta dubeltowa,
+!!którna dziwka najładniejsa,
+!!selma dubeltowa.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=242 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 228} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 228}
 !!!page: 228
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-04

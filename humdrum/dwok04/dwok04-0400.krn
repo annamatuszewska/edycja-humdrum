@@ -3,223 +3,262 @@
 !!!source: DWOK04
 !!!id: K0400
 !!!signature:
-**kern
-*clefG2
-*k[f#c#]
-*D:
-*M3/8
-=1
-{8e
-16g
-16f#
-16g
-16b
-=2
-16dd
-16cc#
-8a
-8dd
-=3
-8e
-16g
-16f#
-16g
-16b
-=4
-16dd
-16cc#
-8.a
-16f#}
+**kern	**text	**text	**text
+*clefG2	*	*	*
+*k[f#c#]	*	*	*
+*D:	*	*	*
+*M3/8	*	*	*
+=1	=1	=1	=1
+{8e	Do	Każ	Każ
+16gL	ciebie	my	my
+16f#J	.	.	.
+16g	jadę	otworzyć	otworzyć
+16b/	.	.	.
+=2	=2	=2	=2
+16dd	.	.	.
+16cc#	da	Marysia,	Marysia
+8a	ja-	.	.
+8dd	-dę,	.	.
+=3	=3	=3	=3
+8e	do	wrótka	albo
+16gL	ciebie	.	.
+16f#J	.	.	.
+16g	.	chruściane,	sama
+16b/	ja-	.	wstoń
+=4	=4	=4	=4
+16dd	-dę	.	.
+16cc#	da	chruściane.	da
+8.a	ja-	.	i
+16f#}	-dę,	.	wstoń,
 !!LO:LB:g=esac
-=5
-{8e
-16g
-16f#
-16g
-16e
-=6
-16d
-16f#
-8a
-8dd
-=7
-8dd
-16b
-16g
-16e
-16c#
-=8
-16d
-16f#
-8.a
-16f#}
+=5	=5	=5	=5
+{8e	nie	Bo	niech-że
+16gL	na	jak	.
+16f#J	żadne	.	.
+16g\	.	ty	ja
+16e\	.	my	się
+=6	=6	=6	=6
+16d	obmówisko	nie	nie
+16f#	.	otworzysz	poturam (poćyram)
+8a	.	.	.
+8cc#q	.	.	.
+8dd	.	.	.
+=7	=7	=7	=7
+8cc#q	.	.	.
+8dd	tylko	wy-	kole
+16b/L	.	-wa-	.
+16gJ	.	.	.
+16e	na	-lę	ludzkich
+16c#	ra-	ścianę	.
+=8	=8	=8	=8
+16d	-dę,	.	ścion
+16f#	na	da	da
+8.a	ra-	ścia-	i
+16f#}	-dę.	-nę.	ścion.
 !!LO:LB:g=esac
-=9
-{8e
-16g
-16f#
-16g
-16b
-=10
-16d
-16f#
-8a
-8dd
-=11
-8dd
-16b
-16g
-16e
-16c#
-=12
-16d
-16f#
-8.a
-16f#}
+=9	=9	=9	=9
+{8e	.	.	.
+16gL	.	.	.
+16f#J	.	.	.
+16gL	.	.	.
+16b/J	.	.	.
+=10	=10	=10	=10
+16d	.	.	.
+16f#	.	.	.
+8a	.	.	.
+8cc#q	.	.	.
+8dd	.	.	.
+=11	=11	=11	=11
+8cc#q	.	.	.
+8dd	.	.	.
+16b/L	.	.	.
+16gJ	.	.	.
+16e	.	.	.
+16c#	.	.	.
+=12	=12	=12	=12
+16d	.	.	.
+16f#	.	.	.
+8.a	.	.	.
+16f#}	.	.	.
 !!LO:LB:g=esac
-=13
-{8d
-8r
-16bb
-16aa
-=14
-16gg
-16ff#
-8dd
-16bb-
-16aa
-=15
-16gg
-16ff#
-8dd
-16bb
-16aa
-=
-16gg
-16ff#
-8gg
-24ee-
-24dd
-24cc}
+=13	=13	=13	=13
+{8d	.	.	.
+8r	.	.	.
+16bbL	.	.	.
+16aaJ	.	.	.
+=14	=14	=14	=14
+16ggL	.	.	.
+16ff#J	.	.	.
+8ddL	.	.	.
+16bb-	.	.	.
+16aaJ	.	.	.
+=15	=15	=15	=15
+16ggL	.	.	.
+16ff#J	.	.	.
+8ddL	.	.	.
+16bbn	.	.	.
+16aaJ	.	.	.
+=16	=16	=16	=16
+16ggL	.	.	.
+16ff#J	.	.	.
+*Xtuplet	*	*	*
+8ggL	.	.	.
+24ee-	.	.	.
+24dd	.	.	.
+24ccJ}	.	.	.
 !!LO:LB:g=esac
-=16
-{16gg
-16gg
-8.g
-16b
-=17
-16cc
-16dd
-8ee-
-16dd
-16ee-
-=18
-16gg
-16gg
-8.g
-16b
-=19
-16cc
-16dd
-8ee-
-16dd
-16cc}
+=17	=17	=17	=17
+{8ff#q	.	.	.
+16ggL	.	.	.
+8ff#q	.	.	.
+16ggJ	.	.	.
+8.gL	.	.	.
+16b/J	.	.	.
+=18	=18	=18	=18
+16ccL	.	.	.
+16ddJ	.	.	.
+8ee-MwL	.	.	.
+16dd	.	.	.
+16ee-J	.	.	.
+=19	=19	=19	=19
+8ff#q	.	.	.
+16ggL	.	.	.
+8ff#q	.	.	.
+16ggJ	.	.	.
+8.gL	.	.	.
+16b/J	.	.	.
+=20	=20	=20	=20
+16ccL	.	.	.
+16ddJ	.	.	.
+8ee-L	.	.	.
+16dd	.	.	.
+16cc}J	.	.	.
 !!LO:LB:g=esac
-=20
-{8d
-8r
-16bb
-16aa
-=21
-16gg
-16ff#
-8dd
-16bb-
-16aa
-=22
-16gg
-16ff#
-8dd
-16bb
-16aa
-=
-16gg
-16ff#
-8gg
-24ee-
-24dd
-24cc}
+=21	=21	=21	=21
+{8d	.	.	.
+8r	.	.	.
+16bbL	.	.	.
+16aaJ	.	.	.
+=22	=22	=22	=22
+16ggL	.	.	.
+16ff#J	.	.	.
+8ddL	.	.	.
+16bb-	.	.	.
+16aaJ	.	.	.
+=23	=23	=23	=23
+16ggL	.	.	.
+16ff#J	.	.	.
+8ddL	.	.	.
+16bbn	.	.	.
+16aaJ	.	.	.
+=24	=24	=24	=24
+16ggL	.	.	.
+16ff#J	.	.	.
+8ggL	.	.	.
+24ee-	.	.	.
+24dd	.	.	.
+24ccJ}	.	.	.
 !!LO:LB:g=esac
-=23
-{16gg
-16gg
-8.g
-16b
-=24
-16cc
-16dd
-8ee-
-16dd
-16ee-
-=25
-16gg
-16gg
-8.g
-16b
-=26
-16cc
-16dd
-8ee-
-16dd
-16cc}
+=25	=25	=25	=25
+{8ff#q	.	.	.
+16ggL	.	.	.
+8ff#q	.	.	.
+16ggJ	.	.	.
+8.gL	.	.	.
+16b/J	.	.	.
+=26	=26	=26	=26
+16ccL	.	.	.
+16ddJ	.	.	.
+8ee-MwL	.	.	.
+16dd	.	.	.
+16ee-J	.	.	.
+=27	=27	=27	=27
+8ff#qL	.	.	.
+16gg	.	.	.
+8ff#q	.	.	.
+16ggJ	.	.	.
+8.gL	.	.	.
+16b/J	.	.	.
+=28	=28	=28	=28
+16ccL	.	.	.
+16ddJ	.	.	.
+8ee-L	.	.	.
+16dd	.	.	.
+16cc}J	.	.	.
 !!LO:LB:g=esac
-=27
-{8.b
-16g
-16e
-16c#
-=28
-16d
-16f#
-8a
-8dd
-=29
-8dd
-16b
-16g
-16e
-16c#
-=30
-16d
-16f#
-8a
-8f#}
+=29	=29	=29	=29
+{8.b/L	.	.	.
+16gJ	.	.	.
+16eL	.	.	.
+16c#J	.	.	.
+=30	=30	=30	=30
+16dL	.	.	.
+16f#J	.	.	.
+8a\L	.	.	.
+8cc#q	.	.	.
+8ddJ	.	.	.
+=31	=31	=31	=31
+8cc#q	.	.	.
+8dd	.	.	.
+16b/L	.	.	.
+16g	.	.	.
+16e	.	.	.
+16c#J	.	.	.
+=32	=32	=32	=32
+16dL	.	.	.
+16f#J	.	.	.
+8aL	.	.	.
+8f#J}	.	.	.
 !!LO:LB:g=esac
-=31
-{8.b
-16g
-16e
-16c#
-=32
-16d
-16f#
-8a
-8dd
-=33
-8dd
-16b
-16g
-16e
-16c#
-=34
-16d
-16f#
-8a
-8f#}
-==
-*-
+=33	=33	=33	=33
+{8.b/L	.	.	.
+16gJ	.	.	.
+16eL	.	.	.
+16c#J	.	.	.
+=34	=34	=34	=34
+16dL	.	.	.
+16f#J	.	.	.
+8a\L	.	.	.
+8cc#q	.	.	.
+8ddJ	.	.	.
+=35	=35	=35	=35
+8cc#q	.	.	.
+8dd	.	.	.
+16b/L	.	.	.
+16g	.	.	.
+16e	.	.	.
+16c#J	.	.	.
+=36	=36	=36	=36
+16dL	.	.	.
+16f#J	.	.	.
+8aL	.	.	.
+8f#J}	.	.	.
+==	==	==	==
+*-	*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Do ciebie jadę da jadę,
+!!do ciebie jadę da jadę,
+!!nie na żadne obmówisko
+!!tylko na radę, na radę.
+!!@VERSE:
+!!2. Każ my otworzyć Marysia,
+!!wrótka chruściane, chruściane.
+!!Bo jak ty my nie otworzysz
+!!wywalę ścianę da ścianę.
+!!@VERSE:
+!!3. Każ my otworzyc
+!!Marysia albo sama
+!!wstoń da i wstoń,
+!!niech-że ja się nie poturam
+!!kole ludzkich ścion da i ścion.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=246 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 232} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 232}
 !!!page: 232
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-04

@@ -3,97 +3,112 @@
 !!!source: DWOK04
 !!!id: K0389
 !!!signature: 0438900000
-**kern
-*clefG2
-*k[]
-*a:
-*M2/4
-=1
-{16b
-16cc
-8ee
-8dd
-8cc
-=2
-8b
-4a}
-8r
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Krakowiak.	!
+{16bL	Jak
+16ccJ	.
+8ee	się
+8dd	bę-
+8cc	-dę
+=2	=2
+8b	że-
+4a}	-nił,
+8r	.
 !!LO:LB:g=esac
-=3
-{8g
-8g
-8.g
-16a
-=4
-8cc
-4ee}
-8r
+=3	=3
+{8g	nigdzie
+8g	.
+8.g	i-
+16a	-no
+=4	=4
+8cc	na
+4ee}	wsi,
+8r	.
 !!LO:LB:g=esac
-=5
-{16gg
-16ff
-8ee
-8.dd
-16cc
-=6
-8b
-4a}
-8r
+=5	=5
+{16ggL	Chle-
+16ffJ	.
+8ee	-ba
+8.dd	mi
+16cc	na-
+=6	=6
+8b	-pie-
+4a}	-cze,
+8r	.
 !!LO:LB:g=esac
-=7
-{8g
-8g
-8g
-8a
-=8
-8cc
-4b}
-8r
+=7	=7
+{8g	ka-
+8g	-pu-
+8g	-sty
+8a	na-
+=8	=8
+8cc	-kwa-
+4b}	-si.
+8r	.
 !!LO:LB:g=esac
-=9
-{8g
-8g
-8g
-8a
-=10
-8cc
-4b}
-8r
+=9	=9
+{8g	Ja
+8g	do
+8g	karczmy
+8a	.
+=10	=10
+8cc	cho-
+4b}	-dzę,
+8r	.
 !!LO:LB:g=esac
-=11
-{8dd
-8cc
-8.g
-16a
-=12
-8cc
-4ee}
-8r
+=11	=11
+{8dd	ja
+8cc	go-
+8.g	-rzał-
+16a	-kę
+=12	=12
+8cc	pi-
+4ee}	-ję,
+8r	.
 !!LO:LB:g=esac
-=13
-{8g
-8g
-8g
-8a
-=14
-8cc
-4b}
-8r
+=13	=13
+{8g	ja
+8g	się
+8g	za
+8a	łby
+=14	=14
+8cc	wo-
+4b}	-dzę,
+8r	.
 !!LO:LB:g=esac
-=15
-{8dd
-8cc
-8g
-8a
-=16
-8b
-4a}
-8r
-==
-*-
+=15	=15
+{8dd	i
+8cc	po
+8g	mor-
+8a	-dzie
+=16	=16
+8b	bi-
+4a}	-ję.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Jak się będę żenił,
+!!nigdzie ino na wsi,
+!!Chleba mi napiecze,
+!!kapusty nakwasi.
+!!Ja do karczmy chodzę,
+!!ja gorzałkę piję,
+!!ja się za łby wodzę,
+!!i po mordzie biję.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
 !!!ONB: U Kolberga błąd w zapisie rytmu t. 6: 2_1__.0_
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=238 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 224-225} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 224-225}
 !!!page: 224-225
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-03

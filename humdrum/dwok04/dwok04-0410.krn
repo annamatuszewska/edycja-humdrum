@@ -3,137 +3,148 @@
 !!!source: DWOK04
 !!!id: K0410
 !!!signature: 0441000000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16cc
-16ee
-8ff#
-8ee
-=2
-16dd
-16cc
-8ee
-8a
-=3
-16cc
-16ee
-8ff#
-8ee
-=4
-8dd
-16cc
-16b
-16a
-32g
-32f#}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16cc	A
+16ee	ino
+8ff#	pój-
+8ee	-dę
+=2	=2
+16dd	za
+16cc	Bachorzą,
+8ee	.
+8a	.
+=3	=3
+16cc	same
+16ee	.
+8ff#	my
+8ee	się
+=4	=4
+8ddM	nożki
+(16ccL	.
+16b)J	.
+16aL	wożą.
+32g	.
+32f#J}	.
 !!LO:LB:g=esac
-=5
-{[8d
-16d]
-16f#
-16g
-32a
-32b
-=6
-16dd
-32cc
-32b
-8a
-8ee
-=7
-8d
-16d
-16f#
-16g
-16b
-=8
-16a
-16cc
-16b
-16a
-8g}
+=5	=5
+{[8dL	Za
+16d]	Bachorzą
+16f#J	.
+16gL	.
+32a/	.
+32b/J	.
+=6	=6
+8eeq	.
+16ddL	zimne
+32cc	.
+32bJ	.
+8a\L	zdroje,
+8eeJ	.
+=7	=7
+8dL	same
+16d	.
+16fJ#	piją
+16gL	.
+16b/J	.
+=8	=8
+16a\L	usta
+16ccJ	.
+16b/L	moje.
+16aJ	.
+8g}\	.
 !!LO:LB:g=esac
-=9
-{[8d
-16d]
-16f#
-16g
-32a
-32b
-=10
-16dd
-32cc
-32b
-8a
-16cc
-16ee
-=11
-8d
-16d
-16f#
-16g
-16b
-=12
-16a
-16cc
-16b
-16a
-8g}
+=9	=9
+{[8dL	.
+16d]	.
+16f#J	.
+16gL	.
+32a	.
+32b/J	.
+=10	=10
+16ddL	.
+32cc	.
+32bJ	.
+8a\L	.
+16cc	.
+16eeJ	.
+=11	=11
+8dL	.
+16d	.
+16fJ#	.
+16gL	.
+16b/J	.
+=12	=12
+16a\L	.
+16ccJ	.
+16bL	.
+16a\	.
+8g}\J	.
 !!LO:LB:g=esac
-=13
-{8d
-16d
-16f#
-8g
-=14
-8d
-16d
-16f#
-8g
-=15
-8d
-16d
-16f#
-16g
-16b
-=16
-16a
-16cc
-16b
-16a
-8g}
+=13	=13
+{8dL	.
+16d	.
+16f#	.
+8gJ	.
+=14	=14
+8dL	.
+16d	.
+16f#	.
+8gJ	.
+=15	=15
+8dL	.
+16d	.
+16fJ#	.
+16gL	.
+16b/J	.
+=16	=16
+16a\L	.
+16cc	.
+16b	.
+16a\	.
+8g}\J	.
 !!LO:LB:g=esac
-=17
-{8d
-16d
-16f#
-8g
-=18
-8d
-16d
-16f#
-8g
-=19
-8d
-16d
-16f#
-16g
-16b
-=20
-16a
-16cc
-16b
-16a
-16g
-16b}
-==
-*-
+=17	=17
+{8dL	.
+16d	.
+16f#	.
+8gJ	.
+=18	=18
+8dL	.
+16d	.
+16f#	.
+8gJ	.
+=19	=19
+8dL	.
+16d	.
+16fJ#	.
+16gL	.
+16b/J	.
+=20	=20
+16a\L	.
+16cc	.
+16b	.
+16a\J	.
+16gL	.
+16b/J}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!A ino pójdę za Bachorzą,
+!!same my się nożki wożą.
+!!Za Bachorzą zimne zdroje,
+!!same piją usta moje.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=252 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 238-239} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 238-239}
 !!!page: 238-239
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-05

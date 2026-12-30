@@ -3,71 +3,80 @@
 !!!source: DWOK04
 !!!id: K0380
 !!!signature:
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8g
-8b
-8cc
-8dd
-=2
-8ee
-8b
-8.cc
-16a
-=3
-8g
-8a
-8g
-8b
-=4
-8dd
-8b
-4cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+{8g	A
+8b	pod
+8cc	bo-
+8dd	-rem
+=2	=2
+8eem	o-
+8b	-ry-
+8.cc/L	-wał,
+16aJ	.
+=3	=3
+8g	a
+8a	sło-
+8g	-mia-
+8b	-ne
+=4	=4
+8dd	no-
+8b	-gi
+4cc}	miał,
 !!LO:LB:g=esac
-=5
-{8g
-8b
-8cc
-8dd
-=6
-8ee
-8b
-4cc
-=7
-8a
-8a
-8g
-8b
-=8
-8dd
-8b
-4cc}
+=5	=5
+{8g	a
+8b	drewniane
+8cc	.
+8dd	.
+=6	=6
+8eem	ko-
+8b	-py-
+4cc	-ta,
+=7	=7
+8a	da-
+8a	-waj
+8g	gę-
+8b	-by
+=8	=8
+8dd	ko
+8b	bi
+4cc}	ta!
 !!LO:LB:g=esac
-=9
-{8g
-8b
-4cc
-=10
-8a
-16g
-16b
-4cc
-=11
-8g
-8b
-4cc
-=12
-8dd
-8b
-4cc}
-==
-*-
+=9	=9
+{8g\L	.
+8bJ	.
+4cc	.
+=10	=10
+8a\L	.
+16g\	.
+16bJ	.
+4cc	.
+=11	=11
+8g\L	.
+8bJ	.
+4cc	.
+=12	=12
+8ddL	.
+8bJ	.
+4cc}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!A pod borem orywał,
+!!a słomiane nogi miał,
+!!a drewniane kopyta,
+!!dawaj gęby ko bi ta!
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=235 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 221} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 221}
 !!!page: 221
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-01

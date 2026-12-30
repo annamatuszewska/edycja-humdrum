@@ -12,41 +12,42 @@
 {8dd
 4b
 =2
-16ee
-16ff#
-8gg
-8ee
+16eeL
+16ff#J
+8ggL
+8eeJ
 =3
 8dd
 4b
-=
-24dd
-24cc
-24a
-8f#
-8g}
-!!LO:LB:g=esac
 =4
+*Xtuplet
+24ddL
+24cc
+24a\J
+8f#L
+8g}J
+!!LO:LB:g=esac
+=5
 {8d
 4g
-=5
-8b
-16b
-16a
-16cc
-16a
 =6
-8g
-16g
-16a
-16b
+8b
+16bL
+16a\
 16cc
-=
-24dd
+16a\J
+=7
+8g
+16gL
+16aJ
+16bL
+16ccJ
+=8
+24ddL
 24cc
-24a
-8f#
-8g}
+24a\J
+8f#L
+8g}J
 ==
 *-
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
@@ -54,3 +55,5 @@
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=259 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 245} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 245}
 !!!page: 245
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-07

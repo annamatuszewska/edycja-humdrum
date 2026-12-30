@@ -3,68 +3,78 @@
 !!!source: DWOK04
 !!!id: K0381
 !!!signature: 0438100010
-**kern
-*clefG2
-*k[]
-*C:
-=1
-*M2/4
-{8g
-8b
-8cc
-8dd
-=2
-*M3/4
-8ee
-8ff
-8gg
-8ee
-4cc
-=3
-*M2/4
-8ff
-8dd
-8b
-8dd
-=4
-*M3/4
-8ee
-8cc
-8a
-8f#
-4g}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+{8g	Da
+8b	mój
+8cc	bra-
+8dd	-cie
+=1	=1
+*M3/4	*
+8ee	da
+8ff	mój
+8gg	ro-
+8ee	-dzo-
+4cc	-ny,
+=2	=2
+*M2/4	*
+8ff	mieniaj-
+8dd	.
+8b	-my
+8dd	się
+=3	=3
+*M3/4	*
+8ee	na
+8cc	swo-
+8a	-je
+8f#	żo-
+4g}	-ny.
 !!LO:LB:g=esac
-=5
-*M2/4
-{8g
-8b
-8cc
-8dd
-=6
-*M3/4
-8ee
-8ff
-8gg
-8ee
-4cc
-=7
-*M2/4
-8ff
-8dd
-8b
-8dd
-=8
-*M3/4
-8ee
-8cc
-8a
-8f#
-4g}
-==
-*-
+=4	=4
+*M2/4	*
+{8g\	Two-
+8b	-ja
+8cc	ładna
+8dd	.
+=5	=5
+*M3/4	*
+8ee	da
+8ff	i
+8gg	wy-
+8ee	-so-
+4cc	-ka,
+=6	=6
+*M2/4	*
+8ff	mo-
+8dd	-ja
+8b	niska
+8dd	.
+=7	=7
+*M3/4	*
+8ee	i
+8cc	mruży-
+8a	.
+8f#	-o-
+4g}	-ka.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Da mój bracie da mój rodzony,
+!!mieniajmy się na swoje żony.
+!!Twoja ładna da i wysoka,
+!!moja niska i mrużyoka.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!role-listener: Friend
+!!!singer-sex: Male
 !!!ONB: Część wokalna
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=235 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 221-222} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 221-222}
 !!!page: 221-222
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-01

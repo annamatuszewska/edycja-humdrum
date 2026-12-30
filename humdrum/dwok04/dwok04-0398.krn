@@ -3,138 +3,158 @@
 !!!source: DWOK04
 !!!id: K0398
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8g
-8g
-8g
-=2
-8g
-8g
-8g
-=3
-8g
-8b
-16b
-16dd
-=4
-16dd
-16cc#
-8a
-8dd
-=5
-8g
-8b
-16b
-16dd
-=6
-16dd
-16cc#
-8a
-8f#}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#]	*	*
+*G:	*	*
+*M3/8	*	*
+=1	=1	=1
+{8gL	.	.
+8g	.	.
+8gJ	.	.
+=2	=2	=2
+8gL	.	.
+8g	.	.
+8gJ	.	.
+=3	=3	=3
+8g	Stare-	Zdychaj
+8b	.	.
+16b	-go	stary
+16dd	ja	.
+=4	=4	=4
+8eeq	.	.
+16dd	męża	niedołęgo
+16cc#	.	.
+8a	miała	.
+8ddM	.	.
+=5	=5	=5
+8g	wsadzi-	bo
+8b	.	ja
+16b	-łam	pójdę
+16dd	go	.
+=6	=6	=6
+16dd	w_miech	za
+16ccn	da	młodego.
+8a	i	.
+8f#}	miech;	.
 !!LO:LB:g=esac
-=7
-{8g
-8b
-16g
-16f#
-=8
-16d
-16f#
-8a
-16cc
-16a
-=9
-8g
-8b
-16g
-16e
-=10
-16d
-16f#
-8a
-8d}
+=7	=7	=7
+{8g	da-	.
+8b/	-wa-	.
+16g	-łam	.
+16f#	mu	.
+=8	=8	=8
+16d	suchy	.
+16f#	.	.
+8a	rze-	.
+16cLc	-py	.
+16a\J	.	.
+=9	=9	=9
+8g	że-	.
+8b/	-by	.
+16gL	prę-	.
+16eJ	-dzy	.
+=10	=10	=10
+16d	zdech	.
+16f#	da	.
+8a	i	.
+8d}	zdech.	.
 !!LO:LB:g=esac
-=11
-{16d
-16f#
-8g
-16g
-16e
-=
-16d
-16f#
-8a
-24cc
-24b
-24a
-=
-16d
-16f#
-8g
-24a
-24f#
-24e
-=12
-16d
-16f#
-8a
-8d}
+=11	=11	=11
+{16d\L	da-	.
+16f#\	.	.
+8g\J	-wa-	.
+16g\L	-łam	.
+16e\J	mu	.
+=12	=12	=12
+16d	suchy	.
+16f#	.	.
+8a	rze-	.
+*Xtuplet	*	*
+24ccL/	-py	.
+24b/	.	.
+24aJ	.	.
+=13	=13	=13
+16dL\	że-	.
+16f#\	.	.
+8g\J	-by	.
+24g\L	prę-	.
+24f#\	.	.
+24e\J	-dzy	.
+=14	=14	=14
+16d	zdech	.
+16f#	da	.
+8a	i	.
+8d}	zdech.	.
 !!LO:LB:g=esac
-=13
-{16d
-16f#
-8g
-16a
-16cc#
-=14
-16dd
-16cc#
-8a
-8dd
-=15
-16d
-16f#
-8g
-16a
-16cc#
-=16
-16dd
-16cc
-8a
-8g}
+=15	=15	=15
+{16dL	.	.
+16f#J	.	.
+8gL	.	.
+16a	.	.
+16c/Jc#	.	.
+=16	=16	=16
+16ddL	.	.
+16cc#J	.	.
+8a\L	.	.
+8cc#q	.	.
+8ddJ	.	.
+=17	=17	=17
+16dL	.	.
+16f#J	.	.
+8gL	.	.
+16a	.	.
+16c/Jc#	.	.
+=18	=18	=18
+16ddL	.	.
+16ccnJ	.	.
+8a\L	.	.
+8g}\J	.	.
 !!LO:LB:g=esac
-=17
-{16d
-16f#
-8g
-16a
-16cc
-=18
-16a
-16g
-8b
-8b
-=19
-16a
-32g
-32f#
-8g
-16a
-16cc
-=20
-16a
-16g
-8b
-8g}
-==
-*-
+=19	=19	=19
+{16dL	.	.
+16f#J	.	.
+8gL	.	.
+16a	.	.
+16c/Jc	.	.
+=20	=20	=20
+16aL	.	.
+16gJ	.	.
+8b/L	.	.
+8b/J	.	.
+=21	=21	=21
+16aL	.	.
+32g	.	.
+32f#J	.	.
+8gL	.	.
+16a	.	.
+16c/Jc	.	.
+=22	=22	=22
+8bq	.	.
+16aL	.	.
+16gJ	.	.
+8b/L	.	.
+8g}J	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Starego ja męża miała
+!!wsadziłam go w miech da i miech;
+!!dawałam mu suchy rzepy
+!!żeby prędzy zdech da i zdech.
+!!@VERSE:
+!!2. Zdychaj stary niedołęgo
+!!bo ja pójdę za młodego.
+!!dawałam mu suchy rzepy
+!!żeby prędzy zdech da i zdech.
+!!@@END: VERSES
+!!!role-singer: Wife
+!!!role-listener: Husband
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=244 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 230-231} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 230-231}
 !!!page: 230-231
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-04

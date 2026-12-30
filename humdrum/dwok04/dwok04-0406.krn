@@ -3,143 +3,159 @@
 !!!source: DWOK04
 !!!id: K0406
 !!!signature:
-**kern
-*clefG2
-*k[f#c#g#]
-*A:
-*M3/8
-=1
-{16a
-16cc
-8ee
-8gg
-=2
-16ff
-16ee
-8dd
-8b
-=3
-16cc
-16ee
-8.b
-16dd
-=4
-16cc
-16a
-8b
-8g#}
+**kern	**text	**text
+*clefG2	*	*
+*k[]	*	*
+*A:	*	*
+*M3/8	*	*
+=1	=1	=1
+{16a	Coś	A
+16cc	mi	cy
+8ee	miluś-	z_rana,
+8gg	.	.
+=2	=2	=2
+16ff	-ka	cy
+16ee	mi-	z_wieco-
+8dd	-luś-	.
+8b	-ka,	-ra,
+=3	=3	=3
+16cc	coś	po-
+16ee	mi	-je-
+8.b	mi-	-cha-
+16dd	-luś-	-li
+=4	=4	=4
+16cc	-ka	po
+16a	miluś-	dochtora.
+8b/	.	.
+8g#}	-ka.	.
 !!LO:LB:g=esac
-=5
-{16a
-16cc
-8.ee
-16b
-=6
-16dd
-16cc
-8b
-8a
-=7
-16a
-16cc
-8.b
-16dd
-=8
-16cc
-16a
-8b
-8g#}
+=5	=5	=5
+{16a	Trzewicek	A
+16cc	.	dla
+8.ee	.	ko-
+16b	sie	-go?
+=6	=6	=6
+16dd	połysku	Dla
+16cc	.	Marysi.
+8b	.	.
+8a	je	.
+=7	=7	=7
+16a\	samaś	A
+16cc	.	co
+8.b	ble-	ij
+16dd	-dziuś-	to?
+=8	=8	=8
+16cc	-ka,	Nosek
+16a\	bledziuśka.	.
+8b/	.	wi-
+8g#}	.	-si.
 !!LO:LB:g=esac
-=9
-{8a
-16cc#
-16b
-16dd
-16ff#
-=10
-16ee
-16cc#
-8.dd
-16b
-=11
-8a
-16cc#
-16b
-16dd
-16b
-=12
-16cc#
-16a
-8.b
-16g#}
+=9	=9	=9
+*k[f#c#g#]	*	*
+{8a\L	.	.
+16cc#	.	.
+16bJ	.	.
+16ddL	.	.
+16ff#J	.	.
+=10	=10	=10
+16eeL	.	.
+16cc#J	.	.
+8.ddML	.	.
+16bJ	.	.
+=11	=11	=11
+8a\L	.	.
+16cc#	.	.
+16bJ	.	.
+16ddL	.	.
+16bJ	.	.
+=12	=12	=12
+16ccL#	.	.
+16a\J	.	.
+8.b/L^>	.	.
+16g#XJ}	.	.
 !!LO:LB:g=esac
-=13
-{8a
-16cc#
-16b
-16dd
-16b
-=14
-16cc#
-16ee
-8.ff#
-16b
-=15
-8cc#
-16cc#
-16b
-16dd
-16b
-=16
-16cc#
-16ee
-8.ff#
-16b}
+=13	=13	=13
+{8a\L	.	.
+16cc#	.	.
+16bJ	.	.
+16ddL	.	.
+16bJ	.	.
+=14	=14	=14
+16ccL#	.	.
+16eeJ	.	.
+8.ff#L	.	.
+16bJ	.	.
+=15	=15	=15
+8cc#L	.	.
+16cc#	.	.
+16bJ	.	.
+16ddL	.	.
+16bJ	.	.
+=16	=16	=16
+16ccL#	.	.
+16eeJ	.	.
+8.ff#L	.	.
+16bJ}	.	.
 !!LO:LB:g=esac
-=17
-{8cc#
-16cc#
-16b
-16dd
-16b
-=18
-16cc#
-16ee
-16gg#
-16aa
-16ff#
-16dd
-=19
-8cc#
-16cc#
-16b
-16dd
-16b
-=20
-16cc#
-16ee
-16gg#
-16aa
-16ff#
-16dd}
+=17	=17	=17
+{8cc#L	.	.
+16cc#	.	.
+16bJ	.	.
+16ddL	.	.
+16bJ	.	.
+=18	=18	=18
+16cc#L	.	.
+16eeJ	.	.
+16gg#L	.	.
+16aa	.	.
+16ff#	.	.
+16ddJ	.	.
+=19	=19	=19
+8cc#L	.	.
+16cc#	.	.
+16bJ	.	.
+16ddL	.	.
+16bJ	.	.
+=20	=20	=20
+16cc#L	.	.
+16eeJ	.	.
+16gg#L	.	.
+16aa	.	.
+16ff#	.	.
+16dd}J	.	.
 !!LO:LB:g=esac
-=21
-{8cc#
-16cc#
-16ee
-16b
-16dd
-=22
-16cc#
-16a
-16dd
-16b
-16g#
-16e}
-==
-*-
+=21	=21	=21
+{8cc#L	.	.
+16cc#	.	.
+16eeJ	.	.
+16bL	.	.
+16ddJ	.	.
+=22	=22	=22
+16cc#L	.	.
+16a\J	.	.
+16ddL	.	.
+16bJ^<	.	.
+16g#XL	.	.
+16eJ}	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Coś mi miluśka miluśka,
+!!coś mi miluśka miluśka.
+!!Trzewicek sie połysku je
+!!samaś bledziuśka, bledziuśka.
+!!@VERSE:
+!!2. A cy z rana, cy z wiecora,
+!!pojechali po dochtora.
+!!A dla kogo? Dla Marysi.
+!!A co ij to? Nosek wisi.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!RDF**kern: <= below
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=250 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 236} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 236}
 !!!page: 236
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-05
