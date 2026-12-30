@@ -3,85 +3,95 @@
 !!!source: DWOK04
 !!!id: K0345
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M6/8
-=1
-{8b-
-8g
-8e
-8f
-8a
-8cc
-=2
-16dd
-16ee
-8ff
-8dd
-8cc
-8a
-8a
-=3
-8b-
-8e
-8e
-8f
-8a
-8cc
-=4
-8e
-8cc
-8cc
-4f
-8f}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M6/8	*
+=1	=1
+{8b-/	W_zie-
+8g	-lo-
+8e	-nym
+(8fL	ga-
+8a)J	.
+8cc	-ju,
+=2	=2
+16ddL	w_tak
+16eeJ	.
+8ff	mi-
+8dd	-łym
+8ccL	chło-
+8a\J	.
+8a\	-dzie,
+=3	=3
+8b-	rwały
+8e\	.
+8e\	mali-
+8fL	.
+8aJ	.
+8cc	-ny
+=4	=4
+8e	w_równej
+8cc	.
+8cc	u-
+4f	-ro-
+8f}	-dzie,
 !!LO:LB:g=esac
-=5
-{4ff
-8cc
-8ff
-8ee
-8dd
-=6
-8gg
-8ff
-8ee
-4dd
-8cc
-=7
-16dd
-16ee
-8ff
-8dd
-8cc
-8a
-8a
-=8
-8b-
-8g
-8e
-8f
-8a
-8cc
-=9
-16dd
-16ee
-8ff
-8dd
-8cc
-8a
-8f
-=10
-8e
-8cc
-8cc
-4f
-8f}
-==
-*-
+=5	=5
+{4ff	dwie
+8cc	dziewecz-
+8ffL	.
+8eeJ	.
+8dd	-ki
+=6	=6
+8ggL	bar-
+8ffJ	.
+8ee	-dzo
+4dd	ładne,
+8cc	.
+=7	=7
+16ddL	i
+16eeJ	.
+8ff	nader
+8dd	.
+8ccL	twa-
+8aJ	.
+8a\	-rzą
+=8	=8
+8b-/L	so-
+8gJ	.
+8e	-bie
+8fL	składne,
+8aJ	.
+8cc	.
+=9	=9
+16dLd	i
+16eeJ	.
+8ff	na-
+8dd	-der
+8ccL	twa-
+8a\J	.
+8f	-rzą
+=10	=10
+8e	so-
+8cc	-bie
+8cc	składne.
+4f	.
+8f}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!W zielonym gaju, w tak miłym chłodzie,
+!!rwały maliny w równej urodzie,
+!!dwie dzieweczki bardzo ładne,
+!!i nader twarzą sobie składne,
+!!i nader twarzą sobie składne.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=201 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 187} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 187}
 !!!page: 187
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

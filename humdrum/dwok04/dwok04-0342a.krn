@@ -3,94 +3,104 @@
 !!!source: DWOK04
 !!!id: K0342a
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8.g
-16d
-16g
-16a
-=2
-8.b
-16d
-16g
-16b
-=3
-16dd
-16dd
-8.ee
-16b
-=4
-8dd
-8cc
-8a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{8.g	By-
+16d	-stry
+16g	ko-
+16a	-nik
+=2	=2
+8.b	na
+16d	wy-
+16g	-go-
+16b/	-nie,
+=3	=3
+16dd	bardziej
+16dd	.
+8.ee	niż
+16b	spę-
+=4	=4
+8dd	-tany,
+8cc/L	.
+8a}J	.
 !!LO:LB:g=esac
-=5
-{16a
-16cc
-8dd
-8cc
-=6
-16a
-16cc
-8ee
-8cc
-=7
-16a
-16cc
-8ff#
-8cc
-=8
-8gg
-4b}
+=5	=5
+{16a\	bystry
+16cc	.
+8dd	konik
+8cc	.
+=6	=6
+16a\	na
+16cc	wy-
+8ee	-go-
+8cc	-nie,
+=7	=7
+16a\	bardziej
+16cc	.
+8ff#	niż
+8cc	spę-
+=8	=8
+8gg	-ta-
+4b}	-ny,
 !!LO:LB:g=esac
-=9
-{16a
-16cc
-8cc
-8cc
-=10
-16b
-16dd
-8gg
-16ee
-16dd
-=11
-16dd
-16dd
-8cc
-8a
-=12
-8dd
-8b
-8g}
+=9	=9
+{16a\	nieszczę-
+16cc	.
+8cc/L	-śli-
+8cc/J	-wy
+=10	=10
+16b	kto
+16dd	po-
+8gg	-kocha,
+16ff#L	.
+16eeJ	.
+=11	=11
+16dd	a
+16dd	nie
+8cc	jest
+8a	ko-
+=12	=12
+8dd	-chany,
+8b/L	.
+8g}J	.
 !!LO:LB:g=esac
-=13
-{16d
-16f#
-8a
-8f#
-=14
-16g
-16b
-8ee
-8dd
-=15
-16d
-16f#
-8a
-8f#
-=16
-8b
-4g}
-==
-*-
+=13	=13
+{16d	nieszczęśliwy
+16f#	.
+8a	.
+8f#	.
+=14	=14
+16gL	kto
+16b/J	po-
+8ee	-kocha
+8dd	.
+=15	=15
+16d\L	a
+16f#\J	nie
+8a\L	jest
+8f#\J	ko-
+=16	=16
+8aq	.
+8b	-chany.
+4g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Bystry konik na wygonie, bardziej niż spętany,
+!!bystry konik na wygonie, bardziej niż spętany,
+!!nieszczęśliwy kto pokocha, a nie jest kochany,
+!!nieszczęśliwy kto pokocha a nie jest kochany.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Wariant alternatywny
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=200 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 186} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 186}
 !!!page: 186
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

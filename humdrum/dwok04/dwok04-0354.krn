@@ -3,127 +3,143 @@
 !!!source: DWOK04
 !!!id: K0354
 !!!signature:
-**kern
-*clefG2
-*k[f#c#g#]
-*A:
-*M3/4
-=1
-{8a
-8cc#
-2e
-=2
-8ee
-8dd
-2b
-=3
-4a
-8b
-8b
-8cc#
-8e}
+**kern	**text
+*clefG2	*
+*k[f#c#g#]	*
+*A:	*
+*M3/4	*
+=1	=1
+!LO:TX:a:t=Polonez zwany Starosta	!
+{8a\	Sta-
+8cc#	-ro-
+2e	-sta
+=2	=2
+8ee	spadł
+8dd	z_mosta,
+2b	.
+=3	=3
+4a\	spadł
+8b	mówię
+8b	.
+8cc#	z_mosta,
+8e}	.
 !!LO:LB:g=esac
-=4
-{8.a
-16a
-8.b
-16b
-8.cc#
-16cc#
-=5
-8.dd
-16dd
-8.ee
-16ee
-8ff#
-8dd
-=6
-4cc#
-8dd
-8b
-8a
-8cc#
-=7
-16ee
-16dd
-8b
-4a}
-4r
+=4	=4
+{8.\a	niezważając
+16a\	.
+8.b	.
+16b	.
+8.cc#	na
+16cc#	to
+=5	=5
+8.dd	że
+16dd	pod
+8.ee	mostu
+16ee	.
+8ff#	łatą
+8dd	.
+=6	=6
+4cc#	starła(mu)
+8dd	.
+8b	się
+8a\	na
+8cc#	no-
+=7	=7
+16eLe	-dze
+16ddJ	.
+8b	kro-
+4a}	-sta.
+4r	.
 !!LO:LB:g=esac
-=8
-{8.ee
-16ee
-8ff#
-8ee
-8dd
-8cc#
-=9
-8.dd
-16dd
-8ee
-8dd
-8cc#
-8b
-=10
-8.cc#
-16cc#
-8dd
-8cc#
-8b
-8a
-=11
-8.ee
-16ee
-8ee
-8ee
-8e
-8e}
+=8	=8
+{8.ee	Pa-
+16ee	-ni
+8ff#	sta-
+8ee	-ro-
+8dd	-ści-
+8cc#	-na
+=9	=9
+8.dd	kobietka
+16dd	.
+8ee	.
+8dd	je-
+8cc#	-dy-
+8b	-na,
+=10	=10
+8.cc#	wziąwszy
+16cc#	.
+8dd	maści
+8cc#	.
+8b	drogie,
+8a\	.
+=11	=11
+8.ee	obwiązu-
+16ee	.
+8ee	.
+8ee	-je
+8e\	no-
+8e}\	-gę.
 !!LO:LB:g=esac
-=12
-{8a
-8cc#
-2e
-=13
-8ee
-8dd
-2b
-=14
-4a
-8b
-8b
-8cc#
-8e}
+=12	=12
+{8a\	Sta-
+8cc#	-ro-
+2e	-sta
+=13	=13
+8ee	z_pod
+8dd	mo-
+2b	-sta,
+=14	=14
+4a\	mówię
+8b	.
+8b	z_pod
+8cc#	mosta,
+8e}	.
 !!LO:LB:g=esac
-=15
-{8a
-8a
-8b
-8b
-8cc#
-8cc#
-=16
-8dd
-8dd
-8ee
-8ee
-8ff#
-8dd
-=17
-4cc#
-8dd
-8b
-8a
-8cc#
-=18
-16ee
-16dd
-8b
-4a}
-4r
-==
-*-
+=15	=15
+{8a\	stę-
+8a\	-ka
+8b	i
+8b	wy-
+8cc#	-rzé-
+8cc#	-ka,
+=16	=16
+8dd	że
+8dd	pod
+8ee	mostu
+8ee	.
+8ff#	ła-
+8dd	-tą
+=17	=17
+4cc#	na
+8dd	no-
+8b	-dze
+8a\	bo-
+8cc#	-li
+=18	=18
+16eLe	go
+16ddJ	.
+8b	krosta.
+4a}	.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Starosta spadł z mosta,
+!!spadł mówię z mosta,
+!!niezważając na to że pod mostu łatą
+!!starła(mu) się na nodze krosta.
+!!Pani starościna kobietka jedyna,
+!!wziąwszy maści drogie, obwiązuje nogę.
+!!Starosta z pod mosta,
+!!mówię z pod mosta,
+!!stęka i wyrzéka, że pod mostu łatą
+!!na nodze boli go krosta.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=206 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 192} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 192}
 !!!page: 192
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

@@ -3,120 +3,130 @@
 !!!source: DWOK04
 !!!id: K0328a
 !!!signature:
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/4
-=
-{12g
-12a
-12b
-4cc
-8dd
-8ff
-=
-12ee-
-12dd
-12cc
-4dd
-4g
-=1
-8gg
-8gg
-4ff#
-4gg
-=2
-8dd
-8ff#
-4.gg
-8g}
+**kern	**text
+*clefG2	*
+*k[b-e-a-]	*
+*G:	*
+*M3/4	*
+=1	=1
+*Xtuplet	*
+{12gL	Wo-
+12a	-ły
+12b/J	w_ży-
+4cc	.
+8ddL	-cie,
+8ffJ	.
+=2	=2
+12ee/L-	nie
+12dd/	.
+12cc/J	wi-
+4dd	-dzi-
+4g	-cie,
+=3	=3
+8gg	konie
+8gg	.
+4ff#	w_ja-
+4gg	-rzy
+=4	=4
+8dd	nie,
+8ff#	jarzy-
+4.gg	.
+8g}	-nie.
 !!LO:LB:g=esac
-=
-{12g
-12a
-12b
-4cc
-8dd
-8ff
-=
-12ee-
-12dd
-12cc
-4dd
-4g
-=3
-8f
-8f
-4f
-4f
-=4
-8g
-8b
-4.dd
-8g}
+=5	=5
+{12gL	Je-
+12a	.
+12b/J	-dna
+4cc	nóżka
+8ddL	.
+8ffJ	.
+=6	=6
+12ee/L-	kole
+12dd/	.
+12cc/J	.
+4dd	łóżka,
+4g	.
+=7	=7
+8fn	druga
+8f	.
+4f	w_pierzy-
+4f	.
+=8	=8
+8g	-nie,
+8b/	pierzy
+4.dd	.
+8g}	nie.
 !!LO:LB:g=esac
-=
-{12dd
-12ee
-12ff#
-4gg
-8dd
-8ff#
-=5
-8gg
-8ee-
-8dd
-8cc
-8dd
-8g
-=
-12dd
-12ee
-12ff#
-4gg
-8gg
-8ff#
-=6
-8gg
-8ee-
-8dd
-8cc
-4dd}
+=9	=9
+{12/ddL	.
+12ee/	.
+12ff#/J	.
+4gg	.
+8ddL	.
+8ff#J	.
+=10	=10
+8ggL	.
+8ee-J	.
+8ddL	.
+8ccJ	.
+8ddmL	.
+8g\J	.
+=11	=11
+12dd/L	.
+12ee/	.
+12ff#/J	.
+4gg	.
+8gg/L	.
+8ff#/J	.
+=12	=12
+8ggL	.
+8ee-	.
+8dd	.
+8ccJ	.
+4dd}	.
 !!LO:LB:g=esac
-=
-{12b-
-12a-
-12g
-4f
-8g
-8b
-=
-8dd
-8ff#
-4gg
-12ee-
-12dd
-12cc
-=
-12b-
-12a-
-12g
-4f
-12g
-12b
-12dd
-=
-12g
-12a
-12b
-4dd
-4cc}
-==
-*-
+=13	=13
+{12b/L-	.
+12a-	.
+12gJ	.
+4f	.
+8gL	.
+8b/J	.
+=14	=14
+8ddL	.
+8ff#J	.
+4gg	.
+12ee-L	.
+12dd	.
+12ccJ	.
+=15	=15
+12b-/L	.
+12a-	.
+12gJ	.
+4f	.
+12gL	.
+12b/	.
+12dd/J	.
+=16	=16
+12gL	.
+12a	.
+12b/J	.
+4dd	.
+4cc}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Woły w życie, nie widzicie,
+!!konie w jarzy nie, jarzynie.
+!!Jedna nóżka kole łóżka,
+!!druga w pierzynie, pierzy nie.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Wariant alternatywny
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=177 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 163} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 163}
 !!!page: 163
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-27

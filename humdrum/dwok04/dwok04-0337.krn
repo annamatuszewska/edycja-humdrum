@@ -3,140 +3,152 @@
 !!!source: DWOK04
 !!!id: K0337
 !!!signature:
-**kern
-*clefG2
-*k[f#c#]
-*D:
-*M3/8
-=1
-{16a
-16a
-16g#
-16a
-16b
-16a
-=2
-8f#
-4d
-=3
-16dd
-16dd
-16cc#
-16dd
-16ee
-16dd
-=4
-8cc#
-4b}
+**kern	**text
+*clefG2	*
+*k[f#c#]	*
+*D:	*
+*M3/8	*
+=1	=1
+{16a	Kochałem
+16a	.
+16g#	.
+16a	ja
+16b/	piękność
+16a	.
+=2	=2
+8f#	w_świecie,
+4d	.
+=3	=3
+16dd	a-
+16dd	-le
+16cc#	ją
+16dd	kochałem
+16ee	.
+16dd	.
+=4	=4
+8cc#	szczerze.
+4b}	.
 !!LO:LB:g=esac
-=5
-{16b
-16b
-8.c#
-16c#
-=6
-16a
-16a
-8d
-8d
-=7
-16a
-16a
-8b
-8cc#
-=8
-16dd
-16ee
-8ff#
-8dd}
+=5	=5
+{16b	O-
+16b	-na
+8.c#\	mi
+16c#\	w_mło-
+=6	=6
+16a\	-dości
+16a\	.
+8d\	kwiecie
+8d\	.
+=7	=7
+16a\	od-
+16a\	-da-
+8b	-ła
+8cc#	ser-
+=8	=8
+16dd	-ce
+16ee	w_o-
+8ff#	-fierze,
+8dd}	.
 !!LO:LB:g=esac
-=9
-{16ee
-16ee
-8g
-8g
-=10
-16dd
-16dd
-8a
-8a
-=11
-16g#
-16a
-16cc#
-16b
-16a
-16c#
-=12
-8e
-4d}
+=9	=9
+{16ee	o-
+16ee	-na
+8g	mi
+8g	w_młodości
+=10	=10
+16dd	.
+16dd	.
+8a	kwiecie
+8a	.
+=11	=11
+16g#	od-
+16a	-dała
+16cc#	.
+16b	serce
+16a	wo_o-
+16c#	.
+=12	=12
+8e	-fierze.
+4d}	.
 !!LO:LB:g=esac
-=13
-{16f#
-16a
-16g#
-16a
-16b
-16a
-=14
-8f#
-4d
-=15
-16f#
-16dd
-16cc#
-16dd
-16ee
-16dd
-=16
-8cc#
-4b}
+=13	=13
+{16fL#	.
+16aJ	.
+16g#L	.
+16aJ	.
+16b/L	.
+16aJ	.
+=14	=14
+8f#	.
+4d	.
+=15	=15
+16f#\L	.
+16ddJ	.
+16cc#L	.
+16dd	.
+16ee	.
+16ddJ	.
+=16	=16
+8cc#	.
+4b}	.
 !!LO:LB:g=esac
-=17
-{16gg
-16gg
-8a
-8a
-=18
-16ff#
-16ff#
-8a
-8a
-=19
-16a
-16a
-16b
-16cc#
-16dd
-16ee
-=20
-8ff#
-4dd}
+=17	=17
+{16ggL	.
+16ggJ	.
+8aL	.
+8aJ	.
+=18	=18
+16fLf#	.
+16ffJ#	.
+8aL	.
+8aJ	.
+=19	=19
+16aL	.
+16aJ	.
+16bL	.
+16cc#	.
+16dd	.
+16eeJ	.
+=20	=20
+8ff#	.
+4dd}	.
 !!LO:LB:g=esac
-=21
-{16ee
-16ee
-8g
-8g
-=22
-16dd
-16dd
-8a
-8a
-=23
-16a
-16a
-16cc#
-16b
-16g
-16e
-=24
-8e
-4d}
-==
-*-
+=21	=21
+{16eeL	.
+16eeJ	.
+8gL	.
+8gJ	.
+=22	=22
+16dLd	.
+16ddJ	.
+8aL	.
+8aJ	.
+=23	=23
+16aL	.
+16aJ	.
+16ccL#	.
+16bJ	.
+16gL	.
+16eJ	.
+=24	=24
+8e	.
+4d}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Kochałem ja piękność w świecie,
+!!ale ją kochałem szczerze.
+!!Ona mi w młodości kwiecie
+!!oddała serce w ofierze,
+!!ona mi w młodości kwiecie
+!!oddała serce w ofierze.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=197 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 183-184} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 183-184}
 !!!page: 183-184
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-27

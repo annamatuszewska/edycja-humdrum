@@ -3,116 +3,130 @@
 !!!source: DWOK04
 !!!id: K0353
 !!!signature:
-**kern
-*clefG2
-*k[b-e-]
-*B-:
-*M3/4
-=1
-{8f
-8b-
-8dd
-8ff
-8ee-
-8dd
-=2
-8cc
-8gg
-8ff
-16ee-
-16dd
-16cc
-16b-
-16a
-16g
-=3
-8f
-8b-
-8dd
-8ff
-8ee-
-8dd
-=4
-8cc
-32cc
-16.gg
-2b-}
+**kern	**text
+*clefG2	*
+*k[b-e-]	*
+*B-:	*
+*M3/4	*
+=1	=1
+!LO:TX:a:t=Polonez Staroszlachecki zalotny.	!
+{8f	Z_wysokich
+8b-	.
+8dd	.
+8ff	Par-
+8ee-	-na-
+8dd	-sów,
+=2	=2
+8cc	niezbyt
+8gg	.
+8ff	dawnych
+16ee-L	.
+16ddJ	.
+16ccL	czasów,
+16b-J	.
+16aL	.
+16gJ	.
+=3	=3
+8f	pompatyczne
+8b-	.
+8dd	.
+8ff	.
+8ee-	składam
+8dd	.
+=4	=4
+8cc	inten-
+32ccL	.
+16.ggJ	.
+2b-}	-ta.
 !!LO:LB:g=esac
-=5
-{8f
-8b-
-8dd
-8ff
-8ee-
-8dd
-=6
-8cc
-8gg
-8ff
-16ee-
-16dd
-16cc
-16b-
-16a
-16g
-=7
-8f
-8b-
-8dd
-8ff
-8ee-
-8dd
-=8
-8cc
-32cc
-16.gg
-2b-}
+=5	=5
+{8f	Z_wysokich
+8b-	.
+8dd	.
+8ff	Par-
+8ee-	-na-
+8dd	-sów,
+=6	=6
+8cc	niezbyt
+8gg	.
+8ff	dawnych
+16ee-L	.
+16ddJ	.
+16ccL	czasów,
+16b-J	.
+16aL	.
+16gJ	.
+=7	=7
+8f	pompatyczne
+8b-	.
+8dd	.
+8ff	.
+8ee-	składam
+8dd	.
+=8	=8
+8cc	inten-
+32ccL	.
+16.ggJ	.
+2b-}	-ta.
 !!LO:LB:g=esac
-=9
-{8.cc
-16a
-8f
-8ee-
-8ee-
-8dd
-=10
-8.cc
-16a
-8f
-8ee-
-8ee-
-8dd
-=11
-8.cc
-16a
-8f
-8ee-
-8ee-
-8dd}
+=9	=9
+{8.cc	Nie
+16a	bądź
+8f	że
+8ee-	o-
+8ee-	-krutna
+8dd	.
+=10	=10
+8.cc	a-
+16a	-ni
+8f	ba-
+8ee-	-ła
+8ee-	mutna,
+8dd	.
+=11	=11
+8.cc	fortu-
+16a	.
+8f	-nę
+8ee-	i
+8ee-	ser-
+8dd}	-ce
 !!LO:LB:g=esac
-=12
-{8.cc
-16a
-8f
-8ee-
-8cc
-8a
-=13
-8f
-8b-
-8dd
-8ff
-8ee-
-8dd
-=14
-8cc
-8gg
-4b-}
-4r
-==
-*-
+=12	=12
+{8.cc	składam
+16a	.
+8f	na
+8ee-	kobierce,
+8cc	.
+8a\	.
+=13	=13
+8f	i
+8b-	o
+8dd	rącz-
+8ff	-kę
+8ee-	wa-
+8dd	-siendź-
+=14	=14
+8cc	-ki
+8ccq	.
+8gg	pro-
+4b-}	-szę
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Z wysokich Parnasów, niezbyt dawnych czasów,
+!!pompatyczne składam intenta.
+!!Nie bądź że okrutna ani bała mutna,
+!!fortunę i serce składam na kobierce,
+!!i o rączkę wasiendźki proszę
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!role-listener: Single Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=205 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 191-192} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), pp. 191-192}
 !!!page: 191-192
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

@@ -3,109 +3,122 @@
 !!!source: DWOK04
 !!!id: K0335
 !!!signature:
-**kern
-*clefG2
-*k[]
-*C:
-*M6/8
-{8cc
-=1
-4ee
-8cc
-8a
-8a
-8b
-=2
-4.cc
-8g
-8r
-8ee
-=3
-4gg
-8gg
-8aa
-8gg
-8dd
-=4
-8ff
-8ee
-8r
-4r
-8cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M6/8	*
+{8cc	Ko-
+=1	=1
+4ee	-chanku
+8cc	.
+8a	gdzieżeś
+8a	.
+8b/	mi
+=2	=2
+4.cc	by-
+8g	-wał,
+8r	.
+8ee	co
+=3	=3
+4gg	mi
+8gg	tak
+8aa	póź-
+8gg	-no
+8dd	przy-
+=4	=4
+8ff	-chodzisz?
+8ee	.
+8r	.
+4r	.
+8cc}	Czy
 !!LO:LB:g=esac
-=5
-{4ee
-8cc
-8b
-8a
-8b
-=6
-4.cc
-8g
-8r
-8ee
-=7
-4gg
-8gg
-4ff
-8b
-=8
-8dd
-8cc
-8r
-4r
-8cc}
+=5	=5
+{4ee	cię
+8cc	tam
+8ccq	.
+8b	in-
+8a\	-na
+8b	zaj-
+=6	=6
+4.cc	-mu-
+8g	-je
+8r	.
+8ee	co
+=7	=7
+4gg	jej
+8gg	mo-
+4ff	-men-
+8b	-ta
+=8	=8
+8dd	sło-
+8cc	-dzisz.
+8r	.
+4r	.
+8cc}	Ko-
 !!LO:LB:g=esac
-=9
-{4ee
-8cc
-8a
-8a
-8b
-=10
-4.cc
-8g
-8r
-8ee
-=11
-4gg
-8gg
-8aa
-8gg
-8dd
-=12
-8ff
-8ee
-8r
-4r
-8cc}
+=9	=9
+{4ee	-chanku
+8cc	.
+8a	gdzieżeś
+8a	.
+8b/	mi
+=10	=10
+4.cc	by-
+8g	-wał,
+8r	.
+8ee	co
+=11	=11
+4gg	mi
+8gg	tak
+8aa	póź-
+8gg	-no
+8dd	przy-
+=12	=12
+8ff	-chodzisz?
+8ee	.
+8r	.
+4r	.
+8cc}	Czy
 !!LO:LB:g=esac
-=13
-{4ee
-8cc
-8b
-8a
-8b
-=14
-4.cc
-8g
-8r
-8ee
-=15
-4gg
-8gg
-8ff
-8a
-8b
-=16
-8dd
-8cc}
-8r
-4r
-==
-*-
+=13	=13
+{4ee	cię
+8cc	tam
+8ccq	.
+8b	in-
+8a\	-na
+8b	zaj-
+=14	=14
+4.cc	-mu-
+8g	-je
+8r	.
+8ee	co
+=15	=15
+4gg	jej
+8gg	mo-
+8ff/L	.
+8a	-men-
+8b/J	-ta
+=16	=16
+8dd	sło-
+8cc}	-dzisz.
+8r	.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Kochanku gdzieżeś mi bywał,
+!!co mi tak późno przychodzisz?
+!! Czy cię tam inna zajmuje
+!!co jej momenta słodzisz.
+!!@@END: VERSES
+!!!role-singer: Mistress
+!!!role-listener: Lover
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=196 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 182} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 182}
 !!!page: 182
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-27

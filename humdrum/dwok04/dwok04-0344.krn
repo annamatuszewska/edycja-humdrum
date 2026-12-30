@@ -3,64 +3,74 @@
 !!!source: DWOK04
 !!!id: K0344
 !!!signature:
-**kern
-*clefG2
-*k[b-e-]
-*B-:
-*M6/8
-=1
-{8f
-8b-
-8dd
-4ff
-8ee-
-=2
-8f
-8a
-8cc
-4ee-
-8dd
-=3
-8f
-8b-
-8dd
-4ff
-8ee-
-=4
-8dd
-8cc
-8b-
-4dd
-8cc}
+**kern	**text
+*clefG2	*
+*k[b-e-]	*
+*B-:	*
+*M6/8	*
+=1	=1
+!LO:TX:a:t=Rinaldini.	!
+{8f	Już
+8b-	się
+8dd	na-
+4ff	-chy-
+8ee-	-la
+=2	=2
+8f	słoń-
+8a	-ce
+8cc	do
+4ee-	wo-
+8dd	-dy,
+=3	=3
+8f	słabym
+8b-	.
+8dd	promieniem
+4ff	.
+8ee-	.
+=4	=4
+8dd	pozłaca
+8cc	.
+8b-	.
+4dd	gó-
+8cc}	-ry,
 !!LO:LB:g=esac
-=5
-{8f
-8g
-8a
-4b-
-8b-
-=6
-8ff
-8dd
-8b-
-4a
-8g
-=7
-8ee-
-8dd
-8cc
-4cc
-8f
-=8
-8f
-8g
-8a
-4cc
-8b-}
-==
-*-
+=5	=5
+{8f	srebrzyste
+8g	.
+8a\	.
+4b-	nie-
+8b-	-bo
+=6	=6
+8ff	po-
+8dd	-kry-
+8b-	-ły
+4a	chmury,
+8g	.
+=7	=7
+8ee-	pasterka
+8dd	.
+8cc	.
+4cc	spędza
+8f	.
+=8	=8
+8f	swą
+8g	trzodę
+8a	.
+4cc	z_po-
+8b-}	-la.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Już się nachyla słońce do wody,
+!!słabym promieniem pozłaca góry,
+!!srebrzyste niebo pokryły chmury,
+!!pasterka spędza swą trzodę z pola.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=201 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 187} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 187}
 !!!page: 187
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

@@ -3,78 +3,87 @@
 !!!source: DWOK04
 !!!id: K0336
 !!!signature:
-**kern
-*clefG2
-*k[b-]
-*F:
-*M3/8
-=1
-{8.f
-16g
-16a
-16b-
-=2
-16cc
-16cc
-8dd
-8cc
-=3
-16cc
-16cc
-8dd
-8cc
-=4
-16cc
-16b-
-8g
-8dd
-=5
-4cc
-8cc}
+**kern	**text
+*clefG2	*
+*k[b-]	*
+*F:	*
+*M3/8	*
+=1	=1
+{8.f	Chcesz
+16g	.
+16a	abym
+16b-	ci
+=2	=2
+16cc	piosnkę
+16cc	.
+8dd	wysnuł,
+8cc	.
+=3	=3
+16cc	piosnkę
+16cc	.
+8dd	wysnuł
+8cc	.
+=4	=4
+16cc	długą
+16b-/	.
+8g	jak
+8dd	nić
+=5	=5
+4cc	z_motka,
+8cc}	.
 !!LO:LB:g=esac
-=6
-{16cc
-16cc
-8.dd
-16e
-=7
-16f
-16f
-8e
-8d
-=8
-16c
-16e
-8g
-8a
-=9
-4f
-8a}
+=6	=6
+{16cc	Oto-
+16cc	-ś
+8.dd	pię-
+16e	-kna,
+=7	=7
+16f	ty
+16f	wiesz
+8e	o
+8d	tem,
+=8	=8
+16c	i
+16e	to
+8g	pierwsza
+8a	.
+=9	=9
+4f	zwrotka.
+8a}	.
 !!LO:LB:g=esac
-=10
-{16cc
-16cc
-8.dd
-16e
-=11
-16f
-16f
-8e
-8d
-=12
-16c
-16e
-16g
-16e
-16g
-16a
-=13
-8f
-4f}
-==
-*-
+=10	=10
+{16cc	Oto-
+16cc	-ś
+8.dd	pię-
+16e	-kna,
+=11	=11
+16f	ty
+16f	wiesz
+8e	o
+8d	tem,
+=12	=12
+16c	i
+16e	to
+16gL	pierwsza
+16eJ	.
+16gL	.
+16aJ	.
+=13	=13
+8f	zwrotka.
+4f}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Chcesz abym ci piosnkę wysnuł, długą jak nić z motka,
+!!Otoś piękna, ty wiesz o tem, i to pierwsza zwrotka.
+!!@@END: VERSES
+!!!role-singer: Enamoured
+!!!role-listener: Young Girl
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=197 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 183} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 183}
 !!!page: 183
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-27

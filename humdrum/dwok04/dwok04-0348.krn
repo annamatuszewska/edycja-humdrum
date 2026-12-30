@@ -3,98 +3,111 @@
 !!!source: DWOK04
 !!!id: K0348
 !!!signature:
-**kern
-*clefG2
-*k[f#c#g#]
-*A:
-*M2/4
-=1
-{8cc#
-8cc#
-8cc#
-8dd
-=2
-8b
-8b
-8b
-8cc#
-=3
-8dd
-8cc#
-8dd
-8ee
-=4
-8cc#
-8b
-8a
-8b}
+**kern	**text
+*clefG2	*
+*k[f#c#g#]	*
+*A:	*
+*M2/4	*
+=1	=1
+{8cc#	Już
+8cc#	się
+8cc#	państwo
+8dd	.
+=2	=2
+8b	pozbie-
+8b	.
+8b	-ra-
+8cc#	-ło,
+=3	=3
+8dd	że-
+8cc#	-by
+8dd	modnej
+8ee	.
+=4	=4
+8cc#	mszy
+8b	słuchało,
+8a\	.
+8b}	.
 !!LO:LB:g=esac
-=5
-{8cc#
-8ee
-8dd
-8cc#
-=6
-8b
-8b
-8b
-8cc#
-=7
-8ee
-8dd
-8cc#
-8b
-=8
-8a
-8a
-8a
-8a}
+=5	=5
+{8cc#	bi-
+8ee	-je
+8dd	dwunasta
+8cc#	.
+=6	=6
+8b	.
+8b	godzi-
+8b	.
+8cc#	-na,
+=7	=7
+8ee	wtem
+8dd	wychodzi
+8cc#	.
+8b	.
+=8	=8
+8a	sta-
+8a	-ro-
+8a	-ści-
+8a}	-na,
 !!LO:LB:g=esac
-=9
-{8f#
-8f#
-8a
-8a
-=10
-8a
-8a
-8dd
-8dd
-=11
-8cc#
-8b
-8a
-8g
-=12
-8f#
-8b
-8a
-8a}
+=9	=9
+{8f#	Panny
+8f#	.
+8a	za
+8a	nią
+=10	=10
+8a	po-
+8a	-strojo-
+8dd	.
+8dd	-ne,
+=11	=11
+8cc#/	fi-
+8b/	-der-
+8a	-la-
+8g	-mi
+=12	=12
+8f#	obwieszone,
+8b/	.
+8a	.
+8a}	.
 !!LO:LB:g=esac
-=13
-{8f#
-8f#
-8a
-8a
-=14
-8a
-8a
-8dd
-8dd
-=15
-8cc#
-8b
-8a
-8g
-=16
-8f#
-8e
-8d
-8d}
-==
-*-
+=13	=13
+{8f#	guwernantka
+8f#	.
+8a	.
+8a	.
+=14	=14
+8a	z_tyłu
+8a	.
+8dd	panien
+8dd	.
+=15	=15
+8cc/#	groźne
+8b/	.
+8a	oko
+8g	.
+=16	=16
+8f#	da-
+8e	-je
+8d	na
+8d}	nie.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Już się państwo pozbierało,
+!!żeby modnej mszy słuchało,
+!!bije dwunasta godzina,
+!!wtem wychodzi starościna,
+!!Panny za nią postrojone,
+!!fiderlami obwieszone,
+!!guwernantka z tyłu panien
+!!groźne oko daje na nie.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=202 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 188} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 188}
 !!!page: 188
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

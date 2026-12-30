@@ -3,91 +3,109 @@
 !!!source: DWOK04
 !!!id: K0368
 !!!signature:
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8cc
-8g
-8cc
-8g
-=2
-8ff
-8ee
-4cc
-=3
-8ee
-8g
-8cc
-8g
-=4
-8ff
-16ff
-16ee
-4cc}
+**kern	**text	**text
+*clefG2	*	*
+*k[]	*	*
+*C:	*	*
+*M2/4	*	*
+=1	=1	=1
+!LO:TX:a:t=Polka	!	!
+{8cc	Ży-	Ko-
+8g	-dó-	-go
+8cc	-weczko	kocham
+8g	.	.
+=2	=2	=2
+8ff	co	ździebluś-
+8ee	to	.
+4cc	masz?	-ko,
+=3	=3	=3
+8cc/	co	a
+8g	far-	to
+8cc/	-tuszkiem	mu
+8g	.	dam
+=4	=4	=4
+8ff	przy-	ja-
+16ffL	-kry-	-błusz-
+16eeJ	.	.
+4cc}	-wasz.	-ko.
 !!LO:LB:g=esac
-=5
-{8.dd
-16cc
-8b
-8a
-=6
-8g
-8ff#
-4gg
-=7
-8.dd
-16cc
-8b
-8a
-=8
-8g
-8g
-4cc}
+=5	=5	=5
+{8.dd	Jabka	Ko-
+16cc	.	-go
+8b/L	mam,	kocham
+8aJ	.	.
+=6	=6	=6
+8g	kruszki	troszeczkę,
+8ff#	.	.
+4gg	mam,	.
+=7	=7	=7
+8.dd	ko-	a
+16cc	-go	to
+8b	kocham	mu
+8a	.	dam
+=8	=8	=8
+8g	to	kru
+8g	mu	szeczkę.
+4cc}	dam.	.
 !!LO:LB:g=esac
-=9
-{8.b
-16dd
-8b
-8g
-=10
-8cc
-8gg
-8ee
-8cc
-=11
-8.b
-16dd
-8b
-8g
-=12
-8ff
-8ee
-4cc}
+=9	=9	=9
+{8.Lb	.	.
+16ddJ	.	.
+8b/L	.	.
+8gJ	.	.
+=10	=10	=10
+8ccL	.	.
+8gg	.	.
+8ee	.	.
+8ccJ	.	.
+=11	=11	=11
+8.bL	.	.
+16ddJ	.	.
+8b/L	.	.
+8gJ	.	.
+=12	=12	=12
+8ffL	.	.
+8ffq	.	.
+8eeJ	.	.
+4cc}	.	.
 !!LO:LB:g=esac
-=13
-{8.b
-16dd
-8b
-8g
-=14
-8cc
-8gg
-4cc
-=15
-8b
-8dd
-4g
-=16
-8g
-8b
-4cc}
-==
-*-
+=13	=13	=13
+{8.bL	.	.
+16ddJ	.	.
+8b/L	.	.
+8gJ	.	.
+=14	=14	=14
+8ccL	.	.
+8ggJ	.	.
+4cc	.	.
+=15	=15	=15
+8bL	.	.
+8ddJ	.	.
+4g\	.	.
+=16	=16	=16
+8gL	.	.
+8b/J	.	.
+4cc}	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Żydóweczko co to masz?
+!!co fartuszkiem przykrywasz.
+!!Jabka mam, kruszki mam,
+!!kogo kocham to mu dam.
+!!@VERSE:
+!!2. Kogo kocham ździebluśko,
+!!a to mu dam jabłuszko.
+!!Kogo kocham troszeczkę,
+!!a to mu dam kru szeczkę.
+!!@@END: VERSES
+!!!role-singer: Lover, Young Girl
+!!!role-listener: Young Girl, Lover
+!!!singer-sex: Male, Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=229 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 215} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 215}
 !!!page: 215
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29

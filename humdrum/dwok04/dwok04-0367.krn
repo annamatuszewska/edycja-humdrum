@@ -3,113 +3,127 @@
 !!!source: DWOK04
 !!!id: K0367
 !!!signature:
-**kern
-*clefG2
-*k[]
-*C:
-*M2/4
-=1
-{8cc
-8g
-8cc
-8g
-=2
-8ee
-16ee
-16dd
-4cc
-=3
-8cc
-8g
-8cc
-8g
-=4
-8ee
-16ee
-16dd
-4cc}
+**kern	**text
+*clefG2	*
+*k[]	*
+*C:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Polka w Szorc.	!
+{8cc	Ży-
+8g	-dó-
+8cc	-wecz-
+8g	-ko
+=2	=2
+8ee	pójdź
+16eeL	pod
+16ddJ	.
+4cc	bez,
+=3	=3
+8cc	Ja
+8g	nie
+8cc	pój-
+8g	-dę,
+=4	=4
+8ee	bo
+16eeL	sza-
+16ddJ	.
+4cc}	-bes
 !!LO:LB:g=esac
-=5
-{8.dd
-16cc
-8b
-8a
-=6
-8g
-16g
-16b
-4cc
-=7
-8.dd
-16cc
-8b
-8a
-=8
-8g
-16g
-16b
-4cc}
+=5	=5
+{8.dd	Ja
+16cc	nie
+8b	pójdę,
+8a	.
+=6	=6
+8g	ni
+16gL	mo-
+16b/J	.
+4cc	-gę,
+=7	=7
+8.dd	bo
+16cc	ja
+8b	cho-
+8a	-ra
+=8	=8
+8gL	na
+16g	no-
+16b/J	.
+4cc}	-gę.
 !!LO:LB:g=esac
-=9
-{8.dd
-16cc
-8b
-8a
-=10
-8g
-8gg
-8ff#
-8gg
-=11
-8.dd
-16cc
-8b
-8a
-=12
-8g
-16g
-16b
-4cc}
+=9	=9
+{8.dd	Mama
+16cc	.
+8b	by
+8a	mnie
+=10	=10
+8g	o-
+8gg	-bi-
+8ff#L	-ła,
+8ggJ	.
+=11	=11
+8.dd	na
+16cc	sa-
+8b	-ba-
+8a	-sie'm
+=12	=12
+8g	nie
+16gL	by-
+16b/J	.
+4cc}	-ła.
 !!LO:LB:g=esac
-=13
-{8dd
-8b
-4ff
-=14
-8ee
-8gg
-4cc
-=15
-8.dd
-16cc
-8b
-8g
-=16
-8cc
-8ee
-4gg}
+=13	=13
+{8ddL	.
+8bJ	.
+4ff	.
+=14	=14
+8eeL	.
+8ggJ	.
+4cc	.
+=15	=15
+8.ddL	.
+16ccJ	.
+8b/L	.
+8gJ	.
+=16	=16
+8ccL	.
+8eeJ	.
+4gg}	.
 !!LO:LB:g=esac
-=17
-{8dd
-8b
-4ff
-=18
-8ee
-8gg
-4cc
-=19
-8.dd
-16cc
-8b
-8g
-=20
-8cc
-8cc
-4cc}
-==
-*-
+=17	=17
+{8ddL	.
+8bJ	.
+4ff	.
+=18	=18
+8eeL	.
+8ggJ	.
+4cc	.
+=19	=19
+8.ddL	.
+16ccJ	.
+8b/L	.
+8gJ	.
+=20	=20
+8ccL	.
+8ccJ	.
+4cc}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Żydóweczko pójdź pod bez,
+!!Ja nie pójdę, bo szabes
+!!Ja nie pójdę, ni mogę,
+!!bo ja chora na nogę.
+!!Mama by mnie obiła,
+!!na sabasie'm nie była.
+!!@@END: VERSES
+!!!role-singer: Lover, Young Girl
+!!!role-listener: Young Girl, Lover
+!!!singer-sex: Male, Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/004dwok.pdf#page=229 @PL{Oskar Kolberg Dzieła Wszystkie 4: Kujawy II, s. 215} @EN{Oskar Kolberg Complete Works 4: Kuyavia II (north central Poland), p. 215}
 !!!page: 215
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-11-29
