@@ -3,49 +3,61 @@
 !!!source: DWOK18
 !!!id: 18123
 !!!signature: 1812300002
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8dd
-8cc
-=2
-8cc
-4b
-=3
-8dd
-8dd
-8cc
-=4
-8cc
-4b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Do barszczu &colon;	!
+{8dd	Za-
+8dd	-bi
+8cc	ła
+=2	=2
+8cc	kwi-
+4b	-ka
+=3	=3
+8dd	w_końcu
+8dd	.
+8cc	chli-
+=4	=4
+8cc	-wi-
+4b}	-ka;
 !!LO:LB:g=esac
-=5
-{8b
-8cc
-8a
-=6
-16a
-16g
-8b
-8cc
-=7
-16b
-16b
-8b
-8a
-=8
-8a
-8g}
-8r
-==
-*-
+=5	=5
+{8b	barsc
+8cc	będzie
+8a	.
+=6	=6
+16aL	ma-
+16gJ	.
+8b	-tu-
+8cc	-lu,
+=7	=7
+16b/L	barsc
+16b/J	.
+8b/L	bę-
+8aJ	.
+=8	=8
+8aL	-dzie.
+8g}J	.
+8r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Zabiła kwika
+!!w końcu chliwika;
+!!barsc będzie matulu,
+!!barsc będzie.
+!!@@END: VERSES
+!!!role-singer: Daughter
+!!!role-listener: Mother
+!!!singer-sex: Female
 !!!ONB: Do barszczu
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=115 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 99} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 99}
 !!!page: 99
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

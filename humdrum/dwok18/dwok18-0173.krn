@@ -3,49 +3,64 @@
 !!!source: DWOK18
 !!!id: 18173
 !!!signature: 1817300000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16b
-16a
-8b
-8cc
-=2
-4dd
-8dd
-=3
-8ee
-8dd
-8cc
-=4
-16b
-16dd
-8a
-8g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+{16b/L	Jechał
+16aJ	.
+8b	ci
+8cc	ja
+=2	=2
+4dd/	jechał
+8dd/	.
+=3	=3
+8ee	krakow-
+8dd/L	.
+8cc/J	.
+=4	=4
+16b	-skim
+16dd	gościńcem
+8a	.
+8g}	.
 !!LO:LB:g=esac
-=5
-{16g
-16a
-8b
-8cc
-=6
-4b
-8a
-=7
-8ee
-4dd
-=8
-16b
-16dd
-8a
-8g}
-==
-*-
+=5	=5
+{16g\	nalaz-
+16a\	-ci
+8b	ja
+8cc	nalaz
+=6	=6
+4b	pudełecko
+8a\	.
+=7	=7
+8ee	.
+4dd	.
+=8	=8
+16b	z
+16dd	wieńcem.
+8a	.
+8g}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Jechał-ci ja jechał
+!!krakowskim gościńcem,
+!!nalaz-ci ja nalaz
+!!pudełecko z wieńcem.
+!!@VERSE:
+!!2. A w tém pudełecku
+!!cerwone goździki, —
+!!zaprzęgajze Jasiu,
+!!cisawe koniki.
+!!@@END: VERSES
+!!!role-singer: Man
+!!!singer-sex: Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=132 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 116} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 116}
 !!!page: 116
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-23

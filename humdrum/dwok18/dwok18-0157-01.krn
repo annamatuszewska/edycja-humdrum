@@ -3,126 +3,139 @@
 !!!source: DWOK18
 !!!id: 18157
 !!!signature: 1815700001
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8g
-8b
-8cc
-8b
-=2
-4a
-4b
-=3
-2g}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Gdy panię-młodą przywiodą i za stół zasiędą (przed czepinami)&colon;	!
+{8g\	Nie
+8b	mas
+8cc	te-
+8b	-go
+=2	=2
+4a\	na
+4b	świe-
+=3	=3
+2g}	-cie,
 !!LO:LB:g=esac
-=4
-{4g
-4b
-=5
-4dd
-4dd
-=6
-4ee
-4dd
-=7
-2a}
+=4	=4
+{4g\	nie
+4b	mas
+=5	=5
+4dd	tego
+4dd	.
+=6	=6
+4ee	na
+4ddM	świe-
+=7	=7
+8ccq	.
+2a}	-cie,
 !!LO:LB:g=esac
-=8
-{8a
-8dd
-8dd
-16cc
-16b
-=9
-4a
-4f#
-=10
-2d}
+=8	=8
+{8a	co
+8dd	mi
+8dd	warkoc
+16ccL	.
+16bJ	.
+=9	=9
+4a\	rozple-
+4f#\	.
+=10	=10
+2d}	-cie,
 !!LO:LB:g=esac
-=11
-{8d
-8f#
-4a
-=12
-4cc
-4b
-=13
-4a
-4b
-=14
-2g}
+=11	=11
+{8d\L	co
+8f#\J	.
+4a\	mi
+=12	=12
+4ccM	warkoc
+4b	.
+=13	=13
+4a\	roz-
+4b	-ple-
+=14	=14
+2g}	-cie.
 !!LO:LB:g=esac
-=15
-{16g
-16a
-8b
-8cc
-16cc
-16b
-=16
-8a
-8g
-8b
-16a
-16f#
-=17
-2g}
+=15	=15
+{16Lg	Nie
+16a	.
+8b/J	mas
+8cc/L	te-
+16cc/	-go
+16b/J	.
+=16	=16
+8aL	na
+8gJ	.
+8b/L	świe-
+16a	.
+16f#J	.
+=17	=17
+2g}	-cie,
 !!LO:LB:g=esac
-=18
-{8g
-8a
-16b
-16a
-16b
-16cc
-=19
-4dd
-4dd
-=20
-4ee
-4dd
-=21
-2a}
+=18	=18
+{8gL	nie
+8aJ	.
+16b/L	mas
+16a	.
+16b/	.
+16cc/J	.
+=19	=19
+4dd	tego
+4dd	.
+=20	=20
+4ee	na
+4ddM	świe-
+=21	=21
+8ccq	.
+2a}	-cie,
 !!LO:LB:g=esac
-=22
-{8a
-8dd
-8dd
-16cc
-16b
-=23
-4a
-8f#
-8e
-=24
-2d}
+=22	=22
+{8a	co
+8dd	mi
+8dd	warkoc
+16ccL	.
+16bJ	.
+=23	=23
+4a	rozple-
+8f#L	.
+8eJ	.
+=24	=24
+2d}	-cie,
 !!LO:LB:g=esac
-=25
-{16d
-16e
-16f#
-16g
-8a
-8b
-=26
-4cc
-4b
-=27
-8a
-8g
-8b
-16a
-16f#
-=28
-2g}
-==
-*-
+=25	=25
+{16Ld	co
+16e	.
+16f#	.
+16gJ	.
+8aL	mi
+8b/J	.
+=26	=26
+4ccM	warkoc
+4b	.
+=27	=27
+8aL	roz-
+8gJ	.
+8b/L	-ple-
+16a	.
+16f#J	.
+=28	=28
+2g}	-cie.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Nie mas tego na świecie,
+!!nie mas tego na świecie,
+!!co mi warkoc rozplecie,
+!!co mi warkoc rozplecie.
+!!@@END: VERSES
+!!!role-singer: Bride
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=126 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 110} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 110}
 !!!page: 110
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

@@ -3,50 +3,66 @@
 !!!source: DWOK18
 !!!id: 18150
 !!!signature: 1815000000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{16g
-16a
-8cc
-8dd
-=2
-4ee
-8dd
-=3
-16dd
-16f#
-8g
-16b
-16cc
-=4
-4ee
-16dd
-16a}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Gdy pan-młody ma przyjść rano z Weselem, druchny śpiewają&colon;	!
+{16g	Gwiazdy
+16a	.
+8cc	mo-
+8dd	-je
+=2	=2
+4ee	gwiazdy,
+8dd	.
+=3	=3
+16dd	na
+16f#	niebie
+8g	.
+16b/L	świe-
+16cc/J	.
+=4	=4
+4ee/	-ci-
+16dd/L	-cie,
+16a}J	.
 !!LO:LB:g=esac
-=5
-{16g
-16a
-8cc
-8dd
-=6
-4ee
-8dd
-=7
-16dd
-16f#
-8g
-8b
-=8
-4dd
-8a}
-==
-*-
+=5	=5
+{16g	jeźli
+16a	.
+8cc	wy
+8dd	o
+=6	=6
+4ee	mojém
+8dd	.
+=7	=7
+16dd	kochaniu
+16f#	.
+8g	.
+8b	nie
+=8	=8
+4dd	wiécie?
+8a}\	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Gwiazdy moje gwiazdy,
+!!na niebie świecicie,
+!!jeźli wy o mojém
+!!kochaniu nie wiécie?
+!!@VERSE:
+!!2. A widziałyśmy go
+!!w sadecku wiśniowym,
+!!cese se cubryne (czuprynę)
+!!grzebykiem perłowym.
+!!@@END: VERSES
+!!!role-singer: Girl
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=124 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 108} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 108}
 !!!page: 108
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

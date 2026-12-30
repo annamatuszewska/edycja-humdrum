@@ -3,107 +3,116 @@
 !!!source: DWOK18
 !!!id: 18158
 !!!signature: 1815800000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{16a
-16a
-8cc
-8b
-=2
-4.a
-=3
-16g
-16f
-8d
-8f
-=4
-4.e}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+{16a	Biegła
+16a	.
+8cc	Mary-
+8b	.
+=2	=2
+4.a	-sia
+=3	=3
+16g\	ku
+16f\	o-
+8d	-grodo-
+8f	.
+=4	=4
+4.e}	-wi,
 !!LO:LB:g=esac
-=5
-{16a
-16a
-8cc
-8b
-=6
-4.a
-=7
-16g
-32f
-32e
-8d
-8f
-=8
-4.e}
+=5	=5
+{16a	ko-
+16a	-pać
+8cc	dolec-
+8b	.
+=6	=6
+4.a	-ka
+=7	=7
+16gL	swemu
+32f	.
+32eJ	.
+8d	wian-
+8f	-ko-
+=8	=8
+4.e}	-wi.
 !!LO:LB:g=esac
-=9
-{16d
-16d
-8e
-8f#
-=10
-4.g
-=11
-16a
-32f
-32e
-8d
-8f
-=12
-4.e}
+=9	=9
+{16d	I
+16d	wy-
+8e	-ko-
+8f#	-pa-
+=10	=10
+4.g	-ła
+=11	=11
+16a	i
+32fLn	za-
+32eJ	.
+8d	-ko-
+8f	-pa-
+=12	=12
+4.e}	-ła
 !!LO:LB:g=esac
-=13
-{16a
-16a
-8cc
-8b
-=14
-4.a
-=15
-16g
-16a
-8g
-8f
-=16
-4.e}
+=13	=13
+{16a\	oj
+16a\	ce-
+8cc	-go
+8b	téz
+=14	=14
+4.a	ja
+=15	=15
+16g\	da
+16a\	do-
+8g	-ce-
+8f	-ka-
+=16	=16
+4.e}	-ła.
 !!LO:LB:g=esac
-=17
-{16d
-16d
-8e
-8f#
-=18
-4.g
-=19
-16a
-32f
-32e
-8d
-8f
-=20
-4.e}
+=17	=17
+{16d	I
+16d	wy-
+8e	-ko-
+8f#	-pa-
+=18	=18
+4.g	-ła
+=19	=19
+16a	i
+32fnL	za-
+32eJ	.
+8d	-ko-
+8f	-pa-
+=20	=20
+4.e}	-ła
 !!LO:LB:g=esac
-=21
-{16a
-16a
-8cc
-8b
-=22
-4.a
-=23
-16a
-16a
-8g
-8f
-=24
-4.e}
-==
-*-
+=21	=21
+{16a\	oj
+16a\	ce-
+8cc	-go
+8b	téz
+=22	=22
+4.a	ja
+=23	=23
+16aL	da
+16aJ	do-
+8g	-ce-
+8f	-ka-
+=24	=24
+4.e}	-ła.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Biegła Marysia ku ogrodowi,
+!!kopać dolecka swemu wiankowi.
+!!I wykopała i zakopała
+!!oj cego téz ja da docekała.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=127 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 111} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 111}
 !!!page: 111
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

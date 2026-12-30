@@ -3,46 +3,62 @@
 !!!source: DWOK18
 !!!id: 18152
 !!!signature: 1815200000
-**kern
-*clefG2
-*k[f#c#]
-*b:
-*M3/8
-=1
-{8f#
-8f#
-8f#
-=2
-4b
-8b
-=3
-16a#
-16b
-8cc#
-8b
-=4
-8a#
-4b}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*b:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Starościna&colon;	!
+{8f#\	Oj
+8f#\	nie
+8f#	bę-
+=2	=2
+4b	-dę
+8b	się
+=3	=3
+16a#\	na
+16b	moście
+8cc#	.
+8b	kła-
+=4	=4
+8a#\	-niała,
+4b}	.
 !!LO:LB:g=esac
-=5
-{8e
-8g
-8f#
-=6
-4a
-8f#
-=7
-16a
-16b
-8a
-8g
-=8
-8f#
-4e}
-==
-*-
+=5	=5
+{8e	da
+8g	bobym
+8f#	.
+=6	=6
+4a	sobie
+8f#	.
+=7	=7
+16a	fałdy
+16b/	.
+8a	poła-
+8g	.
+=8	=8
+8f#	-mała.
+4e}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Oj nie będę się
+!!na moście kłaniała,
+!!da bobym sobie
+!!fałdy (u sukni) połamała.
+!!@VERSE:
+!!2. Oj pokłonie się
+!!w stodole na słomie,
+!!tam ni jeden mi się
+!!fałdzicek nie złomie.
+!!@@END: VERSES
+!!!role-singer: Matron of honor
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=125 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 109} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 109}
 !!!page: 109
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

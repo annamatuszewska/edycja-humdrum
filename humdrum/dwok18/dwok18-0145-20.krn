@@ -9,24 +9,25 @@
 *G:
 *M2/4
 =1
-{8.cc
-16a
-8b
-8g
+!LO:TX:a:t=Potem drobią taniec.
+{8.ccL
+16a\J
+8bL
+8g\J
 =2
-8a
-8f#
-8g
+8aL
+8f#J
+8gL
 16a
-16b
+16b/J
 =3
-8.cc
-16a
-8b
-8g
+8.ccL
+16a\J
+8bL
+8g\J
 =4
-8a
-8f#
+8aL
+8f#J
 4g}
 ==
 *-
@@ -35,3 +36,5 @@
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=123 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 107} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 107}
 !!!page: 107
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22

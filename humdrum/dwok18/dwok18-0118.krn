@@ -3,77 +3,89 @@
 !!!source: DWOK18
 !!!id: 18118
 !!!signature: 1811800000
-**kern
-*clefG2
-*k[]
-*a:
-*M3/8
-=1
-{8cc
-8ee
-8ee
-=2
-8ee
-4dd
-=3
-16cc
-16ee
-8dd
-8cc
-=4
-8b
-4a}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M3/8	*
+=1	=1
+!LO:TX:a:t=Druchny do drużbów (w tańcu) &colon;	!
+{8cc	A
+8ee	z_góry,
+8ee	.
+=2	=2
+8ee	z_góry,
+4ddM	.
+=3	=3
+16cc	mój
+16ee	koniku
+8dd	.
+8cc	.
+=4	=4
+8b	wrony,
+4a}	.
 !!LO:LB:g=esac
-=5
-{16cc
-16dd
-8ee
-8ee
-=6
-8ee
-4cc
-=7
-4ee
-8dd
-=8
-8cc}
-4r
+=5	=5
+{16cc	a
+16dd	cegoz
+8ee	.
+8ee	mi
+=6	=6
+8ee	się
+4cc	o-
+=7	=7
+(4ee	-glą-
+8dd)	.
+=8	=8
+8cc}	-das?
+4r	.
 !!LO:LB:g=esac
-=9
-{16cc
-16dd
-8ee
-8ee
-=10
-8ee
-4dd
-=11
-16cc
-16ee
-8dd
-8cc
-=12
-8b
-4a}
+=9	=9
+{16c/Lc	Oglądam
+16dd/J	.
+8ee	.
+8ee	się
+=10	=10
+8ee	na
+4ddM	cię,
+=11	=11
+16cc	radabym
+16ee	.
+8dd	.
+8cc	sła
+=12	=12
+8b	za
+4a}	cię,
 !!LO:LB:g=esac
-=13
-{16cc
-16dd
-8ee
-8ee
-=14
-8ee
-4cc
-=15
-4ee
-8dd
-=16
-8cc}
-4r
-==
-*-
+=13	=13
+{16cc	a
+16dd	bo
+8ee	.
+8ee	mi
+=14	=14
+8ee	się
+4cc	po-
+=15	=15
+(4ee	-do-
+8dd)	.
+=16	=16
+8cc}	-bas.
+4r	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!! A z góry, z góry, mój koniku wrony,
+!!a cegoz mi się oglądas?
+!!Oglądam się na cię, radabym sła za cię,
+!!a bo mi się podobas.
+!!@@END: VERSES
+!!!role-singer: Girl, Boy
+!!!role-listener: Boy, Girl
+!!!singer-sex: Female, Male
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=114 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 98} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 98}
 !!!page: 98
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

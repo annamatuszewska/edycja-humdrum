@@ -3,56 +3,66 @@
 !!!source: DWOK18
 !!!id: 18112
 !!!signature: 1811200000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M2/4
-=1
-{8dd
-8dd
-8dd
-8dd
-=2
-8dd
-8dd
-8cc
-8cc
-=3
-8b
-8b
-8dd
-8dd
-=4
-8dd
-8dd
-8cc
-8cc}
+**kern	**text
+*clefG2	*
+*k[f#]	*
+*G:	*
+*M2/4	*
+=1	=1
+{8ddL/	Dobrze
+8dd/J	.
+8dd	tamój
+8dd	.
+=2	=2
+8dd	za
+8dd	gó-
+8cc	-ra-
+8cc	-mi,
+=3	=3
+8b	bo
+8b	tam
+8dd/L	pła-
+8dd/J	-cą
+=4	=4
+8dd/L	ta-
+8dd/J	-la-
+8cc/L	-ra-
+8cc}/J	-mi,
 !!LO:LB:g=esac
-=5
-{8b
-8b
-8dd
-8dd
-=6
-8dd
-8dd
-8cc
-8cc
-=7
-8b
-8b
-8a
-8a
-=8
-8a
-8a
-8a
-8g}
-==
-*-
+=5	=5
+{8b	a
+8b	ja
+8dd	pa-
+8dd	-dła
+=6	=6
+8dd	na
+8dd	bié-
+8cc	-da-
+8cc	-cka,
+=7	=7
+8b	ledwie
+8b	.
+8a\	ci
+8a\	mi
+=8	=8
+8a\	dał
+8a\	troja-
+8a\	.
+8g}\	-cka.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!Dobrze tamój za górami,
+!!bo tam płacą talarami,
+!!a ja padła na biédacka,
+!!ledwie ci mi dał trojacka.
+!!@@END: VERSES
+!!!role-singer: Narrator
+!!!singer-sex: Female
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=112 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 96} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 96}
 !!!page: 96
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

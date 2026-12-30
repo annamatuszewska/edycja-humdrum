@@ -3,49 +3,65 @@
 !!!source: DWOK18
 !!!id: 18116
 !!!signature: 1811600000
-**kern
-*clefG2
-*k[]
-*a:
-*M2/4
-=1
-{8cc
-4ee
-8ee
-=2
-8ee
-4dd
-8ee
-=3
-8dd
-8cc
-8b
-8cc
-=4
-8b
-4.a}
+**kern	**text
+*clefG2	*
+*k[]	*
+*a:	*
+*M2/4	*
+=1	=1
+!LO:TX:a:t=Przed karczmą &colon;	!
+{8cc	1._Mo-
+4ee	-ja
+8ee	karc-
+=2	=2
+8ee	-ma-
+4dd	-recko
+8ee	.
+=3	=3
+8dd	otwórz-
+8cc	.
+8b	-ze
+8cc	nam
+=4	=4
+8b	trónek,
+4.a}	.
 !!LO:LB:g=esac
-=5
-{8cc
-4ee
-8ee
-=6
-8ee
-4dd
-8ee
-=7
-8dd
-8cc
-8b
-8cc
-=8
-8b
-4.a}
-==
-*-
+=5	=5
+{8cc	niech
+4ee	my
+8ee	nie
+=6	=6
+8ee	sto-
+4dd	-je-
+8ee	-my
+=7	=7
+8dd	u
+8cc	twojich
+8b	.
+8cc	o-
+=8	=8
+8b	-kienek.
+4.a}	.
+==	==
+*-	*-
+!!@@BEGIN: VERSES
+!!1. Moja karcmarecko
+!!otwórzze nam trónek,
+!!niech my nie stojemy
+!!u twojich okienek.
+!!@VERSE:
+!!2. Dobry trónek, dobry,
+!!kryształowa flaska,
+!!pocęstuj nas panie-młody
+!!jeśli twoja łaska.
+!!@@END: VERSES
+!!!role-singer: Group
+!!!role-listener: Barmaid, Groom
 !!!ONB: Przed karczmą
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=113 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 97} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 97}
 !!!page: 97
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-20

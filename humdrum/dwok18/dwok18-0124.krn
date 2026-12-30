@@ -3,49 +3,60 @@
 !!!source: DWOK18
 !!!id: 18124
 !!!signature: 1812400000
-**kern
-*clefG2
-*k[f#]
-*G:
-*M3/8
-=1
-{8dd
-8dd
-8cc
-=2
-16cc
-16b
-4b
-=3
-16dd
-16cc
-4b
-=4
-16dd
-16cc
-4b}
+**kern	**text	**text
+*clefG2	*	*
+*k[f#]	*	*
+*G:	*	*
+*M3/8	*	*
+=1	=1	=1
+!LO:TX:a:t=Do mleka &colon;	!	!
+{8dd	Rycy	Nie
+8dd	.	ryc
+8cc	ka-	ka-
+=2	=2	=2
+16ccL	-wul-	-wul-
+16bJ	.	.
+4b	-ka	-ko,
+=3	=3	=3
+16ddL	ry-	nie
+16ccJ	.	.
+4b	-cy,	ryc,
+=4	=4	=4
+16ddL	ry-	nie
+16ccJ	.	.
+4b}	-cy,	ryc,
 !!LO:LB:g=esac
-=5
-{8dd
-8dd
-8cc
-=6
-16cc
-16b
-4b
-=7
-16a
-16g
-4g
-=8
-16a
-16g
-4g}
-==
-*-
+=5	=5	=5
+{8dd	zjedli	przyjdzie
+8dd	.	.
+8cc	jéj	cie-
+=6	=6	=6
+16ccL	cielątko	-lątko
+16bJ	.	.
+4b	.	.
+=7	=7	=7
+16aL	wilcy,	z_granic,
+16gJ	.	.
+4g	.	.
+=8	=8	=8
+16aL	wilcy.	z_granic.
+16gJ	.	.
+4g}	.	.
+==	==	==
+*-	*-	*-
+!!@@BEGIN: VERSES
+!!1. Rycy kawulka rycy, rycy,
+!!zjedli jéj cielątko wilcy, wilcy.
+!!@VERSE:
+!!2. Nie ryc kawulko, nie ryc, nie ryc,
+!!przyjdzie cielątko z granic, z granic.
+!!@@END: VERSES
+!!!role-singer: Narrator
 !!!ONB: Do mleka
 !!!URL: https://kolberg.ispan.pl/webesac Kolberg WebEsAC
 !!!URL: https::kolberg.ispan.pl/dwok/tomy Oskar Kolberg: Complete Works digital edition
 !!!URL-pdf: http://www.oskarkolberg.pl/MediaFiles/018dwok.pdf#page=115 @PL{Oskar Kolberg Dzieła Wszystkie 18: Kieleckie I, s. 99} @EN{Oskar Kolberg Complete Works 18: Kielce Voivodeship I, p. 99}
 !!!page: 99
 !!!ONB: Converted on 2024/12/26 with esac2hum
+!!!ENC: Agata Krajewska-Mikosz
+!!!END: 2026-12-22
